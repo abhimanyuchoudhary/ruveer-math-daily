@@ -3,12 +3,12 @@ import { days, getDay } from "../data/days";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
-import { PARENT_PIN } from "../lib/pin";
+import { PARENT_PIN, PARENT_UNLOCK_KEY } from "../lib/pin";
 import { formatWhen } from "../lib/progress";
 import { exportPayload, parseImport, type Submission } from "../lib/storage";
 import { scoreSubmission, summaryText } from "../lib/summary";
 
-const UNLOCK_KEY = "ruveer-parent-unlocked";
+const UNLOCK_KEY = PARENT_UNLOCK_KEY;
 
 type ParentProps = {
   submissions: Submission[];
@@ -16,6 +16,8 @@ type ParentProps = {
   onClearDay: (day: number) => void;
   onClearAll: () => void;
   onImport: (incoming: Submission[]) => void;
+  /** Opens the review for the Nov–Dec 2026 set. */
+  onOpenDec?: () => void;
 };
 
 function readUnlocked(): boolean {
@@ -26,7 +28,7 @@ function readUnlocked(): boolean {
   }
 }
 
-export function Parent({ submissions, onBack, onClearDay, onClearAll, onImport }: ParentProps) {
+export function Parent({ submissions, onBack, onClearDay, onClearAll, onImport, onOpenDec }: ParentProps) {
   const [unlocked, setUnlocked] = useState(readUnlocked);
   const [pin, setPin] = useState("");
   const [pinError, setPinError] = useState("");
@@ -229,6 +231,20 @@ export function Parent({ submissions, onBack, onClearDay, onClearAll, onImport }
       <p className="mt-3 text-lg text-ink-soft">
         {submissions.length} of 30 days saved on this phone.
       </p>
+
+      {onOpenDec ? (
+        <button
+          type="button"
+          onClick={onOpenDec}
+          className="mt-3 flex min-h-16 w-full items-center justify-between rounded-2xl bg-accent px-4 py-3 text-left ring-1 ring-teal/30"
+        >
+          <span>
+            <span className="block text-lg font-extrabold text-teal-dark">Nov–Dec 2026 set</span>
+            <span className="block text-sm font-bold text-ink-soft">29 Nov to 31 Dec, 15 questions a day</span>
+          </span>
+          <span className="text-base font-extrabold text-teal-dark">Review →</span>
+        </button>
+      ) : null}
 
       <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
         <Button size="touch" onClick={() => void copySummary()}>

@@ -1,5 +1,6 @@
 import { days, getDay } from "../data/days";
 import { Button } from "./ui/button";
+import { SetTabs } from "./SetTabs";
 import { currentStreak, formatWhen, nextDay } from "../lib/progress";
 import type { Submission } from "../lib/storage";
 
@@ -21,6 +22,7 @@ export function Home({ submissions, saveBlocked, onOpenDay, onOpenParent }: Home
 
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-lg flex-col px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+      <SetTabs active="original" />
       <header>
         <p className="text-sm font-extrabold tracking-[0.16em] text-teal uppercase">Daily maths</p>
         <h1 className="mt-1 font-display text-[2.35rem] leading-none font-semibold text-ink">

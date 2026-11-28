@@ -6,6 +6,8 @@ export type Part = {
   /** When set, one number equal to this (units ignored) is accepted. */
   number?: number;
   accept?: string[];
+  /** When true, only the key and accepted answers match (no clock or duration leniency). */
+  exact?: boolean;
 };
 
 export type Question = {

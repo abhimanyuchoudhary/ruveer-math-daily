@@ -138,6 +138,14 @@ export function partMatches(part: Part, raw: string): boolean {
     return true;
   }
 
+  if (part.exact) {
+    if (part.number != null) {
+      const found = numbersIn(input);
+      if (found.length === 1 && found[0] === part.number) return true;
+    }
+    return false;
+  }
+
   const inputTokens = tokens(input);
   if (inputTokens.length > 1) {
     for (const candidate of candidates) {

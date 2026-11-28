@@ -52,6 +52,26 @@ Day 1 is the approved set in [`content/day1-questions.md`](content/day1-question
 
 Days 2–30 are a mixed stretch for a strong Year 3, with some early Year 4–5 ideas: the four operations, fractions, a first look at decimals, measurement, time, AED, perimeter and area, remainders, work and hours, speed, percentages, simple probability, ratios, and patterns.
 
+## Nov–Dec 2026 set (dated days)
+
+A second, separate set sits behind the **Nov–Dec 2026** tab at the top of the home screen: 33 days, one for every date from Sun 29 Nov to Thu 31 Dec 2026, with 15 questions each. They are a little harder than Days 1–30 and bring in Year 3 ideas the first set does not use: Roman numerals, 24-hour time, reading analogue clocks to the minute, bar charts, pictograms and tables, fractions of shapes, equivalent fractions, rounding, place value, right angles and parallel and perpendicular lines, 2D and 3D shape facts, mm, calendar questions and number puzzles.
+
+- The first set is untouched. Its answers stay under `ruveer-math-practice-v1`.
+- The new set saves under its own key, `ruveer-math-practice-dec26-v1`, keyed by ISO date (for example `2026-11-30`).
+- Parent review: open **For Mum or Dad** and use the same PIN. The Days 1–30 review has a **Nov–Dec 2026 set** card, and the Nov–Dec home opens its own review. Both share one unlock and one Lock button, but have separate answer lists, summaries, JSON exports and clear buttons.
+- Today’s date (from the phone) is highlighted and gets a card at the top of the Nov–Dec tab.
+
+The questions are generated, not typed by hand:
+
+```bash
+npm run gen:dec     # rewrites src/data/dec-days.generated.ts (answers computed in code)
+npm run check       # Day 1 text, plus the Nov–Dec checks below
+```
+
+`scripts/check-dec.ts` checks 33 days × 15 questions, the date labels, no duplicates (also against Days 1–30), no stray text, that the grader accepts every key, and re-computes every answer from the prompt text. Generator code is in `scripts/gen/`.
+
+Deploying: push `main`, then push the contents of `dist/` to the `gh-pages` branch. There is no Actions workflow.
+
 ## Check and build
 
 ```bash

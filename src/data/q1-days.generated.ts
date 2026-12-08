@@ -6,7 +6,8 @@ export const q1Days: Q1Day[] = [
   "index": 1,
   "date": "2027-01-01",
   "label": "Fri 1 Jan",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -23,27 +24,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "8 × ___ = 64\nWhat number goes in the blank?",
-    "keyLine": "8",
+    "kind": "mult",
+    "prompt": "8 × ___ = 416\nWhat number goes in the blank?",
+    "keyLine": "52",
     "parts": [
      {
       "id": "a",
-      "key": "8",
-      "number": 8
+      "key": "52",
+      "number": 52
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 2698 to the nearest 10.",
-    "keyLine": "2700",
+    "kind": "percent",
+    "prompt": "50% means 50 out of every 100. What is 50% of 120?",
+    "keyLine": "60",
     "parts": [
      {
       "id": "a",
-      "key": "2700",
-      "number": 2700
+      "key": "60",
+      "number": 60
      }
     ]
    },
@@ -266,6 +267,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-02",
   "label": "Sat 2 Jan",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -282,14 +284,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 4 = 5\nWhat number goes in the blank?",
-    "keyLine": "20",
+    "kind": "mult",
+    "prompt": "Multiply 42 by 10, then take away 33. What is your answer?",
+    "keyLine": "387",
     "parts": [
      {
       "id": "a",
-      "key": "20",
-      "number": 20
+      "key": "387",
+      "number": 387
      }
     ]
    },
@@ -537,7 +539,8 @@ export const q1Days: Q1Day[] = [
   "index": 3,
   "date": "2027-01-03",
   "label": "Sun 3 Jan",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -554,27 +557,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n7 × 6\n96 ÷ 8\n3 × 7",
-    "keyLine": "7 × 6 = 42; 96 ÷ 8 = 12; 3 × 7 = 21",
+    "kind": "mult",
+    "prompt": "208 × 6 = ?",
+    "keyLine": "1248",
     "parts": [
      {
       "id": "a",
-      "label": "7 × 6 =",
-      "key": "42",
-      "number": 42
-     },
-     {
-      "id": "b",
-      "label": "96 ÷ 8 =",
-      "key": "12",
-      "number": 12
-     },
-     {
-      "id": "c",
-      "label": "3 × 7 =",
-      "key": "21",
-      "number": 21
+      "key": "1248",
+      "number": 1248
      }
     ]
    },
@@ -606,14 +596,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "divide",
-    "prompt": "What is 4500 ÷ 100?",
-    "keyLine": "45",
+    "kind": "mult2d",
+    "prompt": "What is 24 × 30?",
+    "keyLine": "720",
     "parts": [
      {
       "id": "a",
-      "key": "45",
-      "number": 45
+      "key": "720",
+      "number": 720
      }
     ]
    },
@@ -816,6 +806,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-04",
   "label": "Mon 4 Jan",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -832,27 +823,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "60 × 8 = ?",
-    "keyLine": "480",
+    "kind": "mult",
+    "prompt": "50 × 40 = ?",
+    "keyLine": "2000",
     "parts": [
      {
       "id": "a",
-      "key": "480",
-      "number": 480
+      "key": "2000",
+      "number": 2000
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 2401 to the nearest 10.",
-    "keyLine": "2400",
+    "prompt": "Round 1761 to the nearest 100.",
+    "keyLine": "1800",
     "parts": [
      {
       "id": "a",
-      "key": "2400",
-      "number": 2400
+      "key": "1800",
+      "number": 1800
      }
     ]
    },
@@ -874,13 +865,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "149 × 3 = ?",
-    "keyLine": "447",
+    "prompt": "226 × 5 = ?",
+    "keyLine": "1130",
     "parts": [
      {
       "id": "a",
-      "key": "447",
-      "number": 447
+      "key": "1130",
+      "number": 1130
      }
     ]
    },
@@ -1072,6 +1063,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-05",
   "label": "Tue 5 Jan",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -1088,14 +1080,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 4 × 7 = 28, then 40 × 7 = ?",
-    "keyLine": "280",
+    "kind": "mult",
+    "prompt": "67 × 6 = ?",
+    "keyLine": "402",
     "parts": [
      {
       "id": "a",
-      "key": "280",
-      "number": 280
+      "key": "402",
+      "number": 402
      }
     ]
    },
@@ -1127,13 +1119,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "35 × 5 = ?",
-    "keyLine": "175",
+    "prompt": "36 × 7 = ?",
+    "keyLine": "252",
     "parts": [
      {
       "id": "a",
-      "key": "175",
-      "number": 175
+      "key": "252",
+      "number": 252
      }
     ]
    },
@@ -1343,6 +1335,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-06",
   "label": "Wed 6 Jan",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -1359,14 +1352,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × 11 = ?",
-    "keyLine": "44",
+    "kind": "mult",
+    "prompt": "308 × 5 = ?",
+    "keyLine": "1540",
     "parts": [
      {
       "id": "a",
-      "key": "44",
-      "number": 44
+      "key": "1540",
+      "number": 1540
      }
     ]
    },
@@ -1399,13 +1392,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Each box holds 33 eggs. How many eggs are in 6 boxes?",
-    "keyLine": "198",
+    "prompt": "Each box holds 34 eggs. How many eggs are in 8 boxes?",
+    "keyLine": "272",
     "parts": [
      {
       "id": "a",
-      "key": "198",
-      "number": 198
+      "key": "272",
+      "number": 272
      }
     ]
    },
@@ -1605,6 +1598,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-07",
   "label": "Thu 7 Jan",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -1621,27 +1615,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "84 ÷ 7 = ?",
-    "keyLine": "12",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 9 = 729",
+    "keyLine": "81",
     "parts": [
      {
       "id": "a",
-      "key": "12",
-      "number": 12
+      "key": "81",
+      "number": 81
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 7000 and 7500?",
-    "keyLine": "7250",
+    "kind": "percent",
+    "prompt": "What is 75% of AED 20?",
+    "keyLine": "AED 15",
     "parts": [
      {
       "id": "a",
-      "key": "7250",
-      "number": 7250
+      "key": "AED 15",
+      "number": 15,
+      "accept": [
+       "15 AED",
+       "AED15"
+      ]
      }
     ]
    },
@@ -1784,8 +1782,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 49 is in the 7 times table.\nThen write the multiple of 7 that is closest to 49.",
-    "keyLine": "True or false? True; Correct answer 49",
+    "prompt": "True or false: 144 is in the 8 times table.\nThen write the multiple of 8 that is closest to 144.",
+    "keyLine": "True or false? True; Correct answer 144",
     "parts": [
      {
       "id": "a",
@@ -1798,8 +1796,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "49",
-      "number": 49
+      "key": "144",
+      "number": 144
      }
     ]
    },
@@ -1856,7 +1854,8 @@ export const q1Days: Q1Day[] = [
   "index": 8,
   "date": "2027-01-08",
   "label": "Fri 8 Jan",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -1873,26 +1872,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × ___ = 42\nWhat number goes in the blank?",
-    "keyLine": "6",
+    "kind": "mult",
+    "prompt": "Multiply 72 by 10, then take away 59. What is your answer?",
+    "keyLine": "661",
     "parts": [
      {
       "id": "a",
-      "key": "6",
-      "number": 6
+      "key": "661",
+      "number": 661
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 32 in Roman numerals.",
-    "keyLine": "XXXII",
+    "kind": "word",
+    "prompt": "Arjun shared some marbles equally between 4 friends and kept 9 marbles. Each friend got 20 marbles. How many marbles did Arjun have at the start?",
+    "keyLine": "89",
     "parts": [
      {
       "id": "a",
-      "key": "XXXII"
+      "key": "89",
+      "number": 89
      }
     ]
    },
@@ -2115,7 +2115,8 @@ export const q1Days: Q1Day[] = [
   "index": 9,
   "date": "2027-01-09",
   "label": "Sat 9 Jan",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -2132,27 +2133,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 4 = 10\nWhat number goes in the blank?",
-    "keyLine": "40",
+    "kind": "mult",
+    "prompt": "282 × 5 = ?",
+    "keyLine": "1410",
     "parts": [
      {
       "id": "a",
-      "key": "40",
-      "number": 40
+      "key": "1410",
+      "number": 1410
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 7905 to the nearest 100.",
-    "keyLine": "7900",
+    "kind": "percent",
+    "prompt": "75% means 75 out of every 100. What is 75% of 400?",
+    "keyLine": "300",
     "parts": [
      {
       "id": "a",
-      "key": "7900",
-      "number": 7900
+      "key": "300",
+      "number": 300
      }
     ]
    },
@@ -2305,8 +2306,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Aarav says: 3 × 8 = 24\nTrue or false? Then write the correct answer to 3 × 8.",
-    "keyLine": "True or false? True; Correct answer 24",
+    "prompt": "Aarav says: 44 × 5 = 220\nTrue or false? Then write the correct answer to 44 × 5.",
+    "keyLine": "True or false? True; Correct answer 220",
     "parts": [
      {
       "id": "a",
@@ -2319,8 +2320,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "24",
-      "number": 24
+      "key": "220",
+      "number": 220
      }
     ]
    },
@@ -2381,6 +2382,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-10",
   "label": "Sun 10 Jan",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -2397,27 +2399,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n4 × 5\n88 ÷ 8\n6 × 7",
-    "keyLine": "4 × 5 = 20; 88 ÷ 8 = 11; 6 × 7 = 42",
+    "kind": "mult",
+    "prompt": "54 × 40 = ?",
+    "keyLine": "2160",
     "parts": [
      {
       "id": "a",
-      "label": "4 × 5 =",
-      "key": "20",
-      "number": 20
-     },
-     {
-      "id": "b",
-      "label": "88 ÷ 8 =",
-      "key": "11",
-      "number": 11
-     },
-     {
-      "id": "c",
-      "label": "6 × 7 =",
-      "key": "42",
-      "number": 42
+      "key": "2160",
+      "number": 2160
      }
     ]
    },
@@ -2449,14 +2438,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "mult2d",
-    "prompt": "What is 39 × 100?",
-    "keyLine": "3900",
+    "kind": "divide",
+    "prompt": "What is 3900 ÷ 100?",
+    "keyLine": "39",
     "parts": [
      {
       "id": "a",
-      "key": "3900",
-      "number": 3900
+      "key": "39",
+      "number": 39
      }
     ]
    },
@@ -2649,7 +2638,8 @@ export const q1Days: Q1Day[] = [
   "index": 11,
   "date": "2027-01-11",
   "label": "Mon 11 Jan",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -2666,14 +2656,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "80 × 5 = ?",
-    "keyLine": "400",
+    "kind": "mult",
+    "prompt": "34 × 7 = ?",
+    "keyLine": "238",
     "parts": [
      {
       "id": "a",
-      "key": "400",
-      "number": 400
+      "key": "238",
+      "number": 238
      }
     ]
    },
@@ -2705,13 +2695,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "171 × 4 = ?",
-    "keyLine": "684",
+    "prompt": "269 × 6 = ?",
+    "keyLine": "1614",
     "parts": [
      {
       "id": "a",
-      "key": "684",
-      "number": 684
+      "key": "1614",
+      "number": 1614
      }
     ]
    },
@@ -2911,6 +2901,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-12",
   "label": "Tue 12 Jan",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -2927,27 +2918,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 7 × 7 = 49, then 70 × 7 = ?",
-    "keyLine": "490",
+    "kind": "mult",
+    "prompt": "214 × 5 = ?",
+    "keyLine": "1070",
     "parts": [
      {
       "id": "a",
-      "key": "490",
-      "number": 490
+      "key": "1070",
+      "number": 1070
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 6643 to the nearest 100.",
-    "keyLine": "6600",
+    "prompt": "Round 8874 to the nearest 100.",
+    "keyLine": "8900",
     "parts": [
      {
       "id": "a",
-      "key": "6600",
-      "number": 6600
+      "key": "8900",
+      "number": 8900
      }
     ]
    },
@@ -2967,13 +2958,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "57 × 8 = ?",
-    "keyLine": "456",
+    "prompt": "55 × 9 = ?",
+    "keyLine": "495",
     "parts": [
      {
       "id": "a",
-      "key": "456",
-      "number": 456
+      "key": "495",
+      "number": 495
      }
     ]
    },
@@ -3172,6 +3163,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-13",
   "label": "Wed 13 Jan",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3188,14 +3180,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "8 × 12 = ?",
-    "keyLine": "96",
+    "kind": "mult",
+    "prompt": "7 × ___ = 609\nWhat number goes in the blank?",
+    "keyLine": "87",
     "parts": [
      {
       "id": "a",
-      "key": "96",
-      "number": 96
+      "key": "87",
+      "number": 87
      }
     ]
    },
@@ -3227,13 +3219,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Omar buys 3 packs of cards. Each pack has 68 cards. How many cards is that altogether?",
-    "keyLine": "204",
+    "prompt": "Omar buys 5 packs of cards. Each pack has 66 cards. How many cards is that altogether?",
+    "keyLine": "330",
     "parts": [
      {
       "id": "a",
-      "key": "204",
-      "number": 204
+      "key": "330",
+      "number": 330
      }
     ]
    },
@@ -3431,6 +3423,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-14",
   "label": "Thu 14 Jan",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3447,14 +3440,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "33 ÷ 3 = ?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "Multiply 35 by 100, then take away 103. What is your answer?",
+    "keyLine": "3397",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "3397",
+      "number": 3397
      }
     ]
    },
@@ -3697,6 +3690,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-15",
   "label": "Fri 15 Jan",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3713,27 +3707,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × ___ = 40\nWhat number goes in the blank?",
-    "keyLine": "10",
+    "kind": "mult",
+    "prompt": "289 × 5 = ?",
+    "keyLine": "1445",
     "parts": [
      {
       "id": "a",
-      "key": "10",
-      "number": 10
+      "key": "1445",
+      "number": 1445
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 3200 and 3400?",
-    "keyLine": "3300",
+    "kind": "percent",
+    "prompt": "75% means 75 out of every 100. What is 75% of 40?",
+    "keyLine": "30",
     "parts": [
      {
       "id": "a",
-      "key": "3300",
-      "number": 3300
+      "key": "30",
+      "number": 30
      }
     ]
    },
@@ -3889,8 +3883,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Sam rounds 8579 to the nearest 100 and gets 8500.\nTrue or false? Then write 8579 rounded to the nearest 100.",
-    "keyLine": "True or false? False; Correct answer 8600",
+    "prompt": "Sam rounds 8579 to the nearest 1000 and gets 8000.\nTrue or false? Then write 8579 rounded to the nearest 1000.",
+    "keyLine": "True or false? False; Correct answer 9000",
     "parts": [
      {
       "id": "a",
@@ -3903,8 +3897,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "8600",
-      "number": 8600
+      "key": "9000",
+      "number": 9000
      }
     ]
    },
@@ -3964,7 +3958,8 @@ export const q1Days: Q1Day[] = [
   "index": 16,
   "date": "2027-01-16",
   "label": "Sat 16 Jan",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3981,26 +3976,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 8 = 6\nWhat number goes in the blank?",
-    "keyLine": "48",
+    "kind": "mult",
+    "prompt": "42 × 30 = ?",
+    "keyLine": "1260",
     "parts": [
      {
       "id": "a",
-      "key": "48",
-      "number": 48
+      "key": "1260",
+      "number": 1260
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 42 in Roman numerals.",
-    "keyLine": "XLII",
+    "kind": "word",
+    "prompt": "A school bus has 9 rows of 4 seats. 6 buses take Year 3 to sports day and 15 seats are empty altogether. How many children travel?",
+    "keyLine": "201",
     "parts": [
      {
       "id": "a",
-      "key": "XLII"
+      "key": "201",
+      "number": 201
      }
     ]
    },
@@ -4150,8 +4146,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 66 is in the 6 times table.\nThen write the multiple of 6 that is closest to 66.",
-    "keyLine": "True or false? True; Correct answer 66",
+    "prompt": "True or false: 196 is in the 7 times table.\nThen write the multiple of 7 that is closest to 196.",
+    "keyLine": "True or false? True; Correct answer 196",
     "parts": [
      {
       "id": "a",
@@ -4164,8 +4160,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "66",
-      "number": 66
+      "key": "196",
+      "number": 196
      }
     ]
    },
@@ -4220,7 +4216,8 @@ export const q1Days: Q1Day[] = [
   "index": 17,
   "date": "2027-01-17",
   "label": "Sun 17 Jan",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4237,40 +4234,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n7 × 5\n20 ÷ 4\n6 × 7",
-    "keyLine": "7 × 5 = 35; 20 ÷ 4 = 5; 6 × 7 = 42",
+    "kind": "mult",
+    "prompt": "69 × 6 = ?",
+    "keyLine": "414",
     "parts": [
      {
       "id": "a",
-      "label": "7 × 5 =",
-      "key": "35",
-      "number": 35
-     },
-     {
-      "id": "b",
-      "label": "20 ÷ 4 =",
-      "key": "5",
-      "number": 5
-     },
-     {
-      "id": "c",
-      "label": "6 × 7 =",
-      "key": "42",
-      "number": 42
+      "key": "414",
+      "number": 414
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 9791 to the nearest 100.",
-    "keyLine": "9800",
+    "kind": "percent",
+    "prompt": "What is 30% of AED 250?",
+    "keyLine": "AED 75",
     "parts": [
      {
       "id": "a",
-      "key": "9800",
-      "number": 9800
+      "key": "AED 75",
+      "number": 75,
+      "accept": [
+       "75 AED",
+       "AED75"
+      ]
      }
     ]
    },
@@ -4289,14 +4277,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "mult2d",
-    "prompt": "What is 65 × 10?",
-    "keyLine": "650",
+    "kind": "divide",
+    "prompt": "What is 650 ÷ 10?",
+    "keyLine": "65",
     "parts": [
      {
       "id": "a",
-      "key": "650",
-      "number": 650
+      "key": "65",
+      "number": 65
      }
     ]
    },
@@ -4488,6 +4476,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-18",
   "label": "Mon 18 Jan",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4504,14 +4493,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "40 × 8 = ?",
-    "keyLine": "320",
+    "kind": "mult",
+    "prompt": "254 × 7 = ?",
+    "keyLine": "1778",
     "parts": [
      {
       "id": "a",
-      "key": "320",
-      "number": 320
+      "key": "1778",
+      "number": 1778
      }
     ]
    },
@@ -4543,13 +4532,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "211 × 2 = ?",
-    "keyLine": "422",
+    "prompt": "356 × 4 = ?",
+    "keyLine": "1424",
     "parts": [
      {
       "id": "a",
-      "key": "422",
-      "number": 422
+      "key": "1424",
+      "number": 1424
      }
     ]
    },
@@ -4674,8 +4663,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Sam says: 7 × 12 = 84\nTrue or false? Then write the correct answer to 7 × 12.",
-    "keyLine": "True or false? True; Correct answer 84",
+    "prompt": "Sam says: 73 × 9 = 657\nTrue or false? Then write the correct answer to 73 × 9.",
+    "keyLine": "True or false? True; Correct answer 657",
     "parts": [
      {
       "id": "a",
@@ -4688,8 +4677,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "84",
-      "number": 84
+      "key": "657",
+      "number": 657
      }
     ]
    },
@@ -4747,7 +4736,8 @@ export const q1Days: Q1Day[] = [
   "index": 19,
   "date": "2027-01-19",
   "label": "Tue 19 Jan",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4764,14 +4754,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 3 × 12 = 36, then 30 × 12 = ?",
-    "keyLine": "360",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 6 = 564",
+    "keyLine": "94",
     "parts": [
      {
       "id": "a",
-      "key": "360",
-      "number": 360
+      "key": "94",
+      "number": 94
      }
     ]
    },
@@ -4804,13 +4794,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "70 × 6 = ?",
-    "keyLine": "420",
+    "prompt": "68 × 8 = ?",
+    "keyLine": "544",
     "parts": [
      {
       "id": "a",
-      "key": "420",
-      "number": 420
+      "key": "544",
+      "number": 544
      }
     ]
    },
@@ -4999,6 +4989,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-20",
   "label": "Wed 20 Jan",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5015,27 +5006,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × 12 = ?",
-    "keyLine": "84",
+    "kind": "mult",
+    "prompt": "Multiply 36 by 100, then take away 130. What is your answer?",
+    "keyLine": "3470",
     "parts": [
      {
       "id": "a",
-      "key": "84",
-      "number": 84
+      "key": "3470",
+      "number": 3470
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 6453 to the nearest 100.",
-    "keyLine": "6500",
+    "prompt": "Round 5905 to the nearest 100.",
+    "keyLine": "5900",
     "parts": [
      {
       "id": "a",
-      "key": "6500",
-      "number": 6500
+      "key": "5900",
+      "number": 5900
      }
     ]
    },
@@ -5055,13 +5046,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Each box holds 71 eggs. How many eggs are in 6 boxes?",
-    "keyLine": "426",
+    "prompt": "Each box holds 69 eggs. How many eggs are in 8 boxes?",
+    "keyLine": "552",
     "parts": [
      {
       "id": "a",
-      "key": "426",
-      "number": 426
+      "key": "552",
+      "number": 552
      }
     ]
    },
@@ -5262,6 +5253,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-21",
   "label": "Thu 21 Jan",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5278,14 +5270,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "24 ÷ 6 = ?",
-    "keyLine": "4",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 29 × 23.\nSplit 23 into 20 and 3.",
+    "keyLine": "29 × 20 = 580; 29 × 3 = 87; Total = 667",
     "parts": [
      {
       "id": "a",
-      "key": "4",
-      "number": 4
+      "label": "29 × 20 =",
+      "key": "580",
+      "number": 580
+     },
+     {
+      "id": "b",
+      "label": "29 × 3 =",
+      "key": "87",
+      "number": 87
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "667",
+      "number": 667
      }
     ]
    },
@@ -5531,6 +5536,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-22",
   "label": "Fri 22 Jan",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5547,14 +5553,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "3 × ___ = 33\nWhat number goes in the blank?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "41 × 50 = ?",
+    "keyLine": "2050",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "2050",
+      "number": 2050
      }
     ]
    },
@@ -5797,6 +5803,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-23",
   "label": "Sat 23 Jan",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5813,27 +5820,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 3 = 10\nWhat number goes in the blank?",
-    "keyLine": "30",
+    "kind": "mult",
+    "prompt": "59 × 5 = ?",
+    "keyLine": "295",
     "parts": [
      {
       "id": "a",
-      "key": "30",
-      "number": 30
+      "key": "295",
+      "number": 295
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 300 and 800?",
-    "keyLine": "550",
+    "kind": "percent",
+    "prompt": "What is 25% of AED 200?",
+    "keyLine": "AED 50",
     "parts": [
      {
       "id": "a",
-      "key": "550",
-      "number": 550
+      "key": "AED 50",
+      "number": 50,
+      "accept": [
+       "50 AED",
+       "AED50"
+      ]
      }
     ]
    },
@@ -6070,7 +6081,8 @@ export const q1Days: Q1Day[] = [
   "index": 24,
   "date": "2027-01-24",
   "label": "Sun 24 Jan",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6087,39 +6099,30 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n4 × 11\n64 ÷ 8\n3 × 9",
-    "keyLine": "4 × 11 = 44; 64 ÷ 8 = 8; 3 × 9 = 27",
+    "kind": "mult",
+    "prompt": "245 × 5 = ?",
+    "keyLine": "1225",
     "parts": [
      {
       "id": "a",
-      "label": "4 × 11 =",
-      "key": "44",
-      "number": 44
-     },
-     {
-      "id": "b",
-      "label": "64 ÷ 8 =",
-      "key": "8",
-      "number": 8
-     },
-     {
-      "id": "c",
-      "label": "3 × 9 =",
-      "key": "27",
-      "number": 27
+      "key": "1225",
+      "number": 1225
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 68 in Roman numerals.",
-    "keyLine": "LXVIII",
+    "kind": "word",
+    "prompt": "Ishaan lives 10 km from school. Ishaan travels to school and back each day. How many km does Ishaan travel in 5 school weeks of 5 days?",
+    "keyLine": "500 km",
     "parts": [
      {
       "id": "a",
-      "key": "LXVIII"
+      "key": "500 km",
+      "number": 500,
+      "accept": [
+       "500km"
+      ]
      }
     ]
    },
@@ -6139,13 +6142,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "What is 39 × 10?",
-    "keyLine": "390",
+    "prompt": "What is 23 × 80?",
+    "keyLine": "1840",
     "parts": [
      {
       "id": "a",
-      "key": "390",
-      "number": 390
+      "key": "1840",
+      "number": 1840
      }
     ]
    },
@@ -6270,8 +6273,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Ved rounds 3149 to the nearest 10 and gets 3140.\nTrue or false? Then write 3149 rounded to the nearest 10.",
-    "keyLine": "True or false? False; Correct answer 3150",
+    "prompt": "Ved rounds 3149 to the nearest 100 and gets 3200.\nTrue or false? Then write 3149 rounded to the nearest 100.",
+    "keyLine": "True or false? False; Correct answer 3100",
     "parts": [
      {
       "id": "a",
@@ -6284,8 +6287,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "3150",
-      "number": 3150
+      "key": "3100",
+      "number": 3100
      }
     ]
    },
@@ -6340,7 +6343,8 @@ export const q1Days: Q1Day[] = [
   "index": 25,
   "date": "2027-01-25",
   "label": "Mon 25 Jan",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6357,27 +6361,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "80 × 10 = ?",
-    "keyLine": "800",
+    "kind": "mult",
+    "prompt": "9 × ___ = 576\nWhat number goes in the blank?",
+    "keyLine": "64",
     "parts": [
      {
       "id": "a",
-      "key": "800",
-      "number": 800
+      "key": "64",
+      "number": 64
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 1966 to the nearest 100.",
-    "keyLine": "2000",
+    "kind": "percent",
+    "prompt": "50% means 50 out of every 100. What is 50% of 80?",
+    "keyLine": "40",
     "parts": [
      {
       "id": "a",
-      "key": "2000",
-      "number": 2000
+      "key": "40",
+      "number": 40
      }
     ]
    },
@@ -6396,13 +6400,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "184 × 5 = ?",
-    "keyLine": "920",
+    "prompt": "299 × 7 = ?",
+    "keyLine": "2093",
     "parts": [
      {
       "id": "a",
-      "key": "920",
-      "number": 920
+      "key": "2093",
+      "number": 2093
      }
     ]
    },
@@ -6524,8 +6528,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 51 is in the 9 times table.\nThen write the multiple of 9 that is closest to 51.",
-    "keyLine": "True or false? False; Correct answer 54",
+    "prompt": "True or false: 189 is in the 12 times table.\nThen write the multiple of 12 that is closest to 189.",
+    "keyLine": "True or false? False; Correct answer 192",
     "parts": [
      {
       "id": "a",
@@ -6538,8 +6542,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "54",
-      "number": 54
+      "key": "192",
+      "number": 192
      }
     ]
    },
@@ -6595,6 +6599,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-26",
   "label": "Tue 26 Jan",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6611,14 +6616,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 7 × 8 = 56, then 70 × 8 = ?",
-    "keyLine": "560",
+    "kind": "mult",
+    "prompt": "Multiply 73 by 10, then take away 133. What is your answer?",
+    "keyLine": "597",
     "parts": [
      {
       "id": "a",
-      "key": "560",
-      "number": 560
+      "key": "597",
+      "number": 597
      }
     ]
    },
@@ -6651,13 +6656,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "37 × 8 = ?",
-    "keyLine": "296",
+    "prompt": "36 × 9 = ?",
+    "keyLine": "324",
     "parts": [
      {
       "id": "a",
-      "key": "296",
-      "number": 296
+      "key": "324",
+      "number": 324
      }
     ]
    },
@@ -6853,7 +6858,8 @@ export const q1Days: Q1Day[] = [
   "index": 27,
   "date": "2027-01-27",
   "label": "Wed 27 Jan",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6870,14 +6876,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × 12 = ?",
-    "keyLine": "48",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 27 × 24.\nSplit 24 into 20 and 4.",
+    "keyLine": "27 × 20 = 540; 27 × 4 = 108; Total = 648",
     "parts": [
      {
       "id": "a",
-      "key": "48",
-      "number": 48
+      "label": "27 × 20 =",
+      "key": "540",
+      "number": 540
+     },
+     {
+      "id": "b",
+      "label": "27 × 4 =",
+      "key": "108",
+      "number": 108
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "648",
+      "number": 648
      }
     ]
    },
@@ -6910,13 +6929,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Each box holds 37 eggs. How many eggs are in 4 boxes?",
-    "keyLine": "148",
+    "prompt": "Each box holds 35 eggs. How many eggs are in 6 boxes?",
+    "keyLine": "210",
     "parts": [
      {
       "id": "a",
-      "key": "148",
-      "number": 148
+      "key": "210",
+      "number": 210
      }
     ]
    },
@@ -6964,16 +6983,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 220. In the sale, 2/10 is taken off the price. What is the sale price?",
-    "keyLine": "176 AED",
+    "kind": "percent",
+    "prompt": "A board game costs AED 240. In the sale it is 10% off. What is the new price?",
+    "keyLine": "AED 216",
     "parts": [
      {
       "id": "a",
-      "key": "176 AED",
-      "number": 176,
+      "key": "AED 216",
+      "number": 216,
       "accept": [
-       "176AED"
+       "216 AED",
+       "AED216"
       ]
      }
     ]
@@ -7037,8 +7057,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Yusuf says: 3 × 11 = 23\nTrue or false? Then write the correct answer to 3 × 11.",
-    "keyLine": "True or false? False; Correct answer 33",
+    "prompt": "Yusuf says: 63 × 5 = 415\nTrue or false? Then write the correct answer to 63 × 5.",
+    "keyLine": "True or false? False; Correct answer 315",
     "parts": [
      {
       "id": "a",
@@ -7051,8 +7071,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "33",
-      "number": 33
+      "key": "315",
+      "number": 315
      }
     ]
    },
@@ -7108,6 +7128,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-28",
   "label": "Thu 28 Jan",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7124,27 +7145,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "24 ÷ 4 = ?",
-    "keyLine": "6",
+    "kind": "mult",
+    "prompt": "37 × 30 = ?",
+    "keyLine": "1110",
     "parts": [
      {
       "id": "a",
-      "key": "6",
-      "number": 6
+      "key": "1110",
+      "number": 1110
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 2486 to the nearest 100.",
-    "keyLine": "2500",
+    "prompt": "Round 2345 to the nearest 100.",
+    "keyLine": "2300",
     "parts": [
      {
       "id": "a",
-      "key": "2500",
-      "number": 2500
+      "key": "2300",
+      "number": 2300
      }
     ]
    },
@@ -7359,6 +7380,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-29",
   "label": "Fri 29 Jan",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7375,14 +7397,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "6 × ___ = 48\nWhat number goes in the blank?",
-    "keyLine": "8",
+    "kind": "mult",
+    "prompt": "32 × 8 = ?",
+    "keyLine": "256",
     "parts": [
      {
       "id": "a",
-      "key": "8",
-      "number": 8
+      "key": "256",
+      "number": 256
      }
     ]
    },
@@ -7643,6 +7665,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-30",
   "label": "Sat 30 Jan",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7659,14 +7682,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 8 = 8\nWhat number goes in the blank?",
-    "keyLine": "64",
+    "kind": "mult",
+    "prompt": "319 × 4 = ?",
+    "keyLine": "1276",
     "parts": [
      {
       "id": "a",
-      "key": "64",
-      "number": 64
+      "key": "1276",
+      "number": 1276
      }
     ]
    },
@@ -7913,6 +7936,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-01-31",
   "label": "Sun 31 Jan",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7929,40 +7953,30 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n3 × 5\n33 ÷ 3\n6 × 7",
-    "keyLine": "3 × 5 = 15; 33 ÷ 3 = 11; 6 × 7 = 42",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 12 = 936",
+    "keyLine": "78",
     "parts": [
      {
       "id": "a",
-      "label": "3 × 5 =",
-      "key": "15",
-      "number": 15
-     },
-     {
-      "id": "b",
-      "label": "33 ÷ 3 =",
-      "key": "11",
-      "number": 11
-     },
-     {
-      "id": "c",
-      "label": "6 × 7 =",
-      "key": "42",
-      "number": 42
+      "key": "78",
+      "number": 78
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 3500 and 5500?",
-    "keyLine": "4500",
+    "kind": "percent",
+    "prompt": "Arjun scores 12 out of 20 in a maths test. What percentage is that?",
+    "keyLine": "60 %",
     "parts": [
      {
       "id": "a",
-      "key": "4500",
-      "number": 4500
+      "key": "60 %",
+      "number": 60,
+      "accept": [
+       "60%"
+      ]
      }
     ]
    },
@@ -7981,14 +7995,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "divide",
-    "prompt": "What is 2300 ÷ 100?",
-    "keyLine": "23",
+    "kind": "mult2d",
+    "prompt": "What is 33 × 80?",
+    "keyLine": "2640",
     "parts": [
      {
       "id": "a",
-      "key": "23",
-      "number": 23
+      "key": "2640",
+      "number": 2640
      }
     ]
    },
@@ -8175,7 +8189,8 @@ export const q1Days: Q1Day[] = [
   "index": 32,
   "date": "2027-02-01",
   "label": "Mon 1 Feb",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -8192,26 +8207,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "70 × 8 = ?",
-    "keyLine": "560",
+    "kind": "mult",
+    "prompt": "Multiply 77 by 100, then add 140. What is your answer?",
+    "keyLine": "7840",
     "parts": [
      {
       "id": "a",
-      "key": "560",
-      "number": 560
+      "key": "7840",
+      "number": 7840
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 44 in Roman numerals.",
-    "keyLine": "XLIV",
+    "kind": "word",
+    "prompt": "Year 3 has 57 children on a trip to the Dubai Aquarium. Each ticket costs AED 35. The school has already paid AED 200. How much more does the school need to pay?",
+    "keyLine": "AED 1795",
     "parts": [
      {
       "id": "a",
-      "key": "XLIV"
+      "key": "AED 1795",
+      "number": 1795,
+      "accept": [
+       "1795 AED",
+       "AED1795"
+      ]
      }
     ]
    },
@@ -8233,13 +8253,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "154 × 2 = ?",
-    "keyLine": "308",
+    "prompt": "217 × 4 = ?",
+    "keyLine": "868",
     "parts": [
      {
       "id": "a",
-      "key": "308",
-      "number": 308
+      "key": "868",
+      "number": 868
      }
     ]
    },
@@ -8442,7 +8462,8 @@ export const q1Days: Q1Day[] = [
   "index": 33,
   "date": "2027-02-02",
   "label": "Tue 2 Feb",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -8459,27 +8480,40 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 8 × 5 = 40, then 80 × 5 = ?",
-    "keyLine": "400",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 33 × 14.\nSplit 14 into 10 and 4.",
+    "keyLine": "33 × 10 = 330; 33 × 4 = 132; Total = 462",
     "parts": [
      {
       "id": "a",
-      "key": "400",
-      "number": 400
+      "label": "33 × 10 =",
+      "key": "330",
+      "number": 330
+     },
+     {
+      "id": "b",
+      "label": "33 × 4 =",
+      "key": "132",
+      "number": 132
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "462",
+      "number": 462
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 5732 to the nearest 10.",
-    "keyLine": "5730",
+    "kind": "percent",
+    "prompt": "10% means 10 out of every 100. What is 10% of 120?",
+    "keyLine": "12",
     "parts": [
      {
       "id": "a",
-      "key": "5730",
-      "number": 5730
+      "key": "12",
+      "number": 12
      }
     ]
    },
@@ -8499,13 +8533,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "32 × 8 = ?",
-    "keyLine": "256",
+    "prompt": "29 × 9 = ?",
+    "keyLine": "261",
     "parts": [
      {
       "id": "a",
-      "key": "256",
-      "number": 256
+      "key": "261",
+      "number": 261
      }
     ]
    },
@@ -8629,8 +8663,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Maya rounds 9344 to the nearest 10 and gets 9350.\nTrue or false? Then write 9344 rounded to the nearest 10.",
-    "keyLine": "True or false? False; Correct answer 9340",
+    "prompt": "Maya rounds 9344 to the nearest 100 and gets 9400.\nTrue or false? Then write 9344 rounded to the nearest 100.",
+    "keyLine": "True or false? False; Correct answer 9300",
     "parts": [
      {
       "id": "a",
@@ -8643,8 +8677,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "9340",
-      "number": 9340
+      "key": "9300",
+      "number": 9300
      }
     ]
    },
@@ -8700,6 +8734,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-03",
   "label": "Wed 3 Feb",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -8716,14 +8751,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "3 × 10 = ?",
-    "keyLine": "30",
+    "kind": "mult",
+    "prompt": "30 × 60 = ?",
+    "keyLine": "1800",
     "parts": [
      {
       "id": "a",
-      "key": "30",
-      "number": 30
+      "key": "1800",
+      "number": 1800
      }
     ]
    },
@@ -8756,13 +8791,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Each box holds 65 eggs. How many eggs are in 8 boxes?",
-    "keyLine": "520",
+    "prompt": "Each box holds 62 eggs. How many eggs are in 9 boxes?",
+    "keyLine": "558",
     "parts": [
      {
       "id": "a",
-      "key": "520",
-      "number": 520
+      "key": "558",
+      "number": 558
      }
     ]
    },
@@ -8885,8 +8920,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 35 is in the 4 times table.\nThen write the multiple of 4 that is closest to 35.",
-    "keyLine": "True or false? False; Correct answer 36",
+    "prompt": "True or false: 192 is in the 7 times table.\nThen write the multiple of 7 that is closest to 192.",
+    "keyLine": "True or false? False; Correct answer 189",
     "parts": [
      {
       "id": "a",
@@ -8899,8 +8934,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "36",
-      "number": 36
+      "key": "189",
+      "number": 189
      }
     ]
    },
@@ -8952,7 +8987,8 @@ export const q1Days: Q1Day[] = [
   "index": 35,
   "date": "2027-02-04",
   "label": "Thu 4 Feb",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -8969,14 +9005,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "36 ÷ 6 = ?",
-    "keyLine": "6",
+    "kind": "mult",
+    "prompt": "67 × 5 = ?",
+    "keyLine": "335",
     "parts": [
      {
       "id": "a",
-      "key": "6",
-      "number": 6
+      "key": "335",
+      "number": 335
      }
     ]
    },
@@ -9064,16 +9100,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 76. In the sale, 2/4 is taken off the price. What is the sale price?",
-    "keyLine": "38 AED",
+    "kind": "percent",
+    "prompt": "A football costs AED 120. In the sale it is 25% off. What is the new price?",
+    "keyLine": "AED 90",
     "parts": [
      {
       "id": "a",
-      "key": "38 AED",
-      "number": 38,
+      "key": "AED 90",
+      "number": 90,
       "accept": [
-       "38AED"
+       "90 AED",
+       "AED90"
       ]
      }
     ]
@@ -9201,6 +9238,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-05",
   "label": "Fri 5 Feb",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -9217,27 +9255,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "3 × ___ = 15\nWhat number goes in the blank?",
-    "keyLine": "5",
+    "kind": "mult",
+    "prompt": "163 × 5 = ?",
+    "keyLine": "815",
     "parts": [
      {
       "id": "a",
-      "key": "5",
-      "number": 5
+      "key": "815",
+      "number": 815
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 4172 to the nearest 10.",
-    "keyLine": "4170",
+    "prompt": "Round 4173 to the nearest 1000.",
+    "keyLine": "4000",
     "parts": [
      {
       "id": "a",
-      "key": "4170",
-      "number": 4170
+      "key": "4000",
+      "number": 4000
      }
     ]
    },
@@ -9391,8 +9429,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Zara says: 8 × 12 = 98\nTrue or false? Then write the correct answer to 8 × 12.",
-    "keyLine": "True or false? False; Correct answer 96",
+    "prompt": "Zara says: 74 × 8 = 591\nTrue or false? Then write the correct answer to 74 × 8.",
+    "keyLine": "True or false? False; Correct answer 592",
     "parts": [
      {
       "id": "a",
@@ -9405,8 +9443,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "96",
-      "number": 96
+      "key": "592",
+      "number": 592
      }
     ]
    },
@@ -9462,6 +9500,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-06",
   "label": "Sat 6 Feb",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -9478,14 +9517,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 6 = 7\nWhat number goes in the blank?",
-    "keyLine": "42",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 8 = 440",
+    "keyLine": "55",
     "parts": [
      {
       "id": "a",
-      "key": "42",
-      "number": 42
+      "key": "55",
+      "number": 55
      }
     ]
    },
@@ -9723,6 +9762,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-07",
   "label": "Sun 7 Feb",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -9739,27 +9779,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n11 × 12\n40 ÷ 4\n7 × 11",
-    "keyLine": "11 × 12 = 132; 40 ÷ 4 = 10; 7 × 11 = 77",
+    "kind": "mult",
+    "prompt": "Multiply 56 by 10, then add 81. What is your answer?",
+    "keyLine": "641",
     "parts": [
      {
       "id": "a",
-      "label": "11 × 12 =",
-      "key": "132",
-      "number": 132
-     },
-     {
-      "id": "b",
-      "label": "40 ÷ 4 =",
-      "key": "10",
-      "number": 10
-     },
-     {
-      "id": "c",
-      "label": "7 × 11 =",
-      "key": "77",
-      "number": 77
+      "key": "641",
+      "number": 641
      }
     ]
    },
@@ -9791,14 +9818,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "divide",
-    "prompt": "What is 720 ÷ 10?",
-    "keyLine": "72",
+    "kind": "mult2d",
+    "prompt": "What is 40 × 20?",
+    "keyLine": "800",
     "parts": [
      {
       "id": "a",
-      "key": "72",
-      "number": 72
+      "key": "800",
+      "number": 800
      }
     ]
    },
@@ -10003,6 +10030,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-08",
   "label": "Mon 8 Feb",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -10019,27 +10047,44 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "90 × 6 = ?",
-    "keyLine": "540",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 43 × 16.\nSplit 16 into 10 and 6.",
+    "keyLine": "43 × 10 = 430; 43 × 6 = 258; Total = 688",
     "parts": [
      {
       "id": "a",
-      "key": "540",
-      "number": 540
+      "label": "43 × 10 =",
+      "key": "430",
+      "number": 430
+     },
+     {
+      "id": "b",
+      "label": "43 × 6 =",
+      "key": "258",
+      "number": 258
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "688",
+      "number": 688
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 300 and 400?",
-    "keyLine": "350",
+    "kind": "percent",
+    "prompt": "A restaurant bill is AED 80. The family adds a 10% tip. How much do they pay altogether?",
+    "keyLine": "AED 88",
     "parts": [
      {
       "id": "a",
-      "key": "350",
-      "number": 350
+      "key": "AED 88",
+      "number": 88,
+      "accept": [
+       "88 AED",
+       "AED88"
+      ]
      }
     ]
    },
@@ -10061,13 +10106,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "139 × 2 = ?",
-    "keyLine": "278",
+    "prompt": "174 × 5 = ?",
+    "keyLine": "870",
     "parts": [
      {
       "id": "a",
-      "key": "278",
-      "number": 278
+      "key": "870",
+      "number": 870
      }
     ]
    },
@@ -10264,7 +10309,8 @@ export const q1Days: Q1Day[] = [
   "index": 40,
   "date": "2027-02-09",
   "label": "Tue 9 Feb",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -10281,26 +10327,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 7 × 5 = 35, then 70 × 5 = ?",
-    "keyLine": "350",
+    "kind": "mult",
+    "prompt": "58 × 30 = ?",
+    "keyLine": "1740",
     "parts": [
      {
       "id": "a",
-      "key": "350",
-      "number": 350
+      "key": "1740",
+      "number": 1740
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 37 in Roman numerals.",
-    "keyLine": "XXXVII",
+    "kind": "word",
+    "prompt": "Lucas saves AED 21 each week for 10 weeks. Lucas buys a book for AED 55 and a pencil case for AED 39. How much money does Lucas have left?",
+    "keyLine": "AED 116",
     "parts": [
      {
       "id": "a",
-      "key": "XXXVII"
+      "key": "AED 116",
+      "number": 116,
+      "accept": [
+       "116 AED",
+       "AED116"
+      ]
      }
     ]
    },
@@ -10320,13 +10371,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "69 × 8 = ?",
-    "keyLine": "552",
+    "prompt": "57 × 9 = ?",
+    "keyLine": "513",
     "parts": [
      {
       "id": "a",
-      "key": "552",
-      "number": 552
+      "key": "513",
+      "number": 513
      }
     ]
    },
@@ -10516,7 +10567,8 @@ export const q1Days: Q1Day[] = [
   "index": 41,
   "date": "2027-02-10",
   "label": "Wed 10 Feb",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -10533,27 +10585,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × 11 = ?",
-    "keyLine": "77",
+    "kind": "mult",
+    "prompt": "73 × 9 = ?",
+    "keyLine": "657",
     "parts": [
      {
       "id": "a",
-      "key": "77",
-      "number": 77
+      "key": "657",
+      "number": 657
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 4756 to the nearest 100.",
-    "keyLine": "4800",
+    "kind": "percent",
+    "prompt": "What is 75% of 120?",
+    "keyLine": "90",
     "parts": [
      {
       "id": "a",
-      "key": "4800",
-      "number": 4800
+      "key": "90",
+      "number": 90
      }
     ]
    },
@@ -10573,13 +10625,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Each box holds 48 eggs. How many eggs are in 5 boxes?",
-    "keyLine": "240",
+    "prompt": "Each box holds 45 eggs. How many eggs are in 7 boxes?",
+    "keyLine": "315",
     "parts": [
      {
       "id": "a",
-      "key": "240",
-      "number": 240
+      "key": "315",
+      "number": 315
      }
     ]
    },
@@ -10779,6 +10831,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-11",
   "label": "Thu 11 Feb",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -10795,14 +10848,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "18 ÷ 3 = ?",
-    "keyLine": "6",
+    "kind": "mult",
+    "prompt": "385 × 7 = ?",
+    "keyLine": "2695",
     "parts": [
      {
       "id": "a",
-      "key": "6",
-      "number": 6
+      "key": "2695",
+      "number": 2695
      }
     ]
    },
@@ -10968,8 +11021,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Anaya rounds 3553 to the nearest 100 and gets 3500.\nTrue or false? Then write 3553 rounded to the nearest 100.",
-    "keyLine": "True or false? False; Correct answer 3600",
+    "prompt": "Anaya rounds 3553 to the nearest 1000 and gets 3000.\nTrue or false? Then write 3553 rounded to the nearest 1000.",
+    "keyLine": "True or false? False; Correct answer 4000",
     "parts": [
      {
       "id": "a",
@@ -10982,8 +11035,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "3600",
-      "number": 3600
+      "key": "4000",
+      "number": 4000
      }
     ]
    },
@@ -11038,7 +11091,8 @@ export const q1Days: Q1Day[] = [
   "index": 43,
   "date": "2027-02-12",
   "label": "Fri 12 Feb",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -11055,14 +11109,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "6 × ___ = 66\nWhat number goes in the blank?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 8 = 808",
+    "keyLine": "101",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "101",
+      "number": 101
      }
     ]
    },
@@ -11165,16 +11219,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 48. In the sale, 1/4 is taken off the price. What is the sale price?",
-    "keyLine": "36 AED",
+    "kind": "percent",
+    "prompt": "A school bag costs AED 60. In the sale it is 20% off. What is the new price?",
+    "keyLine": "AED 48",
     "parts": [
      {
       "id": "a",
-      "key": "36 AED",
-      "number": 36,
+      "key": "AED 48",
+      "number": 48,
       "accept": [
-       "36AED"
+       "48 AED",
+       "AED48"
       ]
      }
     ]
@@ -11232,8 +11287,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 30 is in the 6 times table.\nThen write the multiple of 6 that is closest to 30.",
-    "keyLine": "True or false? True; Correct answer 30",
+    "prompt": "True or false: 91 is in the 7 times table.\nThen write the multiple of 7 that is closest to 91.",
+    "keyLine": "True or false? True; Correct answer 91",
     "parts": [
      {
       "id": "a",
@@ -11246,8 +11301,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "30",
-      "number": 30
+      "key": "91",
+      "number": 91
      }
     ]
    },
@@ -11303,6 +11358,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-13",
   "label": "Sat 13 Feb",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -11319,27 +11375,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 9 = 7\nWhat number goes in the blank?",
-    "keyLine": "63",
+    "kind": "mult",
+    "prompt": "Multiply 78 by 100, then add 133. What is your answer?",
+    "keyLine": "7933",
     "parts": [
      {
       "id": "a",
-      "key": "63",
-      "number": 63
+      "key": "7933",
+      "number": 7933
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 7522 to the nearest 1000.",
-    "keyLine": "8000",
+    "prompt": "Round 6864 to the nearest 100.",
+    "keyLine": "6900",
     "parts": [
      {
       "id": "a",
-      "key": "8000",
-      "number": 8000
+      "key": "6900",
+      "number": 6900
      }
     ]
    },
@@ -11567,6 +11623,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-14",
   "label": "Sun 14 Feb",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -11583,27 +11640,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n11 × 8\n49 ÷ 7\n7 × 8",
-    "keyLine": "11 × 8 = 88; 49 ÷ 7 = 7; 7 × 8 = 56",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 45 × 25.\nSplit 25 into 20 and 5.",
+    "keyLine": "45 × 20 = 900; 45 × 5 = 225; Total = 1125",
     "parts": [
      {
       "id": "a",
-      "label": "11 × 8 =",
-      "key": "88",
-      "number": 88
+      "label": "45 × 20 =",
+      "key": "900",
+      "number": 900
      },
      {
       "id": "b",
-      "label": "49 ÷ 7 =",
-      "key": "7",
-      "number": 7
+      "label": "45 × 5 =",
+      "key": "225",
+      "number": 225
      },
      {
       "id": "c",
-      "label": "7 × 8 =",
-      "key": "56",
-      "number": 56
+      "label": "Total =",
+      "key": "1125",
+      "number": 1125
      }
     ]
    },
@@ -11635,13 +11692,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "What is 48 × 10?",
-    "keyLine": "480",
+    "prompt": "What is 31 × 70?",
+    "keyLine": "2170",
     "parts": [
      {
       "id": "a",
-      "key": "480",
-      "number": 480
+      "key": "2170",
+      "number": 2170
      }
     ]
    },
@@ -11767,8 +11824,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Maya says: 3 × 10 = 50\nTrue or false? Then write the correct answer to 3 × 10.",
-    "keyLine": "True or false? False; Correct answer 30",
+    "prompt": "Maya says: 66 × 6 = 416\nTrue or false? Then write the correct answer to 66 × 6.",
+    "keyLine": "True or false? False; Correct answer 396",
     "parts": [
      {
       "id": "a",
@@ -11781,8 +11838,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "30",
-      "number": 30
+      "key": "396",
+      "number": 396
      }
     ]
    },
@@ -11843,6 +11900,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-15",
   "label": "Mon 15 Feb",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -11859,14 +11917,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "90 × 9 = ?",
-    "keyLine": "810",
+    "kind": "mult",
+    "prompt": "66 × 50 = ?",
+    "keyLine": "3300",
     "parts": [
      {
       "id": "a",
-      "key": "810",
-      "number": 810
+      "key": "3300",
+      "number": 3300
      }
     ]
    },
@@ -11898,13 +11956,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "229 × 4 = ?",
-    "keyLine": "916",
+    "prompt": "382 × 8 = ?",
+    "keyLine": "3056",
     "parts": [
      {
       "id": "a",
-      "key": "916",
-      "number": 916
+      "key": "3056",
+      "number": 3056
      }
     ]
    },
@@ -12095,6 +12153,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-16",
   "label": "Tue 16 Feb",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -12111,27 +12170,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 3 × 4 = 12, then 30 × 4 = ?",
-    "keyLine": "120",
+    "kind": "mult",
+    "prompt": "34 × 6 = ?",
+    "keyLine": "204",
     "parts": [
      {
       "id": "a",
-      "key": "120",
-      "number": 120
+      "key": "204",
+      "number": 204
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 2200 and 2800?",
-    "keyLine": "2500",
+    "kind": "percent",
+    "prompt": "In a class of 32 children, 25% walk to school. How many children walk to school?",
+    "keyLine": "8",
     "parts": [
      {
       "id": "a",
-      "key": "2500",
-      "number": 2500
+      "key": "8",
+      "number": 8
      }
     ]
    },
@@ -12151,13 +12210,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "51 × 7 = ?",
-    "keyLine": "357",
+    "prompt": "47 × 9 = ?",
+    "keyLine": "423",
     "parts": [
      {
       "id": "a",
-      "key": "357",
-      "number": 357
+      "key": "423",
+      "number": 423
      }
     ]
    },
@@ -12360,7 +12419,8 @@ export const q1Days: Q1Day[] = [
   "index": 48,
   "date": "2027-02-17",
   "label": "Wed 17 Feb",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -12377,26 +12437,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × 7 = ?",
-    "keyLine": "28",
+    "kind": "mult",
+    "prompt": "242 × 5 = ?",
+    "keyLine": "1210",
     "parts": [
      {
       "id": "a",
-      "key": "28",
-      "number": 28
+      "key": "1210",
+      "number": 1210
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 60 in Roman numerals.",
-    "keyLine": "LX",
+    "kind": "word",
+    "prompt": "A school canteen delivery has 9 boxes of 24 oranges. 91 oranges are used for juice and the rest are shared equally between 5 classes. How many oranges does each class get?",
+    "keyLine": "25",
     "parts": [
      {
       "id": "a",
-      "key": "LX"
+      "key": "25",
+      "number": 25
      }
     ]
    },
@@ -12416,13 +12477,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Zara buys 8 packs of cards. Each pack has 74 cards. How many cards is that altogether?",
-    "keyLine": "592",
+    "prompt": "Zara buys 9 packs of cards. Each pack has 72 cards. How many cards is that altogether?",
+    "keyLine": "648",
     "parts": [
      {
       "id": "a",
-      "key": "592",
-      "number": 592
+      "key": "648",
+      "number": 648
      }
     ]
    },
@@ -12619,7 +12680,8 @@ export const q1Days: Q1Day[] = [
   "index": 49,
   "date": "2027-02-18",
   "label": "Thu 18 Feb",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -12636,27 +12698,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "16 ÷ 4 = ?",
-    "keyLine": "4",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 6 = 186",
+    "keyLine": "31",
     "parts": [
      {
       "id": "a",
-      "key": "4",
-      "number": 4
+      "key": "31",
+      "number": 31
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 5274 to the nearest 1000.",
-    "keyLine": "5000",
+    "kind": "percent",
+    "prompt": "What is 20% of AED 90?",
+    "keyLine": "AED 18",
     "parts": [
      {
       "id": "a",
-      "key": "5000",
-      "number": 5000
+      "key": "AED 18",
+      "number": 18,
+      "accept": [
+       "18 AED",
+       "AED18"
+      ]
      }
     ]
    },
@@ -12874,6 +12940,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-19",
   "label": "Fri 19 Feb",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -12890,14 +12957,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × ___ = 84\nWhat number goes in the blank?",
-    "keyLine": "12",
+    "kind": "mult",
+    "prompt": "Multiply 68 by 100, then take away 293. What is your answer?",
+    "keyLine": "6507",
     "parts": [
      {
       "id": "a",
-      "key": "12",
-      "number": 12
+      "key": "6507",
+      "number": 6507
      }
     ]
    },
@@ -13149,7 +13216,8 @@ export const q1Days: Q1Day[] = [
   "index": 51,
   "date": "2027-02-20",
   "label": "Sat 20 Feb",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -13166,14 +13234,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 6 = 9\nWhat number goes in the blank?",
-    "keyLine": "54",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 35 × 18.\nSplit 18 into 10 and 8.",
+    "keyLine": "35 × 10 = 350; 35 × 8 = 280; Total = 630",
     "parts": [
      {
       "id": "a",
-      "key": "54",
-      "number": 54
+      "label": "35 × 10 =",
+      "key": "350",
+      "number": 350
+     },
+     {
+      "id": "b",
+      "label": "35 × 8 =",
+      "key": "280",
+      "number": 280
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "630",
+      "number": 630
      }
     ]
    },
@@ -13269,16 +13350,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 26. In the sale, 1/2 is taken off the price. What is the sale price?",
-    "keyLine": "13 AED",
+    "kind": "percent",
+    "prompt": "A scooter costs AED 60. In the sale it is 20% off. What is the new price?",
+    "keyLine": "AED 48",
     "parts": [
      {
       "id": "a",
-      "key": "13 AED",
-      "number": 13,
+      "key": "AED 48",
+      "number": 48,
       "accept": [
-       "13AED"
+       "48 AED",
+       "AED48"
       ]
      }
     ]
@@ -13342,22 +13424,22 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Ruveer rounds 2013 to the nearest 10 and gets 2020.\nTrue or false? Then write 2013 rounded to the nearest 10.",
-    "keyLine": "True or false? False; Correct answer 2010",
+    "prompt": "Ved rounds 9880 to the nearest 100 and gets 9900.\nTrue or false? Then write 9880 rounded to the nearest 100.",
+    "keyLine": "True or false? True; Correct answer 9900",
     "parts": [
      {
       "id": "a",
       "label": "True or false?",
-      "key": "False",
+      "key": "True",
       "accept": [
-       "F"
+       "T"
       ]
      },
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "2010",
-      "number": 2010
+      "key": "9900",
+      "number": 9900
      }
     ]
    },
@@ -13413,6 +13495,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-21",
   "label": "Sun 21 Feb",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -13429,40 +13512,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n6 × 9\n56 ÷ 8\n8 × 7",
-    "keyLine": "6 × 9 = 54; 56 ÷ 8 = 7; 8 × 7 = 56",
+    "kind": "mult",
+    "prompt": "55 × 60 = ?",
+    "keyLine": "3300",
     "parts": [
      {
       "id": "a",
-      "label": "6 × 9 =",
-      "key": "54",
-      "number": 54
-     },
-     {
-      "id": "b",
-      "label": "56 ÷ 8 =",
-      "key": "7",
-      "number": 7
-     },
-     {
-      "id": "c",
-      "label": "8 × 7 =",
-      "key": "56",
-      "number": 56
+      "key": "3300",
+      "number": 3300
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 6085 to the nearest 100.",
-    "keyLine": "6100",
+    "prompt": "Round 5575 to the nearest 100.",
+    "keyLine": "5600",
     "parts": [
      {
       "id": "a",
-      "key": "6100",
-      "number": 6100
+      "key": "5600",
+      "number": 5600
      }
     ]
    },
@@ -13481,14 +13551,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "divide",
-    "prompt": "What is 5600 ÷ 100?",
-    "keyLine": "56",
+    "kind": "mult2d",
+    "prompt": "What is 18 × 50?",
+    "keyLine": "900",
     "parts": [
      {
       "id": "a",
-      "key": "56",
-      "number": 56
+      "key": "900",
+      "number": 900
      }
     ]
    },
@@ -13607,8 +13677,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 35 is in the 7 times table.\nThen write the multiple of 7 that is closest to 35.",
-    "keyLine": "True or false? True; Correct answer 35",
+    "prompt": "True or false: 96 is in the 8 times table.\nThen write the multiple of 8 that is closest to 96.",
+    "keyLine": "True or false? True; Correct answer 96",
     "parts": [
      {
       "id": "a",
@@ -13621,8 +13691,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "35",
-      "number": 35
+      "key": "96",
+      "number": 96
      }
     ]
    },
@@ -13675,6 +13745,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-22",
   "label": "Mon 22 Feb",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -13691,14 +13762,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "90 × 7 = ?",
-    "keyLine": "630",
+    "kind": "mult",
+    "prompt": "85 × 7 = ?",
+    "keyLine": "595",
     "parts": [
      {
       "id": "a",
-      "key": "630",
-      "number": 630
+      "key": "595",
+      "number": 595
      }
     ]
    },
@@ -13730,13 +13801,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "227 × 3 = ?",
-    "keyLine": "681",
+    "prompt": "372 × 7 = ?",
+    "keyLine": "2604",
     "parts": [
      {
       "id": "a",
-      "key": "681",
-      "number": 681
+      "key": "2604",
+      "number": 2604
      }
     ]
    },
@@ -13930,6 +14001,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-23",
   "label": "Tue 23 Feb",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -13946,14 +14018,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 6 × 8 = 48, then 60 × 8 = ?",
-    "keyLine": "480",
+    "kind": "mult",
+    "prompt": "286 × 7 = ?",
+    "keyLine": "2002",
     "parts": [
      {
       "id": "a",
-      "key": "480",
-      "number": 480
+      "key": "2002",
+      "number": 2002
      }
     ]
    },
@@ -13986,13 +14058,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "74 × 4 = ?",
-    "keyLine": "296",
+    "prompt": "33 × 9 = ?",
+    "keyLine": "297",
     "parts": [
      {
       "id": "a",
-      "key": "296",
-      "number": 296
+      "key": "297",
+      "number": 297
      }
     ]
    },
@@ -14117,8 +14189,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Kabir says: 4 × 8 = 32\nTrue or false? Then write the correct answer to 4 × 8.",
-    "keyLine": "True or false? True; Correct answer 32",
+    "prompt": "Kabir says: 47 × 7 = 329\nTrue or false? Then write the correct answer to 47 × 7.",
+    "keyLine": "True or false? True; Correct answer 329",
     "parts": [
      {
       "id": "a",
@@ -14131,8 +14203,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "32",
-      "number": 32
+      "key": "329",
+      "number": 329
      }
     ]
    },
@@ -14188,6 +14260,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-24",
   "label": "Wed 24 Feb",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -14204,27 +14277,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "9 × 9 = ?",
-    "keyLine": "81",
+    "kind": "mult",
+    "prompt": "9 × ___ = 810\nWhat number goes in the blank?",
+    "keyLine": "90",
     "parts": [
      {
       "id": "a",
-      "key": "81",
-      "number": 81
+      "key": "90",
+      "number": 90
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 700 and 1900?",
-    "keyLine": "1300",
+    "kind": "percent",
+    "prompt": "Omar has AED 250. Omar spends 10% of it. How much money is left?",
+    "keyLine": "AED 225",
     "parts": [
      {
       "id": "a",
-      "key": "1300",
-      "number": 1300
+      "key": "AED 225",
+      "number": 225,
+      "accept": [
+       "225 AED",
+       "AED225"
+      ]
      }
     ]
    },
@@ -14244,13 +14321,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Kabir buys 9 packs of cards. Each pack has 69 cards. How many cards is that altogether?",
-    "keyLine": "621",
+    "prompt": "Kabir buys 9 packs of cards. Each pack has 65 cards. How many cards is that altogether?",
+    "keyLine": "585",
     "parts": [
      {
       "id": "a",
-      "key": "621",
-      "number": 621
+      "key": "585",
+      "number": 585
      }
     ]
    },
@@ -14440,7 +14517,8 @@ export const q1Days: Q1Day[] = [
   "index": 56,
   "date": "2027-02-25",
   "label": "Thu 25 Feb",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -14457,26 +14535,30 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "44 ÷ 11 = ?",
-    "keyLine": "4",
+    "kind": "mult",
+    "prompt": "Multiply 36 by 10, then add 119. What is your answer?",
+    "keyLine": "479",
     "parts": [
      {
       "id": "a",
-      "key": "4",
-      "number": 4
+      "key": "479",
+      "number": 479
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 55 in Roman numerals.",
-    "keyLine": "LV",
+    "kind": "word",
+    "prompt": "Mateo buys 9 packs of 6 bottles of water for the school picnic. Each bottle holds 500 ml. How many litres of water is that altogether?",
+    "keyLine": "27 litres",
     "parts": [
      {
       "id": "a",
-      "key": "LV"
+      "key": "27 litres",
+      "number": 27,
+      "accept": [
+       "27litres"
+      ]
      }
     ]
    },
@@ -14696,7 +14778,8 @@ export const q1Days: Q1Day[] = [
   "index": 57,
   "date": "2027-02-26",
   "label": "Fri 26 Feb",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -14713,27 +14796,40 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "8 × ___ = 88\nWhat number goes in the blank?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 33 × 26.\nSplit 26 into 20 and 6.",
+    "keyLine": "33 × 20 = 660; 33 × 6 = 198; Total = 858",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "label": "33 × 20 =",
+      "key": "660",
+      "number": 660
+     },
+     {
+      "id": "b",
+      "label": "33 × 6 =",
+      "key": "198",
+      "number": 198
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "858",
+      "number": 858
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 1423 to the nearest 1000.",
-    "keyLine": "1000",
+    "kind": "percent",
+    "prompt": "What is 50% of 400?",
+    "keyLine": "200",
     "parts": [
      {
       "id": "a",
-      "key": "1000",
-      "number": 1000
+      "key": "200",
+      "number": 200
      }
     ]
    },
@@ -14966,6 +15062,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-02-27",
   "label": "Sat 27 Feb",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -14982,14 +15079,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 6 = 6\nWhat number goes in the blank?",
-    "keyLine": "36",
+    "kind": "mult",
+    "prompt": "54 × 30 = ?",
+    "keyLine": "1620",
     "parts": [
      {
       "id": "a",
-      "key": "36",
-      "number": 36
+      "key": "1620",
+      "number": 1620
      }
     ]
    },
@@ -15234,7 +15331,8 @@ export const q1Days: Q1Day[] = [
   "index": 59,
   "date": "2027-02-28",
   "label": "Sun 28 Feb",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -15251,27 +15349,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n4 × 8\n77 ÷ 7\n4 × 4",
-    "keyLine": "4 × 8 = 32; 77 ÷ 7 = 11; 4 × 4 = 16",
+    "kind": "mult",
+    "prompt": "76 × 9 = ?",
+    "keyLine": "684",
     "parts": [
      {
       "id": "a",
-      "label": "4 × 8 =",
-      "key": "32",
-      "number": 32
-     },
-     {
-      "id": "b",
-      "label": "77 ÷ 7 =",
-      "key": "11",
-      "number": 11
-     },
-     {
-      "id": "c",
-      "label": "4 × 4 =",
-      "key": "16",
-      "number": 16
+      "key": "684",
+      "number": 684
      }
     ]
    },
@@ -15303,14 +15388,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "mult2d",
-    "prompt": "What is 44 × 100?",
-    "keyLine": "4400",
+    "kind": "divide",
+    "prompt": "What is 4400 ÷ 100?",
+    "keyLine": "44",
     "parts": [
      {
       "id": "a",
-      "key": "4400",
-      "number": 4400
+      "key": "44",
+      "number": 44
      }
     ]
    },
@@ -15361,16 +15446,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 50. In the sale, 1/2 is taken off the price. What is the sale price?",
-    "keyLine": "25 AED",
+    "kind": "percent",
+    "prompt": "A football costs AED 150. In the sale it is 30% off. What is the new price?",
+    "keyLine": "AED 105",
     "parts": [
      {
       "id": "a",
-      "key": "25 AED",
-      "number": 25,
+      "key": "AED 105",
+      "number": 105,
       "accept": [
-       "25AED"
+       "105 AED",
+       "AED105"
       ]
      }
     ]
@@ -15507,6 +15593,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-01",
   "label": "Mon 1 Mar",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -15523,27 +15610,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "30 × 5 = ?",
-    "keyLine": "150",
+    "kind": "mult",
+    "prompt": "234 × 9 = ?",
+    "keyLine": "2106",
     "parts": [
      {
       "id": "a",
-      "key": "150",
-      "number": 150
+      "key": "2106",
+      "number": 2106
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 2284 to the nearest 100.",
-    "keyLine": "2300",
+    "prompt": "Round 2285 to the nearest 1000.",
+    "keyLine": "2000",
     "parts": [
      {
       "id": "a",
-      "key": "2300",
-      "number": 2300
+      "key": "2000",
+      "number": 2000
      }
     ]
    },
@@ -15562,13 +15649,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "189 × 5 = ?",
-    "keyLine": "945",
+    "prompt": "275 × 9 = ?",
+    "keyLine": "2475",
     "parts": [
      {
       "id": "a",
-      "key": "945",
-      "number": 945
+      "key": "2475",
+      "number": 2475
      }
     ]
    },
@@ -15693,8 +15780,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Omar rounds 4382 to the nearest 10 and gets 4380.\nTrue or false? Then write 4382 rounded to the nearest 10.",
-    "keyLine": "True or false? True; Correct answer 4380",
+    "prompt": "Zara rounds 5020 to the nearest 100 and gets 5000.\nTrue or false? Then write 5020 rounded to the nearest 100.",
+    "keyLine": "True or false? True; Correct answer 5000",
     "parts": [
      {
       "id": "a",
@@ -15707,8 +15794,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "4380",
-      "number": 4380
+      "key": "5000",
+      "number": 5000
      }
     ]
    },
@@ -15764,6 +15851,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-02",
   "label": "Tue 2 Mar",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -15780,14 +15868,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 7 × 6 = 42, then 70 × 6 = ?",
-    "keyLine": "420",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 9 = 450",
+    "keyLine": "50",
     "parts": [
      {
       "id": "a",
-      "key": "420",
-      "number": 420
+      "key": "50",
+      "number": 50
      }
     ]
    },
@@ -15820,13 +15908,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "62 × 4 = ?",
-    "keyLine": "248",
+    "prompt": "57 × 7 = ?",
+    "keyLine": "399",
     "parts": [
      {
       "id": "a",
-      "key": "248",
-      "number": 248
+      "key": "399",
+      "number": 399
      }
     ]
    },
@@ -15949,8 +16037,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 37 is in the 7 times table.\nThen write the multiple of 7 that is closest to 37.",
-    "keyLine": "True or false? False; Correct answer 35",
+    "prompt": "True or false: 106 is in the 8 times table.\nThen write the multiple of 8 that is closest to 106.",
+    "keyLine": "True or false? False; Correct answer 104",
     "parts": [
      {
       "id": "a",
@@ -15963,8 +16051,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "35",
-      "number": 35
+      "key": "104",
+      "number": 104
      }
     ]
    },
@@ -16022,6 +16110,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-03",
   "label": "Wed 3 Mar",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -16038,14 +16127,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "8 × 10 = ?",
-    "keyLine": "80",
+    "kind": "mult",
+    "prompt": "Multiply 56 by 100, then add 51. What is your answer?",
+    "keyLine": "5651",
     "parts": [
      {
       "id": "a",
-      "key": "80",
-      "number": 80
+      "key": "5651",
+      "number": 5651
      }
     ]
    },
@@ -16078,13 +16167,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Anaya buys 5 packs of cards. Each pack has 86 cards. How many cards is that altogether?",
-    "keyLine": "430",
+    "prompt": "Anaya buys 8 packs of cards. Each pack has 84 cards. How many cards is that altogether?",
+    "keyLine": "672",
     "parts": [
      {
       "id": "a",
-      "key": "430",
-      "number": 430
+      "key": "672",
+      "number": 672
      }
     ]
    },
@@ -16278,6 +16367,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-04",
   "label": "Thu 4 Mar",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -16294,27 +16384,43 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "72 ÷ 12 = ?",
-    "keyLine": "6",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 50 × 17.\nSplit 17 into 10 and 7.",
+    "keyLine": "50 × 10 = 500; 50 × 7 = 350; Total = 850",
     "parts": [
      {
       "id": "a",
-      "key": "6",
-      "number": 6
+      "label": "50 × 10 =",
+      "key": "500",
+      "number": 500
+     },
+     {
+      "id": "b",
+      "label": "50 × 7 =",
+      "key": "350",
+      "number": 350
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "850",
+      "number": 850
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 2400 and 3400?",
-    "keyLine": "2900",
+    "kind": "percent",
+    "prompt": "Reem scores 14 out of 20 in a maths test. What percentage is that?",
+    "keyLine": "70 %",
     "parts": [
      {
       "id": "a",
-      "key": "2900",
-      "number": 2900
+      "key": "70 %",
+      "number": 70,
+      "accept": [
+       "70%"
+      ]
      }
     ]
    },
@@ -16459,8 +16565,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Ved says: 8 × 6 = 48\nTrue or false? Then write the correct answer to 8 × 6.",
-    "keyLine": "True or false? True; Correct answer 48",
+    "prompt": "Ved says: 35 × 9 = 315\nTrue or false? Then write the correct answer to 35 × 9.",
+    "keyLine": "True or false? True; Correct answer 315",
     "parts": [
      {
       "id": "a",
@@ -16473,8 +16579,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "48",
-      "number": 48
+      "key": "315",
+      "number": 315
      }
     ]
    },
@@ -16529,7 +16635,8 @@ export const q1Days: Q1Day[] = [
   "index": 64,
   "date": "2027-03-05",
   "label": "Fri 5 Mar",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -16546,26 +16653,34 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × ___ = 35\nWhat number goes in the blank?",
-    "keyLine": "5",
+    "kind": "mult",
+    "prompt": "53 × 20 = ?",
+    "keyLine": "1060",
     "parts": [
      {
       "id": "a",
-      "key": "5",
-      "number": 5
+      "key": "1060",
+      "number": 1060
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 91 in Roman numerals.",
-    "keyLine": "XCI",
+    "kind": "word",
+    "prompt": "A pack of 12 pencils costs AED 24. How much does 1 pencil cost? How much would 21 pencils cost?",
+    "keyLine": "1 pencil AED 2; 21 pencils AED 42",
     "parts": [
      {
       "id": "a",
-      "key": "XCI"
+      "label": "1 pencil",
+      "key": "AED 2",
+      "number": 2
+     },
+     {
+      "id": "b",
+      "label": "21 pencils",
+      "key": "AED 42",
+      "number": 42
      }
     ]
    },
@@ -16791,7 +16906,8 @@ export const q1Days: Q1Day[] = [
   "index": 65,
   "date": "2027-03-06",
   "label": "Sat 6 Mar",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -16808,27 +16924,30 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 4 = 4\nWhat number goes in the blank?",
-    "keyLine": "16",
+    "kind": "mult",
+    "prompt": "66 × 8 = ?",
+    "keyLine": "528",
     "parts": [
      {
       "id": "a",
-      "key": "16",
-      "number": 16
+      "key": "528",
+      "number": 528
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 8878 to the nearest 10.",
-    "keyLine": "8880",
+    "kind": "percent",
+    "prompt": "Mia scores 37 out of 50 in a maths test. What percentage is that?",
+    "keyLine": "74 %",
     "parts": [
      {
       "id": "a",
-      "key": "8880",
-      "number": 8880
+      "key": "74 %",
+      "number": 74,
+      "accept": [
+       "74%"
+      ]
      }
     ]
    },
@@ -17052,6 +17171,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-07",
   "label": "Sun 7 Mar",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -17068,27 +17188,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n3 × 7\n81 ÷ 9\n7 × 10",
-    "keyLine": "3 × 7 = 21; 81 ÷ 9 = 9; 7 × 10 = 70",
+    "kind": "mult",
+    "prompt": "153 × 7 = ?",
+    "keyLine": "1071",
     "parts": [
      {
       "id": "a",
-      "label": "3 × 7 =",
-      "key": "21",
-      "number": 21
-     },
-     {
-      "id": "b",
-      "label": "81 ÷ 9 =",
-      "key": "9",
-      "number": 9
-     },
-     {
-      "id": "c",
-      "label": "7 × 10 =",
-      "key": "70",
-      "number": 70
+      "key": "1071",
+      "number": 1071
      }
     ]
    },
@@ -17120,14 +17227,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "divide",
-    "prompt": "What is 250 ÷ 10?",
-    "keyLine": "25",
+    "kind": "mult2d",
+    "prompt": "What is 74 × 20?",
+    "keyLine": "1480",
     "parts": [
      {
       "id": "a",
-      "key": "25",
-      "number": 25
+      "key": "1480",
+      "number": 1480
      }
     ]
    },
@@ -17331,7 +17438,8 @@ export const q1Days: Q1Day[] = [
   "index": 67,
   "date": "2027-03-08",
   "label": "Mon 8 Mar",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -17348,14 +17456,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "90 × 5 = ?",
-    "keyLine": "450",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 9 = 360",
+    "keyLine": "40",
     "parts": [
      {
       "id": "a",
-      "key": "450",
-      "number": 450
+      "key": "40",
+      "number": 40
      }
     ]
    },
@@ -17390,13 +17498,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "168 × 5 = ?",
-    "keyLine": "840",
+    "prompt": "217 × 8 = ?",
+    "keyLine": "1736",
     "parts": [
      {
       "id": "a",
-      "key": "840",
-      "number": 840
+      "key": "1736",
+      "number": 1736
      }
     ]
    },
@@ -17449,16 +17557,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 36. In the sale, 1/2 is taken off the price. What is the sale price?",
-    "keyLine": "18 AED",
+    "kind": "percent",
+    "prompt": "A board game costs AED 80. In the sale it is 25% off. What is the new price?",
+    "keyLine": "AED 60",
     "parts": [
      {
       "id": "a",
-      "key": "18 AED",
-      "number": 18,
+      "key": "AED 60",
+      "number": 60,
       "accept": [
-       "18AED"
+       "60 AED",
+       "AED60"
       ]
      }
     ]
@@ -17589,6 +17698,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-09",
   "label": "Tue 9 Mar",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -17605,27 +17715,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 11 × 9 = 99, then 110 × 9 = ?",
-    "keyLine": "990",
+    "kind": "mult",
+    "prompt": "Multiply 84 by 10, then add 232. What is your answer?",
+    "keyLine": "1072",
     "parts": [
      {
       "id": "a",
-      "key": "990",
-      "number": 990
+      "key": "1072",
+      "number": 1072
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 8546 to the nearest 10.",
-    "keyLine": "8550",
+    "prompt": "Round 8546 to the nearest 1000.",
+    "keyLine": "9000",
     "parts": [
      {
       "id": "a",
-      "key": "8550",
-      "number": 8550
+      "key": "9000",
+      "number": 9000
      }
     ]
    },
@@ -17645,13 +17755,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "76 × 8 = ?",
-    "keyLine": "608",
+    "prompt": "65 × 9 = ?",
+    "keyLine": "585",
     "parts": [
      {
       "id": "a",
-      "key": "608",
-      "number": 608
+      "key": "585",
+      "number": 585
      }
     ]
    },
@@ -17844,6 +17954,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-10",
   "label": "Wed 10 Mar",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -17860,14 +17971,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "12 × 5 = ?",
-    "keyLine": "60",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 52 × 16.\nSplit 16 into 10 and 6.",
+    "keyLine": "52 × 10 = 520; 52 × 6 = 312; Total = 832",
     "parts": [
      {
       "id": "a",
-      "key": "60",
-      "number": 60
+      "label": "52 × 10 =",
+      "key": "520",
+      "number": 520
+     },
+     {
+      "id": "b",
+      "label": "52 × 6 =",
+      "key": "312",
+      "number": 312
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "832",
+      "number": 832
      }
     ]
    },
@@ -17900,13 +18024,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Kabir buys 5 packs of cards. Each pack has 87 cards. How many cards is that altogether?",
-    "keyLine": "435",
+    "prompt": "Kabir buys 7 packs of cards. Each pack has 85 cards. How many cards is that altogether?",
+    "keyLine": "595",
     "parts": [
      {
       "id": "a",
-      "key": "435",
-      "number": 435
+      "key": "595",
+      "number": 595
      }
     ]
    },
@@ -18035,8 +18159,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Mia rounds 2021 to the nearest 10 and gets 2020.\nTrue or false? Then write 2021 rounded to the nearest 10.",
-    "keyLine": "True or false? True; Correct answer 2020",
+    "prompt": "Mia rounds 2021 to the nearest 100 and gets 2000.\nTrue or false? Then write 2021 rounded to the nearest 100.",
+    "keyLine": "True or false? True; Correct answer 2000",
     "parts": [
      {
       "id": "a",
@@ -18049,8 +18173,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "2020",
-      "number": 2020
+      "key": "2000",
+      "number": 2000
      }
     ]
    },
@@ -18106,6 +18230,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-11",
   "label": "Thu 11 Mar",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -18122,14 +18247,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "64 ÷ 8 = ?",
-    "keyLine": "8",
+    "kind": "mult",
+    "prompt": "60 × 40 = ?",
+    "keyLine": "2400",
     "parts": [
      {
       "id": "a",
-      "key": "8",
-      "number": 8
+      "key": "2400",
+      "number": 2400
      }
     ]
    },
@@ -18294,8 +18419,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 73 is in the 8 times table.\nThen write the multiple of 8 that is closest to 73.",
-    "keyLine": "True or false? False; Correct answer 72",
+    "prompt": "True or false: 208 is in the 9 times table.\nThen write the multiple of 9 that is closest to 208.",
+    "keyLine": "True or false? False; Correct answer 207",
     "parts": [
      {
       "id": "a",
@@ -18308,8 +18433,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "72",
-      "number": 72
+      "key": "207",
+      "number": 207
      }
     ]
    },
@@ -18365,6 +18490,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-12",
   "label": "Fri 12 Mar",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -18381,27 +18507,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × ___ = 49\nWhat number goes in the blank?",
-    "keyLine": "7",
+    "kind": "mult",
+    "prompt": "77 × 7 = ?",
+    "keyLine": "539",
     "parts": [
      {
       "id": "a",
-      "key": "7",
-      "number": 7
+      "key": "539",
+      "number": 539
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 1500 and 2700?",
-    "keyLine": "2100",
+    "kind": "percent",
+    "prompt": "A school bag costs AED 300. In the sale it is 20% off. What is the new price?",
+    "keyLine": "AED 240",
     "parts": [
      {
       "id": "a",
-      "key": "2100",
-      "number": 2100
+      "key": "AED 240",
+      "number": 240,
+      "accept": [
+       "240 AED",
+       "AED240"
+      ]
      }
     ]
    },
@@ -18632,7 +18762,8 @@ export const q1Days: Q1Day[] = [
   "index": 72,
   "date": "2027-03-13",
   "label": "Sat 13 Mar",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -18649,26 +18780,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 12 = 5\nWhat number goes in the blank?",
-    "keyLine": "60",
+    "kind": "mult",
+    "prompt": "194 × 9 = ?",
+    "keyLine": "1746",
     "parts": [
      {
       "id": "a",
-      "key": "60",
-      "number": 60
+      "key": "1746",
+      "number": 1746
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 97 in Roman numerals.",
-    "keyLine": "XCVII",
+    "kind": "word",
+    "prompt": "At the school bake sale, Mateo sells 34 cupcakes for AED 2 each and 21 cookies for AED 1 each. Mateo gives AED 15 to the charity box. How much money does Mateo have left?",
+    "keyLine": "AED 74",
     "parts": [
      {
       "id": "a",
-      "key": "XCVII"
+      "key": "AED 74",
+      "number": 74,
+      "accept": [
+       "74 AED",
+       "AED74"
+      ]
      }
     ]
    },
@@ -18821,8 +18957,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Omar says: 7 × 6 = 42\nTrue or false? Then write the correct answer to 7 × 6.",
-    "keyLine": "True or false? True; Correct answer 42",
+    "prompt": "Omar says: 36 × 8 = 288\nTrue or false? Then write the correct answer to 36 × 8.",
+    "keyLine": "True or false? True; Correct answer 288",
     "parts": [
      {
       "id": "a",
@@ -18835,8 +18971,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "42",
-      "number": 42
+      "key": "288",
+      "number": 288
      }
     ]
    },
@@ -18888,7 +19024,8 @@ export const q1Days: Q1Day[] = [
   "index": 73,
   "date": "2027-03-14",
   "label": "Sun 14 Mar",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -18905,40 +19042,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n7 × 6\n18 ÷ 3\n7 × 8",
-    "keyLine": "7 × 6 = 42; 18 ÷ 3 = 6; 7 × 8 = 56",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 7 = 490",
+    "keyLine": "70",
     "parts": [
      {
       "id": "a",
-      "label": "7 × 6 =",
-      "key": "42",
-      "number": 42
-     },
-     {
-      "id": "b",
-      "label": "18 ÷ 3 =",
-      "key": "6",
-      "number": 6
-     },
-     {
-      "id": "c",
-      "label": "7 × 8 =",
-      "key": "56",
-      "number": 56
+      "key": "70",
+      "number": 70
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 2799 to the nearest 10.",
-    "keyLine": "2800",
+    "kind": "percent",
+    "prompt": "A scooter costs AED 100. In the sale it is 10% off. What is the new price?",
+    "keyLine": "AED 90",
     "parts": [
      {
       "id": "a",
-      "key": "2800",
-      "number": 2800
+      "key": "AED 90",
+      "number": 90,
+      "accept": [
+       "90 AED",
+       "AED90"
+      ]
      }
     ]
    },
@@ -18958,13 +19086,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "What is 82 × 10?",
-    "keyLine": "820",
+    "prompt": "What is 25 × 70?",
+    "keyLine": "1750",
     "parts": [
      {
       "id": "a",
-      "key": "820",
-      "number": 820
+      "key": "1750",
+      "number": 1750
      }
     ]
    },
@@ -19150,6 +19278,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-15",
   "label": "Mon 15 Mar",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -19166,14 +19295,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "70 × 5 = ?",
-    "keyLine": "350",
+    "kind": "mult",
+    "prompt": "Multiply 64 by 100, then add 73. What is your answer?",
+    "keyLine": "6473",
     "parts": [
      {
       "id": "a",
-      "key": "350",
-      "number": 350
+      "key": "6473",
+      "number": 6473
      }
     ]
    },
@@ -19205,13 +19334,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "196 × 5 = ?",
-    "keyLine": "980",
+    "prompt": "252 × 9 = ?",
+    "keyLine": "2268",
     "parts": [
      {
       "id": "a",
-      "key": "980",
-      "number": 980
+      "key": "2268",
+      "number": 2268
      }
     ]
    },
@@ -19415,7 +19544,8 @@ export const q1Days: Q1Day[] = [
   "index": 75,
   "date": "2027-03-16",
   "label": "Tue 16 Mar",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -19432,14 +19562,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 12 × 10 = 120, then 120 × 10 = ?",
-    "keyLine": "1200",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 53 × 27.\nSplit 27 into 20 and 7.",
+    "keyLine": "53 × 20 = 1060; 53 × 7 = 371; Total = 1431",
     "parts": [
      {
       "id": "a",
-      "key": "1200",
-      "number": 1200
+      "label": "53 × 20 =",
+      "key": "1060",
+      "number": 1060
+     },
+     {
+      "id": "b",
+      "label": "53 × 7 =",
+      "key": "371",
+      "number": 371
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "1431",
+      "number": 1431
      }
     ]
    },
@@ -19472,13 +19615,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "68 × 7 = ?",
-    "keyLine": "476",
+    "prompt": "62 × 9 = ?",
+    "keyLine": "558",
     "parts": [
      {
       "id": "a",
-      "key": "476",
-      "number": 476
+      "key": "558",
+      "number": 558
      }
     ]
    },
@@ -19533,16 +19676,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 185. In the sale, 1/5 is taken off the price. What is the sale price?",
-    "keyLine": "148 AED",
+    "kind": "percent",
+    "prompt": "A restaurant bill is AED 400. The family adds a 10% tip. How much do they pay altogether?",
+    "keyLine": "AED 440",
     "parts": [
      {
       "id": "a",
-      "key": "148 AED",
-      "number": 148,
+      "key": "AED 440",
+      "number": 440,
       "accept": [
-       "148AED"
+       "440 AED",
+       "AED440"
       ]
      }
     ]
@@ -19679,6 +19823,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-17",
   "label": "Wed 17 Mar",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -19695,27 +19840,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "3 × 7 = ?",
-    "keyLine": "21",
+    "kind": "mult",
+    "prompt": "34 × 40 = ?",
+    "keyLine": "1360",
     "parts": [
      {
       "id": "a",
-      "key": "21",
-      "number": 21
+      "key": "1360",
+      "number": 1360
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 4072 to the nearest 10.",
-    "keyLine": "4070",
+    "prompt": "Round 4073 to the nearest 1000.",
+    "keyLine": "4000",
     "parts": [
      {
       "id": "a",
-      "key": "4070",
-      "number": 4070
+      "key": "4000",
+      "number": 4000
      }
     ]
    },
@@ -19735,13 +19880,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Maya buys 8 packs of cards. Each pack has 59 cards. How many cards is that altogether?",
-    "keyLine": "472",
+    "prompt": "Maya buys 9 packs of cards. Each pack has 52 cards. How many cards is that altogether?",
+    "keyLine": "468",
     "parts": [
      {
       "id": "a",
-      "key": "472",
-      "number": 472
+      "key": "468",
+      "number": 468
      }
     ]
    },
@@ -19930,6 +20075,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-18",
   "label": "Thu 18 Mar",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -19946,14 +20092,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "84 ÷ 12 = ?",
-    "keyLine": "7",
+    "kind": "mult",
+    "prompt": "88 × 7 = ?",
+    "keyLine": "616",
     "parts": [
      {
       "id": "a",
-      "key": "7",
-      "number": 7
+      "key": "616",
+      "number": 616
      }
     ]
    },
@@ -20193,6 +20339,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-19",
   "label": "Fri 19 Mar",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -20209,14 +20356,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "3 × ___ = 24\nWhat number goes in the blank?",
-    "keyLine": "8",
+    "kind": "mult",
+    "prompt": "346 × 5 = ?",
+    "keyLine": "1730",
     "parts": [
      {
       "id": "a",
-      "key": "8",
-      "number": 8
+      "key": "1730",
+      "number": 1730
      }
     ]
    },
@@ -20393,8 +20540,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Anaya rounds 5720 to the nearest 100 and gets 5800.\nTrue or false? Then write 5720 rounded to the nearest 100.",
-    "keyLine": "True or false? False; Correct answer 5700",
+    "prompt": "Anaya rounds 5720 to the nearest 1000 and gets 5000.\nTrue or false? Then write 5720 rounded to the nearest 1000.",
+    "keyLine": "True or false? False; Correct answer 6000",
     "parts": [
      {
       "id": "a",
@@ -20407,8 +20554,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "5700",
-      "number": 5700
+      "key": "6000",
+      "number": 6000
      }
     ]
    },
@@ -20464,6 +20611,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-20",
   "label": "Sat 20 Mar",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -20480,27 +20628,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 4 = 8\nWhat number goes in the blank?",
-    "keyLine": "32",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 6 = 702",
+    "keyLine": "117",
     "parts": [
      {
       "id": "a",
-      "key": "32",
-      "number": 32
+      "key": "117",
+      "number": 117
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 410 and 510?",
-    "keyLine": "460",
+    "kind": "percent",
+    "prompt": "A restaurant bill is AED 300. The family adds a 20% tip. How much do they pay altogether?",
+    "keyLine": "AED 360",
     "parts": [
      {
       "id": "a",
-      "key": "460",
-      "number": 460
+      "key": "AED 360",
+      "number": 360,
+      "accept": [
+       "360 AED",
+       "AED360"
+      ]
      }
     ]
    },
@@ -20654,8 +20806,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 97 is in the 8 times table.\nThen write the multiple of 8 that is closest to 97.",
-    "keyLine": "True or false? False; Correct answer 96",
+    "prompt": "True or false: 262 is in the 9 times table.\nThen write the multiple of 9 that is closest to 262.",
+    "keyLine": "True or false? False; Correct answer 261",
     "parts": [
      {
       "id": "a",
@@ -20668,8 +20820,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "96",
-      "number": 96
+      "key": "261",
+      "number": 261
      }
     ]
    },
@@ -20726,7 +20878,8 @@ export const q1Days: Q1Day[] = [
   "index": 80,
   "date": "2027-03-21",
   "label": "Sun 21 Mar",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -20743,39 +20896,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n3 × 9\n64 ÷ 8\n12 × 6",
-    "keyLine": "3 × 9 = 27; 64 ÷ 8 = 8; 12 × 6 = 72",
+    "kind": "mult",
+    "prompt": "Multiply 90 by 100, then take away 37. What is your answer?",
+    "keyLine": "8963",
     "parts": [
      {
       "id": "a",
-      "label": "3 × 9 =",
-      "key": "27",
-      "number": 27
-     },
-     {
-      "id": "b",
-      "label": "64 ÷ 8 =",
-      "key": "8",
-      "number": 8
-     },
-     {
-      "id": "c",
-      "label": "12 × 6 =",
-      "key": "72",
-      "number": 72
+      "key": "8963",
+      "number": 8963
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 15 in Roman numerals.",
-    "keyLine": "XV",
+    "kind": "word",
+    "prompt": "Entry to the Global Village costs AED 35 per person. A family of 5 pays for entry and AED 20 for parking, and pays with AED 200. How much change does the family get?",
+    "keyLine": "AED 5",
     "parts": [
      {
       "id": "a",
-      "key": "XV"
+      "key": "AED 5",
+      "number": 5,
+      "accept": [
+       "5 AED",
+       "AED5"
+      ]
      }
     ]
    },
@@ -20794,14 +20939,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "mult2d",
-    "prompt": "What is 42 × 100?",
-    "keyLine": "4200",
+    "kind": "divide",
+    "prompt": "What is 4200 ÷ 100?",
+    "keyLine": "42",
     "parts": [
      {
       "id": "a",
-      "key": "4200",
-      "number": 4200
+      "key": "42",
+      "number": 42
      }
     ]
    },
@@ -20987,7 +21132,8 @@ export const q1Days: Q1Day[] = [
   "index": 81,
   "date": "2027-03-22",
   "label": "Mon 22 Mar",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -21004,27 +21150,44 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "60 × 7 = ?",
-    "keyLine": "420",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 33 × 21.\nSplit 21 into 20 and 1.",
+    "keyLine": "33 × 20 = 660; 33 × 1 = 33; Total = 693",
     "parts": [
      {
       "id": "a",
-      "key": "420",
-      "number": 420
+      "label": "33 × 20 =",
+      "key": "660",
+      "number": 660
+     },
+     {
+      "id": "b",
+      "label": "33 × 1 =",
+      "key": "33",
+      "number": 33
+     },
+     {
+      "id": "c",
+      "label": "Total =",
+      "key": "693",
+      "number": 693
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 9642 to the nearest 100.",
-    "keyLine": "9600",
+    "kind": "percent",
+    "prompt": "Reem has AED 60. Reem spends 75% of it. How much money is left?",
+    "keyLine": "AED 15",
     "parts": [
      {
       "id": "a",
-      "key": "9600",
-      "number": 9600
+      "key": "AED 15",
+      "number": 15,
+      "accept": [
+       "15 AED",
+       "AED15"
+      ]
      }
     ]
    },
@@ -21043,13 +21206,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "150 × 5 = ?",
-    "keyLine": "750",
+    "prompt": "162 × 9 = ?",
+    "keyLine": "1458",
     "parts": [
      {
       "id": "a",
-      "key": "750",
-      "number": 750
+      "key": "1458",
+      "number": 1458
      }
     ]
    },
@@ -21170,8 +21333,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Mia says: 3 × 7 = 22\nTrue or false? Then write the correct answer to 3 × 7.",
-    "keyLine": "True or false? False; Correct answer 21",
+    "prompt": "Mia says: 45 × 6 = 170\nTrue or false? Then write the correct answer to 45 × 6.",
+    "keyLine": "True or false? False; Correct answer 270",
     "parts": [
      {
       "id": "a",
@@ -21184,8 +21347,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "21",
-      "number": 21
+      "key": "270",
+      "number": 270
      }
     ]
    },
@@ -21246,6 +21409,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-23",
   "label": "Tue 23 Mar",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -21262,14 +21426,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 9 × 10 = 90, then 90 × 10 = ?",
-    "keyLine": "900",
+    "kind": "mult",
+    "prompt": "69 × 60 = ?",
+    "keyLine": "4140",
     "parts": [
      {
       "id": "a",
-      "key": "900",
-      "number": 900
+      "key": "4140",
+      "number": 4140
      }
     ]
    },
@@ -21302,13 +21466,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "61 × 5 = ?",
-    "keyLine": "305",
+    "prompt": "53 × 7 = ?",
+    "keyLine": "371",
     "parts": [
      {
       "id": "a",
-      "key": "305",
-      "number": 305
+      "key": "371",
+      "number": 371
      }
     ]
    },
@@ -21495,7 +21659,8 @@ export const q1Days: Q1Day[] = [
   "index": 83,
   "date": "2027-03-24",
   "label": "Wed 24 Mar",
-  "topic": "Time + Place value and rounding",
+  "topic": "Time + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -21512,14 +21677,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "11 × 4 = ?",
-    "keyLine": "44",
+    "kind": "mult",
+    "prompt": "37 × 9 = ?",
+    "keyLine": "333",
     "parts": [
      {
       "id": "a",
-      "key": "44",
-      "number": 44
+      "key": "333",
+      "number": 333
      }
     ]
    },
@@ -21552,13 +21717,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Each box holds 63 eggs. How many eggs are in 4 boxes?",
-    "keyLine": "252",
+    "prompt": "Each box holds 55 eggs. How many eggs are in 6 boxes?",
+    "keyLine": "330",
     "parts": [
      {
       "id": "a",
-      "key": "252",
-      "number": 252
+      "key": "330",
+      "number": 330
      }
     ]
    },
@@ -21609,16 +21774,17 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 9,
-    "kind": "money",
-    "prompt": "A game costs AED 280. In the sale, 6/10 is taken off the price. What is the sale price?",
-    "keyLine": "112 AED",
+    "kind": "percent",
+    "prompt": "Aarav has AED 150. Aarav spends 30% of it. How much money is left?",
+    "keyLine": "AED 105",
     "parts": [
      {
       "id": "a",
-      "key": "112 AED",
-      "number": 112,
+      "key": "AED 105",
+      "number": 105,
       "accept": [
-       "112AED"
+       "105 AED",
+       "AED105"
       ]
      }
     ]
@@ -21758,6 +21924,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-25",
   "label": "Thu 25 Mar",
   "topic": "Measures + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -21774,27 +21941,27 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "42 ÷ 7 = ?",
-    "keyLine": "6",
+    "kind": "mult",
+    "prompt": "435 × 8 = ?",
+    "keyLine": "3480",
     "parts": [
      {
       "id": "a",
-      "key": "6",
-      "number": 6
+      "key": "3480",
+      "number": 3480
      }
     ]
    },
    {
     "n": 3,
     "kind": "round",
-    "prompt": "Round 1717 to the nearest 10.",
-    "keyLine": "1720",
+    "prompt": "Round 1616 to the nearest 1000.",
+    "keyLine": "2000",
     "parts": [
      {
       "id": "a",
-      "key": "1720",
-      "number": 1720
+      "key": "2000",
+      "number": 2000
      }
     ]
    },
@@ -22020,6 +22187,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-26",
   "label": "Fri 26 Mar",
   "topic": "Money + Data",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -22036,14 +22204,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "11 × ___ = 110\nWhat number goes in the blank?",
-    "keyLine": "10",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 6 = 234",
+    "keyLine": "39",
     "parts": [
      {
       "id": "a",
-      "key": "10",
-      "number": 10
+      "key": "39",
+      "number": 39
      }
     ]
    },
@@ -22284,6 +22452,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-27",
   "label": "Sat 27 Mar",
   "topic": "Perimeter + Fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -22300,14 +22469,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 4 = 7\nWhat number goes in the blank?",
-    "keyLine": "28",
+    "kind": "mult",
+    "prompt": "Multiply 49 by 10, then take away 215. What is your answer?",
+    "keyLine": "275",
     "parts": [
      {
       "id": "a",
-      "key": "28",
-      "number": 28
+      "key": "275",
+      "number": 275
      }
     ]
    },
@@ -22557,6 +22726,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-28",
   "label": "Sun 28 Mar",
   "topic": "Data + Money",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -22573,40 +22743,40 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n3 × 6\n63 ÷ 9\n4 × 10",
-    "keyLine": "3 × 6 = 18; 63 ÷ 9 = 7; 4 × 10 = 40",
+    "kind": "mult",
+    "prompt": "Use the grid method to work out 53 × 29.\nSplit 29 into 20 and 9.",
+    "keyLine": "53 × 20 = 1060; 53 × 9 = 477; Total = 1537",
     "parts": [
      {
       "id": "a",
-      "label": "3 × 6 =",
-      "key": "18",
-      "number": 18
+      "label": "53 × 20 =",
+      "key": "1060",
+      "number": 1060
      },
      {
       "id": "b",
-      "label": "63 ÷ 9 =",
-      "key": "7",
-      "number": 7
+      "label": "53 × 9 =",
+      "key": "477",
+      "number": 477
      },
      {
       "id": "c",
-      "label": "4 × 10 =",
-      "key": "40",
-      "number": 40
+      "label": "Total =",
+      "key": "1537",
+      "number": 1537
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 500 and 620?",
-    "keyLine": "560",
+    "kind": "percent",
+    "prompt": "In a class of 100 children, 50% walk to school. How many children walk to school?",
+    "keyLine": "50",
     "parts": [
      {
       "id": "a",
-      "key": "560",
-      "number": 560
+      "key": "50",
+      "number": 50
      }
     ]
    },
@@ -22625,14 +22795,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 5,
-    "kind": "divide",
-    "prompt": "What is 750 ÷ 10?",
-    "keyLine": "75",
+    "kind": "mult2d",
+    "prompt": "What is 57 × 70?",
+    "keyLine": "3990",
     "parts": [
      {
       "id": "a",
-      "key": "75",
-      "number": 75
+      "key": "3990",
+      "number": 3990
      }
     ]
    },
@@ -22829,7 +22999,8 @@ export const q1Days: Q1Day[] = [
   "index": 88,
   "date": "2027-03-29",
   "label": "Mon 29 Mar",
-  "topic": "True or false + Place value and rounding",
+  "topic": "True or false + Number and percentages",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -22846,26 +23017,30 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "110 × 10 = ?",
-    "keyLine": "1100",
+    "kind": "mult",
+    "prompt": "80 × 60 = ?",
+    "keyLine": "4800",
     "parts": [
      {
       "id": "a",
-      "key": "1100",
-      "number": 1100
+      "key": "4800",
+      "number": 4800
      }
     ]
    },
    {
     "n": 3,
-    "kind": "romanNum",
-    "prompt": "Write 79 in Roman numerals.",
-    "keyLine": "LXXIX",
+    "kind": "word",
+    "prompt": "At sports day, Hamdan runs 7 laps of a track that is 400 m long and Maya runs 2 laps of the same track. How many metres further does Hamdan run than Maya?",
+    "keyLine": "2000 m",
     "parts": [
      {
       "id": "a",
-      "key": "LXXIX"
+      "key": "2000 m",
+      "number": 2000,
+      "accept": [
+       "2000m"
+      ]
      }
     ]
    },
@@ -22884,13 +23059,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "259 × 2 = ?",
-    "keyLine": "518",
+    "prompt": "425 × 6 = ?",
+    "keyLine": "2550",
     "parts": [
      {
       "id": "a",
-      "key": "518",
-      "number": 518
+      "key": "2550",
+      "number": 2550
      }
     ]
    },
@@ -23012,8 +23187,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "True or false: 67 is in the 7 times table.\nThen write the multiple of 7 that is closest to 67.",
-    "keyLine": "True or false? False; Correct answer 70",
+    "prompt": "True or false: 197 is in the 8 times table.\nThen write the multiple of 8 that is closest to 197.",
+    "keyLine": "True or false? False; Correct answer 200",
     "parts": [
      {
       "id": "a",
@@ -23026,8 +23201,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "70",
-      "number": 70
+      "key": "200",
+      "number": 200
      }
     ]
    },
@@ -23079,7 +23254,8 @@ export const q1Days: Q1Day[] = [
   "index": 89,
   "date": "2027-03-30",
   "label": "Tue 30 Mar",
-  "topic": "Place value and rounding + Time",
+  "topic": "Number and percentages + Time",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -23096,27 +23272,31 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "If 3 × 9 = 27, then 30 × 9 = ?",
-    "keyLine": "270",
+    "kind": "mult",
+    "prompt": "75 × 6 = ?",
+    "keyLine": "450",
     "parts": [
      {
       "id": "a",
-      "key": "270",
-      "number": 270
+      "key": "450",
+      "number": 450
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 7332 to the nearest 10.",
-    "keyLine": "7330",
+    "kind": "percent",
+    "prompt": "A restaurant bill is AED 120. The family adds a 25% tip. How much do they pay altogether?",
+    "keyLine": "AED 150",
     "parts": [
      {
       "id": "a",
-      "key": "7330",
-      "number": 7330
+      "key": "AED 150",
+      "number": 150,
+      "accept": [
+       "150 AED",
+       "AED150"
+      ]
      }
     ]
    },
@@ -23136,13 +23316,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "87 × 6 = ?",
-    "keyLine": "522",
+    "prompt": "84 × 8 = ?",
+    "keyLine": "672",
     "parts": [
      {
       "id": "a",
-      "key": "522",
-      "number": 522
+      "key": "672",
+      "number": 672
      }
     ]
    },
@@ -23334,6 +23514,7 @@ export const q1Days: Q1Day[] = [
   "date": "2027-03-31",
   "label": "Wed 31 Mar",
   "topic": "Fractions + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -23350,14 +23531,14 @@ export const q1Days: Q1Day[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × 9 = ?",
-    "keyLine": "63",
+    "kind": "mult",
+    "prompt": "368 × 7 = ?",
+    "keyLine": "2576",
     "parts": [
      {
       "id": "a",
-      "key": "63",
-      "number": 63
+      "key": "2576",
+      "number": 2576
      }
     ]
    },
@@ -23390,13 +23571,13 @@ export const q1Days: Q1Day[] = [
    {
     "n": 5,
     "kind": "mult2d",
-    "prompt": "Mia buys 5 packs of cards. Each pack has 91 cards. How many cards is that altogether?",
-    "keyLine": "455",
+    "prompt": "Mia buys 7 packs of cards. Each pack has 89 cards. How many cards is that altogether?",
+    "keyLine": "623",
     "parts": [
      {
       "id": "a",
-      "key": "455",
-      "number": 455
+      "key": "623",
+      "number": 623
      }
     ]
    },
@@ -23521,8 +23702,8 @@ export const q1Days: Q1Day[] = [
    {
     "n": 12,
     "kind": "reason",
-    "prompt": "Anaya says: 7 × 6 = 42\nTrue or false? Then write the correct answer to 7 × 6.",
-    "keyLine": "True or false? True; Correct answer 42",
+    "prompt": "Anaya says: 34 × 8 = 272\nTrue or false? Then write the correct answer to 34 × 8.",
+    "keyLine": "True or false? True; Correct answer 272",
     "parts": [
      {
       "id": "a",
@@ -23535,8 +23716,8 @@ export const q1Days: Q1Day[] = [
      {
       "id": "b",
       "label": "Correct answer",
-      "key": "42",
-      "number": 42
+      "key": "272",
+      "number": 272
      }
     ]
    },

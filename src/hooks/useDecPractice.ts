@@ -3,6 +3,8 @@ import {
   DEC_STORAGE_KEY,
   emptyDecStore,
   listDecSubmissions,
+  dayRev,
+  hiddenDecCount,
   loadDecStore,
   mergeDecSubmissions,
   saveDecStore,
@@ -29,7 +31,7 @@ export function useDecPractice() {
 
   const saveDay = useCallback(
     (submission: DecSubmission) => {
-      commit({ submissions: { ...store.submissions, [submission.date]: submission } });
+      commit({ ...store, submissions: { ...store.submissions, [submission.date]: { ...submission, rev: dayRev(submission.date) } } });
     },
     [commit, store.submissions],
   );
@@ -38,11 +40,12 @@ export function useDecPractice() {
     (date: string) => {
       const submissions = { ...store.submissions };
       delete submissions[date];
-      commit({ submissions });
+      commit({ ...store, submissions });
     },
     [commit, store.submissions],
   );
 
+  // Clearing everything also clears the hidden older answers.
   const clearAll = useCallback(() => commit(emptyDecStore()), [commit]);
 
   const importDays = useCallback(
@@ -54,6 +57,7 @@ export function useDecPractice() {
     store,
     submissions: listDecSubmissions(store),
     saveBlocked,
+    hiddenCount: hiddenDecCount(store),
     saveDay,
     clearDay,
     clearAll,

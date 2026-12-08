@@ -3,6 +3,8 @@ import {
   Q1_STORAGE_KEY,
   emptyQ1Store,
   listQ1Submissions,
+  dayRev,
+  hiddenQ1Count,
   loadQ1Store,
   mergeQ1Submissions,
   saveQ1Store,
@@ -29,7 +31,7 @@ export function useQ1Practice() {
 
   const saveDay = useCallback(
     (submission: Q1Submission) => {
-      commit({ submissions: { ...store.submissions, [submission.date]: submission } });
+      commit({ ...store, submissions: { ...store.submissions, [submission.date]: { ...submission, rev: dayRev(submission.date) } } });
     },
     [commit, store.submissions],
   );
@@ -38,11 +40,12 @@ export function useQ1Practice() {
     (date: string) => {
       const submissions = { ...store.submissions };
       delete submissions[date];
-      commit({ submissions });
+      commit({ ...store, submissions });
     },
     [commit, store.submissions],
   );
 
+  // Clearing everything also clears the hidden older answers.
   const clearAll = useCallback(() => commit(emptyQ1Store()), [commit]);
 
   const importDays = useCallback(
@@ -54,6 +57,7 @@ export function useQ1Practice() {
     store,
     submissions: listQ1Submissions(store),
     saveBlocked,
+    hiddenCount: hiddenQ1Count(store),
     saveDay,
     clearDay,
     clearAll,

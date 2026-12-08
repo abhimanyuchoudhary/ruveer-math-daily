@@ -70,6 +70,7 @@ export default function App() {
     return (
       <Q1Parent
         submissions={q1.submissions}
+        hiddenCount={q1.hiddenCount}
         onBack={() => go("#/q1")}
         onOpenOriginal={() => go("#/parent")}
         onOpenDec={() => go("#/parent/dec")}
@@ -111,6 +112,7 @@ export default function App() {
     return (
       <DecParent
         submissions={dec.submissions}
+        hiddenCount={dec.hiddenCount}
         onBack={() => go("#/dec")}
         onOpenOriginal={() => go("#/parent")}
         onOpenQ1={() => go("#/parent/q1")}

@@ -38,5 +38,11 @@ export type DecDay = {
   /** For example "Sun 29 Nov" */
   label: string;
   topic: string;
+  /**
+   * Question revision for this date. Missing means 1 (the questions that first went live).
+   * A day whose questions were regenerated carries a higher rev, so answers saved against an older
+   * rev are never shown against the new questions.
+   */
+  rev?: number;
   questions: DecQuestion[];
 };

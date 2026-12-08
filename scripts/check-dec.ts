@@ -7,6 +7,9 @@ import assert from "node:assert/strict";
 import { decDays } from "../src/data/dec-days.generated.ts";
 import { days as oldDays } from "../src/data/days.ts";
 import { partMatches } from "../src/lib/grade.ts";
+import { solveNew } from "./lib/solve-new.ts";
+import crypto from "node:crypto";
+import fs from "node:fs";
 
 let checked = 0;
 const fail = (msg: string): never => {
@@ -25,6 +28,45 @@ assert.equal(expectedDates.length, 33);
 assert.deepEqual(decDays.map((d) => d.date), expectedDates, "dates 29 Nov to 31 Dec 2026");
 assert.equal(decDays[0]!.label, "Sun 29 Nov");
 assert.equal(decDays[32]!.label, "Thu 31 Dec");
+
+// ---- feedback round: 29 Nov – 8 Dec 2026 are frozen and must be byte-identical to what was live (1fe8574) ----
+const FROZEN_SHA256 = "44d144d8a250c227cc998e47469448fc10a5e2b92349e77154fb1ddc1e5c4baf";
+const FROZEN_N = 10;
+const frozenNow = decDays.slice(0, FROZEN_N);
+assert.equal(crypto.createHash("sha256").update(JSON.stringify(frozenNow)).digest("hex"), FROZEN_SHA256, "frozen days 29 Nov – 8 Dec changed");
+const frozenSnapshot = JSON.parse(fs.readFileSync(new URL("./frozen/dec-days-1-10.json", import.meta.url), "utf8"));
+assert.deepEqual(frozenNow, frozenSnapshot, "frozen days differ from scripts/frozen/dec-days-1-10.json");
+assert.deepEqual(frozenNow.map((d) => d.date), expectedDates.slice(0, FROZEN_N));
+for (const d of frozenNow) assert.equal(d.rev, undefined, `${d.date} frozen day must stay rev 1 (no rev field)`);
+for (const d of decDays.slice(FROZEN_N)) assert.equal(d.rev, 2, `${d.date} regenerated day must carry rev 2`);
+assert.equal(decDays[FROZEN_N]!.date, "2026-12-09", "regenerated days start on 9 Dec");
+
+// Regenerated days (9–31 Dec): no Roman numerals, no plain table facts, no rounding to 10, only harder multiplication.
+const ROMAN_RE = /roman|\b[IVXLC]{2,}\b/i;
+const OLD_KINDS = new Set(["tables", "multiples", "romanNum", "romanClock", "halfway", "estimate"]);
+for (const day of decDays.slice(FROZEN_N)) {
+  let multCount = 0;
+  for (const q of day.questions) {
+    const w = `${day.date} q${q.n}`;
+    assert.ok(!OLD_KINDS.has(q.kind), `${w} old easy kind ${q.kind}`);
+    assert.ok(!ROMAN_RE.test(q.prompt), `${w} Roman numerals`);
+    assert.ok(!(q.visual && q.visual.kind === "clock" && q.visual.roman), `${w} Roman clock`);
+    assert.ok(!/nearest (10|ten)\b/i.test(q.prompt), `${w} rounds to the nearest 10`);
+    assert.ok(!/times table|Quick fire/.test(q.prompt), `${w} times table wording`);
+    const plain = q.prompt.match(/^(\d+) × (\d+) = \?$/);
+    if (plain) {
+      assert.ok(!(Number(plain[1]) <= 12 && Number(plain[2]) <= 12), `${w} plain table fact`);
+      const [a, b] = [Number(plain[1]), Number(plain[2])];
+      if (a < 100 && b < 10) assert.ok((a % 10) * b >= 10, `${w} 2-digit x 1-digit must regroup`);
+    }
+    if (q.kind === "mult" || q.kind === "mult2d") multCount += 1;
+    if (q.kind === "percent") for (const part of q.parts) {
+      assert.ok(part.number != null, `${w} percent answer is numeric`);
+      assert.ok(Number.isInteger(part.number) || /^AED \d+\.\d{2}$/.test(part.key), `${w} percent answer must be whole or money to 2 dp: ${part.key}`);
+    }
+  }
+  assert.ok(multCount >= 1, `${day.date} should have at least 1 multiplication question`);
+}
 
 const oldPrompts = new Set(oldDays.flatMap((d) => d.questions.map((q) => q.prompt.replace(/\s+/g, " ").trim())));
 const seen = new Map<string, string>();
@@ -358,6 +400,8 @@ function second(where: string, q: QQ): number {
 const only = (q: { parts: { number?: number; key: string }[] }) => q.parts[0]!;
 let recomputed = 0;
 let covered = 0;
+let newSolved = 0;
+const newKinds = new Map<string, number>();
 const unverified: string[] = [];
 function expectNum(where: string, q: { parts: { number?: number }[] }, v: number) {
   assert.equal(q.parts[0]!.number, v, `${where} recomputed ${v} but data has ${q.parts[0]!.number}`);
@@ -370,7 +414,11 @@ for (const day of decDays) {
     const p = q.prompt;
     let m: RegExpMatchArray | null;
     const before = recomputed;
-    if ((m = p.match(/^Use column addition: (\d+) \+ (\d+)(?: \+ (\d+))? = \?$/))) {
+    if (day.rev === 2 && solveNew(where, q)) {
+      recomputed += 1;
+      newSolved += 1;
+      newKinds.set(q.kind, (newKinds.get(q.kind) ?? 0) + 1);
+    } else if ((m = p.match(/^Use column addition: (\d+) \+ (\d+)(?: \+ (\d+))? = \?$/))) {
       expectNum(where, q, Number(m[1]) + Number(m[2]) + Number(m[3] ?? 0));
     } else if ((m = p.match(/^Use column subtraction: (\d+) − (\d+) = \?$/))) {
       expectNum(where, q, Number(m[1]) - Number(m[2]));
@@ -501,5 +549,11 @@ for (const day of decDays) {
   }
 }
 if (unverified.length) console.log("Not recomputed from text (structure and grader checks only):\n" + unverified.join("\n"));
+// Every multiplication, percentage and rounding question in the regenerated days must have been re-solved by solve-new.
+for (const day of decDays.slice(FROZEN_N)) for (const q of day.questions) {
+  if (["mult", "mult2d", "percent", "round"].includes(q.kind)) assert.ok(!unverified.some((u) => u.startsWith(`${day.date} q${q.n} `)), `${day.date} q${q.n} not re-solved`);
+}
+assert.ok(newSolved >= 50, `only ${newSolved} new-shape answers re-solved`);
 assert.ok(covered >= 480, `only ${recomputed} answers independently recomputed`);
+console.log(`Frozen days 29 Nov–8 Dec identical (sha256 ${FROZEN_SHA256.slice(0, 12)}…). New-shape answers re-solved: ${newSolved} (${[...newKinds.entries()].sort().map(([k, v]) => `${k}:${v}`).join(" ")}).`);
 console.log(`Dec set checks passed: 33 days x 15 questions = ${checked}, ${seen.size} distinct, ${covered} of 495 answers independently recomputed from the prompt text (${unverified.length} structural checks only).`);

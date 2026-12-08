@@ -8,6 +8,7 @@ import { q1Days } from "../src/data/q1-days.generated.ts";
 import { decDays } from "../src/data/dec-days.generated.ts";
 import { days as oldDays } from "../src/data/days.ts";
 import { partMatches } from "../src/lib/grade.ts";
+import { solveNew } from "./lib/solve-new.ts";
 
 const fail = (msg: string): never => {
   throw new Error(msg);
@@ -123,6 +124,7 @@ const covered = new Map<string, number>();
 const unverified: string[] = [];
 
 function solve(where: string, q: QQ): boolean {
+  if (solveNew(where, q)) return true;
   const p = q.prompt;
   const P = q.parts;
   let m: RegExpMatchArray | null;
@@ -555,6 +557,36 @@ function solve(where: string, q: QQ): boolean {
   }
   return false;
 }
+
+// Feedback round: every Jan–Mar day is regenerated (rev 2), with no Roman numerals, no plain table facts,
+// no rounding to the nearest 10, harder multiplication, and percentages.
+const ROMAN_RE = /roman|\b[IVXLC]{2,}\b/i;
+const kindCount = new Map<string, number>();
+for (const day of q1Days) {
+  assert.equal(day.rev, 2, `${day.date} must carry rev 2`);
+  let mult = 0;
+  for (const q of day.questions) {
+    const w = `${day.date} q${q.n}`;
+    kindCount.set(q.kind, (kindCount.get(q.kind) ?? 0) + 1);
+    assert.ok(!["tables", "romanNum", "romanClock", "halfway", "estimate"].includes(q.kind), `${w} old easy kind ${q.kind}`);
+    assert.ok(!ROMAN_RE.test(q.prompt), `${w} Roman numerals`);
+    assert.ok(!/nearest (10|ten)\b/i.test(q.prompt), `${w} rounds to the nearest 10`);
+    assert.ok(!/Quick fire/.test(q.prompt), `${w} quick fire`);
+    assert.ok(!/times table/.test(q.prompt) || q.kind === "reason", `${w} times table wording outside True or false`);
+    const plain = q.prompt.match(/^(\d+) × (\d+) = \?$/);
+    if (plain) {
+      const [a, b] = [Number(plain[1]), Number(plain[2])];
+      assert.ok(!(a <= 12 && b <= 12), `${w} plain table fact`);
+      if (a < 100 && b < 10) assert.ok((a % 10) * b >= 10, `${w} 2-digit x 1-digit must regroup`);
+    }
+    if (q.kind === "mult" || q.kind === "mult2d") mult += 1;
+    if (q.kind === "percent") for (const part of q.parts) assert.ok(Number.isInteger(part.number) || /^AED \d+\.\d{2}$/.test(part.key), `${w} percent answer ${part.key}`);
+  }
+  assert.ok(mult >= 1, `${day.date} should have at least 1 multiplication question`);
+}
+// Grid method only from mid-January (16 Jan).
+for (const day of q1Days) for (const q of day.questions) if (q.prompt.startsWith("Use the grid method")) assert.ok(day.date >= "2027-01-16", `${day.date} grid method too early`);
+assert.ok((kindCount.get("percent") ?? 0) >= 30, "enough percentage questions");
 
 let recomputed = 0;
 for (const day of q1Days) {

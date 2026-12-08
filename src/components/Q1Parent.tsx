@@ -14,6 +14,8 @@ type Q1ParentProps = {
   onBack: () => void;
   onOpenOriginal: () => void;
   onOpenDec: () => void;
+  /** Older answers kept but hidden because that date's questions changed. */
+  hiddenCount?: number;
   onClearDay: (date: string) => void;
   onClearAll: () => void;
   onImport: (incoming: Q1Submission[]) => void;
@@ -28,7 +30,7 @@ function readUnlocked(): boolean {
 }
 
 /** Parent review for the Jan–Mar 2027 set. Same PIN and same lock as the original review. */
-export function Q1Parent({ submissions, onBack, onOpenOriginal, onOpenDec, onClearDay, onClearAll, onImport }: Q1ParentProps) {
+export function Q1Parent({ submissions, onBack, onOpenOriginal, onOpenDec, hiddenCount = 0, onClearDay, onClearAll, onImport }: Q1ParentProps) {
   const [unlocked, setUnlocked] = useState(readUnlocked);
   const [pin, setPin] = useState("");
   const [pinError, setPinError] = useState("");
@@ -241,6 +243,12 @@ export function Q1Parent({ submissions, onBack, onOpenOriginal, onOpenDec, onCle
       <p className="mt-3 text-lg text-ink-soft">
         {submissions.length} of {q1Days.length} dates saved on this phone.
       </p>
+      {hiddenCount > 0 ? (
+        <p className="mt-2 rounded-2xl bg-amber/10 p-3 text-base text-ink-soft" data-testid="hidden-note">
+          {hiddenCount} earlier saved {hiddenCount === 1 ? "answer sheet is" : "answer sheets are"} hidden because the questions for {hiddenCount === 1 ? "that date were" : "those dates were"} updated.
+          They are kept on this phone but are not shown against the new questions.
+        </p>
+      ) : null}
       <button
         type="button"
         onClick={onOpenOriginal}

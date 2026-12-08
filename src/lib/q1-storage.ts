@@ -8,11 +8,41 @@ export type Q1Submission = {
   date: string;
   answers: Record<string, string>;
   submittedAt: string;
+  /** Question revision these answers were given against. Missing means 1. */
+  rev?: number;
 };
 
 export type Q1Store = {
+  /** Answers that match the questions now on screen. */
   submissions: Record<string, Q1Submission>;
+  /**
+   * Answers saved against an older revision of that date's questions. They are kept (never deleted)
+   * but are not shown, scored or exported as current, so an old answer can never sit under a new question.
+   */
+  superseded?: Record<string, Q1Submission[]>;
 };
+
+/** Revision of the questions now generated for a date (1 unless the day was regenerated). */
+export const dayRev = (date: string): number => q1Days.find((day) => day.date === date)?.rev ?? 1;
+const subRev = (sub: Q1Submission): number => (Number.isInteger(sub.rev) && (sub.rev as number) >= 1 ? (sub.rev as number) : 1);
+
+const stash = (sup: Record<string, Q1Submission[]>, sub: Q1Submission) => {
+  const list = sup[sub.date] ?? [];
+  if (!list.some((x) => x.submittedAt === sub.submittedAt && subRev(x) === subRev(sub))) sup[sub.date] = [...list, sub];
+};
+
+/** Moves any submission whose rev differs from the date's current rev into `superseded`. */
+export function reconcileQ1Store(store: Q1Store): Q1Store {
+  const submissions: Record<string, Q1Submission> = {};
+  const superseded: Record<string, Q1Submission[]> = { ...(store.superseded ?? {}) };
+  for (const [date, sub] of Object.entries(store.submissions)) {
+    if (subRev(sub) === dayRev(date)) submissions[date] = sub;
+    else stash(superseded, sub);
+  }
+  return { submissions, superseded };
+}
+
+export const hiddenQ1Count = (store: Q1Store): number => Object.values(store.superseded ?? {}).reduce((n, list) => n + list.length, 0);
 
 const VALID_DATES = new Set(q1Days.map((day) => day.date));
 
@@ -26,7 +56,8 @@ export function loadQ1Store(): Q1Store {
     if (!parsed || typeof parsed.submissions !== "object" || parsed.submissions == null) {
       return emptyQ1Store();
     }
-    return { submissions: parsed.submissions };
+    const sup = parsed.superseded && typeof parsed.superseded === "object" ? parsed.superseded : {};
+    return reconcileQ1Store({ submissions: parsed.submissions, superseded: sup });
   } catch {
     return emptyQ1Store();
   }
@@ -77,20 +108,27 @@ export function parseQ1Import(raw: string): Q1Submission[] | null {
       if (typeof value !== "string" || value.length > 500 || key.length > 20) return null;
       clean[key] = value;
     }
-    out.push({ date, submittedAt, answers: clean });
+    const rawRev = (item as Q1Submission).rev;
+    if (rawRev != null && !(Number.isInteger(rawRev) && rawRev >= 1 && rawRev < 1000)) return null;
+    out.push({ date, submittedAt, answers: clean, ...(rawRev != null ? { rev: rawRev } : {}) });
   }
   return out;
 }
 
 export function mergeQ1Submissions(store: Q1Store, incoming: Q1Submission[]): Q1Store {
   const submissions = { ...store.submissions };
+  const superseded = { ...(store.superseded ?? {}) };
   for (const item of incoming) {
+    if (subRev(item) !== dayRev(item.date)) {
+      stash(superseded, item);
+      continue;
+    }
     const current = submissions[item.date];
     if (!current || Date.parse(item.submittedAt) >= Date.parse(current.submittedAt)) {
       submissions[item.date] = item;
     }
   }
-  return { submissions };
+  return { submissions, superseded };
 }
 
 export function q1ExportPayload(store: Q1Store): Q1ImportPayload {

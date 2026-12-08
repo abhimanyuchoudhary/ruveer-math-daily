@@ -1,0 +1,2548 @@
+[
+ {
+  "index": 1,
+  "date": "2026-11-29",
+  "label": "Sun 29 Nov",
+  "topic": "Reading clocks + Bar charts",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colAdd",
+    "prompt": "Use column addition: 396 + 229 = ?",
+    "keyLine": "625",
+    "parts": [
+     {
+      "id": "a",
+      "key": "625",
+      "number": 625
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "3 × 9 = ?",
+    "keyLine": "27",
+    "parts": [
+     {
+      "id": "a",
+      "key": "27",
+      "number": 27
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "missing",
+    "prompt": "What number goes in the blank?\n___ + 165 = 601",
+    "keyLine": "436",
+    "parts": [
+     {
+      "id": "a",
+      "key": "436",
+      "number": 436
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracAmount",
+    "prompt": "1/10 of a number is 8. What is the number?",
+    "keyLine": "80",
+    "parts": [
+     {
+      "id": "a",
+      "key": "80",
+      "number": 80
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "clockRead",
+    "prompt": "How many minutes is it until the next hour?",
+    "keyLine": "30",
+    "parts": [
+     {
+      "id": "a",
+      "key": "30",
+      "number": 30
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 10,
+     "m": 30,
+     "roman": false,
+     "alt": "Clock showing 10:30"
+    }
+   },
+   {
+    "n": 6,
+    "kind": "unitConv",
+    "prompt": "7150 ml = ___ l ___ ml",
+    "keyLine": "l 7; ml 150",
+    "parts": [
+     {
+      "id": "a",
+      "label": "l",
+      "key": "7",
+      "number": 7
+     },
+     {
+      "id": "b",
+      "label": "ml",
+      "key": "150",
+      "number": 150
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "525 fils = AED ___",
+    "keyLine": "AED 5.25",
+    "parts": [
+     {
+      "id": "a",
+      "key": "AED 5.25",
+      "number": 5.25,
+      "accept": [
+       "5.25 AED",
+       "AED5.25"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "mult2d",
+    "prompt": "Layla buys 4 packs of stickers. Each pack has 40 stickers. How many stickers is that altogether?",
+    "keyLine": "160",
+    "parts": [
+     {
+      "id": "a",
+      "key": "160",
+      "number": 160
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "barChart",
+    "prompt": "Look at the bar chart.\nHow many more children chose Orange than Green?",
+    "keyLine": "10",
+    "parts": [
+     {
+      "id": "a",
+      "key": "10",
+      "number": 10
+     }
+    ],
+    "visual": {
+     "kind": "bars",
+     "title": "Favourite colours",
+     "labels": [
+      "Green",
+      "Blue",
+      "Yellow",
+      "Orange",
+      "Purple"
+     ],
+     "values": [
+      5,
+      25,
+      20,
+      15,
+      10
+     ],
+     "max": 25,
+     "step": 5,
+     "alt": "Bar chart, Favourite colours: Green 5, Blue 25, Yellow 20, Orange 15, Purple 10"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "time24",
+    "prompt": "Write 5:30 am in 24-hour time.\nWrite it like 17:25.",
+    "keyLine": "05:30",
+    "parts": [
+     {
+      "id": "a",
+      "key": "05:30",
+      "accept": [
+       "5:30",
+       "0530"
+      ],
+      "exact": true
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracAddSub",
+    "prompt": "4/8 − 1/8 = ?",
+    "keyLine": "3/8",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3/8"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "Two lines that stay the same distance apart and never meet are called ___ lines.\nWrite parallel or perpendicular.",
+    "keyLine": "parallel",
+    "parts": [
+     {
+      "id": "a",
+      "key": "parallel"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "scaleRead",
+    "prompt": "Which is shorter: 120 cm or 1 m?",
+    "keyLine": "1 m",
+    "parts": [
+     {
+      "id": "a",
+      "key": "1 m",
+      "number": 1,
+      "accept": [
+       "1m"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "Maya buys 5 erasers at AED 4 each and pays with AED 50. How much change does Maya get?",
+    "keyLine": "30 AED",
+    "parts": [
+     {
+      "id": "a",
+      "key": "30 AED",
+      "number": 30,
+      "accept": [
+       "30AED"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "Anaya has 12 stickers. Omar has 5 times as many stickers as Anaya. How many stickers do they have altogether?",
+    "keyLine": "72",
+    "parts": [
+     {
+      "id": "a",
+      "key": "72",
+      "number": 72
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "date": "2026-11-30",
+  "label": "Mon 30 Nov",
+  "topic": "Fractions of shapes + Measure sums",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colSub",
+    "prompt": "Use column subtraction: 682 − 587 = ?",
+    "keyLine": "95",
+    "parts": [
+     {
+      "id": "a",
+      "key": "95",
+      "number": 95
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "8 × ___ = 48\nWhat number goes in the blank?",
+    "keyLine": "6",
+    "parts": [
+     {
+      "id": "a",
+      "key": "6",
+      "number": 6
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "place",
+    "prompt": "What is the value of the digit 5 in the number 375?",
+    "keyLine": "5",
+    "parts": [
+     {
+      "id": "a",
+      "key": "5",
+      "number": 5
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracShape",
+    "prompt": "What fraction of the shape is shaded?",
+    "keyLine": "1/3",
+    "parts": [
+     {
+      "id": "a",
+      "key": "1/3"
+     }
+    ],
+    "visual": {
+     "kind": "pie",
+     "total": 3,
+     "shaded": 1,
+     "alt": "Circle cut into 3 equal parts with 1 shaded"
+    }
+   },
+   {
+    "n": 5,
+    "kind": "romanClock",
+    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
+    "keyLine": "4:25",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4:25",
+      "accept": [
+       "4.25"
+      ]
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 4,
+     "m": 25,
+     "roman": true,
+     "alt": "Roman numeral clock showing 4:25"
+    }
+   },
+   {
+    "n": 6,
+    "kind": "measureCalc",
+    "prompt": "6 bags of flour each weigh 450 g. What is their total weight in kg and g?",
+    "keyLine": "kg 2; g 700",
+    "parts": [
+     {
+      "id": "a",
+      "label": "kg",
+      "key": "2",
+      "number": 2
+     },
+     {
+      "id": "b",
+      "label": "g",
+      "key": "700",
+      "number": 700
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "A pen costs AED 3. How many pens can Layla buy with AED 22? (Whole ones only.)",
+    "keyLine": "7",
+    "parts": [
+     {
+      "id": "a",
+      "key": "7",
+      "number": 7
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "divide",
+    "prompt": "96 ÷ 8 = ?",
+    "keyLine": "12",
+    "parts": [
+     {
+      "id": "a",
+      "key": "12",
+      "number": 12
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "pictogram",
+    "prompt": "Look at the pictogram.\nHow many more stickers for Ruveer than Omar?",
+    "keyLine": "20",
+    "parts": [
+     {
+      "id": "a",
+      "key": "20",
+      "number": 20
+     }
+    ],
+    "visual": {
+     "kind": "pictogram",
+     "title": "Stickers collected",
+     "symbol": "★",
+     "each": 5,
+     "unit": "stickers",
+     "rows": [
+      {
+       "label": "Ruveer",
+       "full": 5,
+       "half": false
+      },
+      {
+       "label": "Ved",
+       "full": 3,
+       "half": false
+      },
+      {
+       "label": "Maya",
+       "full": 2,
+       "half": false
+      },
+      {
+       "label": "Omar",
+       "full": 1,
+       "half": false
+      },
+      {
+       "label": "Zara",
+       "full": 5,
+       "half": false
+      }
+     ],
+     "alt": "Pictogram, Stickers collected, each star is 5 stickers: Ruveer 25, Ved 15, Maya 10, Omar 5, Zara 25"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "duration",
+    "prompt": "How many seconds are there in 2 minutes?",
+    "keyLine": "120 seconds",
+    "parts": [
+     {
+      "id": "a",
+      "key": "120 seconds",
+      "number": 120,
+      "accept": [
+       "120seconds"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracCompare",
+    "prompt": "Which is smaller: 1/3 or 1/2?",
+    "keyLine": "1/3",
+    "parts": [
+     {
+      "id": "a",
+      "key": "1/3"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "shapes",
+    "prompt": "How many vertices (corners) does a triangular-based pyramid have?",
+    "keyLine": "4",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4",
+      "number": 4
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "perimeter",
+    "prompt": "A pentagon has sides of 4 cm, 6 cm, 3 cm, 3 cm and 4 cm. What is its perimeter?",
+    "keyLine": "20 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "20 cm",
+      "number": 20,
+      "accept": [
+       "20cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "Each school bus carries 36 children. 2 buses are full and 10 more children travel in a minibus. How many children travel altogether?",
+    "keyLine": "82",
+    "parts": [
+     {
+      "id": "a",
+      "key": "82",
+      "number": 82
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "A shop has 8 boxes with 12 pencils in each box. The shop sells 23 pencils. How many pencils are left?",
+    "keyLine": "73",
+    "parts": [
+     {
+      "id": "a",
+      "key": "73",
+      "number": 73
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "date": "2026-12-01",
+  "label": "Tue 1 Dec",
+  "topic": "Reading tables + Right angles and lines",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colAdd",
+    "prompt": "Use column addition: 306 + 395 = ?",
+    "keyLine": "701",
+    "parts": [
+     {
+      "id": "a",
+      "key": "701",
+      "number": 701
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "8 × 5 = ?",
+    "keyLine": "40",
+    "parts": [
+     {
+      "id": "a",
+      "key": "40",
+      "number": 40
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "round",
+    "prompt": "Round 264 to the nearest 100.",
+    "keyLine": "300",
+    "parts": [
+     {
+      "id": "a",
+      "key": "300",
+      "number": 300
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracAddSub",
+    "prompt": "2/5 + 2/5 = ?",
+    "keyLine": "4/5",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4/5"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "romanNum",
+    "prompt": "Write 10 in Roman numerals.",
+    "keyLine": "X",
+    "parts": [
+     {
+      "id": "a",
+      "key": "X"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "kind": "scaleRead",
+    "prompt": "Which is lighter: 4 kg or 3500 g?",
+    "keyLine": "3500 g",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3500 g",
+      "number": 3500,
+      "accept": [
+       "3500g"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "A kite costs AED 12. How many kites can Sam buy with AED 59? (Whole ones only.)",
+    "keyLine": "4",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4",
+      "number": 4
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "inverse",
+    "prompt": "I think of a number. I multiply it by 5 and then take away 8. My answer is 7. What is my number?",
+    "keyLine": "3",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3",
+      "number": 3
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "tableQ",
+    "prompt": "Look at the table.\nHow many pages were read in the whole week?",
+    "keyLine": "117",
+    "parts": [
+     {
+      "id": "a",
+      "key": "117",
+      "number": 117
+     }
+    ],
+    "visual": {
+     "kind": "table",
+     "title": "Pages read each day",
+     "head": [
+      "Day",
+      "Pages"
+     ],
+     "rows": [
+      [
+       "Mon",
+       "13"
+      ],
+      [
+       "Tue",
+       "21"
+      ],
+      [
+       "Wed",
+       "33"
+      ],
+      [
+       "Thu",
+       "10"
+      ],
+      [
+       "Fri",
+       "40"
+      ]
+     ],
+     "alt": "Table of pages read: Mon 13, Tue 21, Wed 33, Thu 10, Fri 40"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "calendar",
+    "prompt": "1 December 2026 is a Tuesday. What day of the week is 5 December 2026?",
+    "keyLine": "Saturday",
+    "parts": [
+     {
+      "id": "a",
+      "key": "Saturday",
+      "accept": [
+       "Sat"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracEquiv",
+    "prompt": "1/5 = ___/15\nWhat number goes in the blank?",
+    "keyLine": "3",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3",
+      "number": 3
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "Two lines that meet at a right angle are called ___ lines.\nWrite parallel or perpendicular.",
+    "keyLine": "perpendicular",
+    "parts": [
+     {
+      "id": "a",
+      "key": "perpendicular"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "unitConv",
+    "prompt": "5 kg = ___ g",
+    "keyLine": "5000 g",
+    "parts": [
+     {
+      "id": "a",
+      "key": "5000 g",
+      "number": 5000,
+      "accept": [
+       "5000g"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "A book has 185 pages. Omar reads 33 pages on Monday and 61 pages on Tuesday. How many pages are left to read?",
+    "keyLine": "91",
+    "parts": [
+     {
+      "id": "a",
+      "key": "91",
+      "number": 91
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "64 sweets are shared equally between 8 children. Each child then eats 5 sweets. How many sweets does each child have left?",
+    "keyLine": "3",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3",
+      "number": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "date": "2026-12-02",
+  "label": "Wed 2 Dec",
+  "topic": "Perimeter + 24-hour time",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colSub",
+    "prompt": "Use column subtraction: 525 − 127 = ?",
+    "keyLine": "398",
+    "parts": [
+     {
+      "id": "a",
+      "key": "398",
+      "number": 398
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "24 ÷ 3 = ?",
+    "keyLine": "8",
+    "parts": [
+     {
+      "id": "a",
+      "key": "8",
+      "number": 8
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "order",
+    "prompt": "Which is the biggest number: 487, 784, 847, 748?",
+    "keyLine": "847",
+    "parts": [
+     {
+      "id": "a",
+      "key": "847",
+      "number": 847
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracCompare",
+    "prompt": "Which is bigger: 7/12 or 10/12?",
+    "keyLine": "10/12",
+    "parts": [
+     {
+      "id": "a",
+      "key": "10/12"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "time24",
+    "prompt": "Write 18:00 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
+    "keyLine": "6:00 pm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "6:00 pm",
+      "accept": [
+       "6:00pm",
+       "6.00pm",
+       "6.00 pm",
+       "6:00 p.m."
+      ],
+      "exact": true
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "kind": "perimeter",
+    "prompt": "A rectangle is 2 m long and 80 cm wide. What is its perimeter in cm?",
+    "keyLine": "560 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "560 cm",
+      "number": 560,
+      "accept": [
+       "560cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "How many 50-fils coins make AED 12?",
+    "keyLine": "24",
+    "parts": [
+     {
+      "id": "a",
+      "key": "24",
+      "number": 24
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "multiples",
+    "prompt": "Which of these numbers is NOT in the 3 times table?\n22, 9, 36, 3",
+    "keyLine": "22",
+    "parts": [
+     {
+      "id": "a",
+      "key": "22",
+      "number": 22
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "barChart",
+    "prompt": "Look at the bar chart.\nHow many children chose Mint?",
+    "keyLine": "25",
+    "parts": [
+     {
+      "id": "a",
+      "key": "25",
+      "number": 25
+     }
+    ],
+    "visual": {
+     "kind": "bars",
+     "title": "Favourite ice cream",
+     "labels": [
+      "Chocolate",
+      "Vanilla",
+      "Mint",
+      "Mango",
+      "Pistachio"
+     ],
+     "values": [
+      20,
+      5,
+      25,
+      10,
+      15
+     ],
+     "max": 25,
+     "step": 5,
+     "alt": "Bar chart, Favourite ice cream: Chocolate 20, Vanilla 5, Mint 25, Mango 10, Pistachio 15"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "clockRead",
+    "prompt": "What time will it be in 10 minutes?\nWrite it like 4:37.",
+    "keyLine": "11:50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "11:50",
+      "accept": [
+       "11.50"
+      ]
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 11,
+     "m": 40,
+     "roman": false,
+     "alt": "Clock showing 11:40"
+    }
+   },
+   {
+    "n": 11,
+    "kind": "fracAmount",
+    "prompt": "Yusuf has 80 marbles and gives away 1/10 of them. How many marbles does Yusuf give away?",
+    "keyLine": "8",
+    "parts": [
+     {
+      "id": "a",
+      "key": "8",
+      "number": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "How many pairs of parallel sides does a rectangle have?",
+    "keyLine": "2",
+    "parts": [
+     {
+      "id": "a",
+      "key": "2",
+      "number": 2
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "measureCalc",
+    "prompt": "A ribbon is 3 m long. Ved cuts off 50 cm. How many cm of ribbon are left?",
+    "keyLine": "250 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "250 cm",
+      "number": 250,
+      "accept": [
+       "250cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "A ribbon is 4 m long. Omar cuts 3 pieces that are each 42 cm long. How many cm of ribbon are left?",
+    "keyLine": "274 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "274 cm",
+      "number": 274,
+      "accept": [
+       "274cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "Tickets for the show cost AED 23 for an adult and AED 7 for a child. A family buys 4 adult tickets and 3 child tickets. How much do the tickets cost altogether?",
+    "keyLine": "113 AED",
+    "parts": [
+     {
+      "id": "a",
+      "key": "113 AED",
+      "number": 113,
+      "accept": [
+       "113AED"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "date": "2026-12-03",
+  "label": "Thu 3 Dec",
+  "topic": "2D and 3D shapes + Equivalent fractions",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colAdd",
+    "prompt": "Use column addition: 267 + 456 = ?",
+    "keyLine": "723",
+    "parts": [
+     {
+      "id": "a",
+      "key": "723",
+      "number": 723
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "___ ÷ 4 = 9\nWhat number goes in the blank?",
+    "keyLine": "36",
+    "parts": [
+     {
+      "id": "a",
+      "key": "36",
+      "number": 36
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "halfway",
+    "prompt": "What number is exactly halfway between 160 and 200?",
+    "keyLine": "180",
+    "parts": [
+     {
+      "id": "a",
+      "key": "180",
+      "number": 180
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracEquiv",
+    "prompt": "3/5 = ___/20\nWhat number goes in the blank?",
+    "keyLine": "12",
+    "parts": [
+     {
+      "id": "a",
+      "key": "12",
+      "number": 12
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "duration",
+    "prompt": "Anaya's film starts at 2:40 pm and ends at 3:15 pm. How many minutes long is the film?",
+    "keyLine": "35 minutes",
+    "parts": [
+     {
+      "id": "a",
+      "key": "35 minutes",
+      "number": 35,
+      "accept": [
+       "35minutes"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "kind": "unitConv",
+    "prompt": "1/4 l = ___ ml",
+    "keyLine": "250 ml",
+    "parts": [
+     {
+      "id": "a",
+      "key": "250 ml",
+      "number": 250,
+      "accept": [
+       "250ml"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "750 fils = AED ___",
+    "keyLine": "AED 7.50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "AED 7.50",
+      "number": 7.5,
+      "accept": [
+       "7.50 AED",
+       "AED7.50"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "mult2d",
+    "prompt": "19 × 5 = ?",
+    "keyLine": "95",
+    "parts": [
+     {
+      "id": "a",
+      "key": "95",
+      "number": 95
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "pictogram",
+    "prompt": "Look at the pictogram.\nHow many more stickers for Ruveer than Ved?",
+    "keyLine": "20",
+    "parts": [
+     {
+      "id": "a",
+      "key": "20",
+      "number": 20
+     }
+    ],
+    "visual": {
+     "kind": "pictogram",
+     "title": "Stickers collected",
+     "symbol": "★",
+     "each": 10,
+     "unit": "stickers",
+     "rows": [
+      {
+       "label": "Ruveer",
+       "full": 3,
+       "half": false
+      },
+      {
+       "label": "Ved",
+       "full": 1,
+       "half": false
+      },
+      {
+       "label": "Maya",
+       "full": 1,
+       "half": false
+      },
+      {
+       "label": "Omar",
+       "full": 5,
+       "half": false
+      },
+      {
+       "label": "Zara",
+       "full": 6,
+       "half": false
+      }
+     ],
+     "alt": "Pictogram, Stickers collected, each star is 10 stickers: Ruveer 30, Ved 10, Maya 10, Omar 50, Zara 60"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "romanClock",
+    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
+    "keyLine": "5:25",
+    "parts": [
+     {
+      "id": "a",
+      "key": "5:25",
+      "accept": [
+       "5.25"
+      ]
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 5,
+     "m": 25,
+     "roman": true,
+     "alt": "Roman numeral clock showing 5:25"
+    }
+   },
+   {
+    "n": 11,
+    "kind": "fracShape",
+    "prompt": "What fraction of the shape is NOT shaded?",
+    "keyLine": "1/5",
+    "parts": [
+     {
+      "id": "a",
+      "key": "1/5"
+     }
+    ],
+    "visual": {
+     "kind": "pie",
+     "total": 5,
+     "shaded": 4,
+     "alt": "Circle cut into 5 equal parts with 4 shaded"
+    }
+   },
+   {
+    "n": 12,
+    "kind": "shapes",
+    "prompt": "How many edges does a triangular prism have?",
+    "keyLine": "9",
+    "parts": [
+     {
+      "id": "a",
+      "key": "9",
+      "number": 9
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "scaleRead",
+    "prompt": "Which is heavier: 2 kg or 2100 g?",
+    "keyLine": "2100 g",
+    "parts": [
+     {
+      "id": "a",
+      "key": "2100 g",
+      "number": 2100,
+      "accept": [
+       "2100g"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "A tray holds 8 muffins. A baker fills 3 trays and then sells 17 muffins. How many muffins are left?",
+    "keyLine": "7",
+    "parts": [
+     {
+      "id": "a",
+      "key": "7",
+      "number": 7
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "Ved saves AED 15 each week for 5 weeks and then spends AED 36. How much money is left?",
+    "keyLine": "39 AED",
+    "parts": [
+     {
+      "id": "a",
+      "key": "39 AED",
+      "number": 39,
+      "accept": [
+       "39AED"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "date": "2026-12-04",
+  "label": "Fri 4 Dec",
+  "topic": "The calendar + Reading tables",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colSub",
+    "prompt": "Use column subtraction: 581 − 347 = ?",
+    "keyLine": "234",
+    "parts": [
+     {
+      "id": "a",
+      "key": "234",
+      "number": 234
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "8 × ___ = 32\nWhat number goes in the blank?",
+    "keyLine": "4",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4",
+      "number": 4
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "estimate",
+    "prompt": "Estimate 694 + 543 by rounding each number to the nearest 100.",
+    "keyLine": "1200",
+    "parts": [
+     {
+      "id": "a",
+      "key": "1200",
+      "number": 1200
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracAmount",
+    "prompt": "What is 1/10 of 100?",
+    "keyLine": "10",
+    "parts": [
+     {
+      "id": "a",
+      "key": "10",
+      "number": 10
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "calendar",
+    "prompt": "How many days are there in February in an ordinary year?",
+    "keyLine": "28",
+    "parts": [
+     {
+      "id": "a",
+      "key": "28",
+      "number": 28
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "kind": "measureCalc",
+    "prompt": "A rope is 2 m 31 cm long. A second rope is 1 m 49 cm long. How many cm long are they altogether?",
+    "keyLine": "380 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "380 cm",
+      "number": 380,
+      "accept": [
+       "380cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "AED 1.85 = ___ fils",
+    "keyLine": "185 fils",
+    "parts": [
+     {
+      "id": "a",
+      "key": "185 fils",
+      "number": 185,
+      "accept": [
+       "185fils"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "divide",
+    "prompt": "136 children sit in rows of 8. How many rows are there?",
+    "keyLine": "17",
+    "parts": [
+     {
+      "id": "a",
+      "key": "17",
+      "number": 17
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "tableQ",
+    "prompt": "Look at the table.\nHow many children are there in 3B and 3C together?",
+    "keyLine": "41",
+    "parts": [
+     {
+      "id": "a",
+      "key": "41",
+      "number": 41
+     }
+    ],
+    "visual": {
+     "kind": "table",
+     "title": "Children in each class",
+     "head": [
+      "Class",
+      "Boys",
+      "Girls"
+     ],
+     "rows": [
+      [
+       "3A",
+       "9",
+       "14"
+      ],
+      [
+       "3B",
+       "8",
+       "12"
+      ],
+      [
+       "3C",
+       "12",
+       "9"
+      ],
+      [
+       "3D",
+       "10",
+       "12"
+      ]
+     ],
+     "alt": "Table of boys and girls: 3A 9 boys 14 girls; 3B 8 boys 12 girls; 3C 12 boys 9 girls; 3D 10 boys 12 girls"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "romanNum",
+    "prompt": "What is VII + VII? Write your answer as an ordinary number.",
+    "keyLine": "14",
+    "parts": [
+     {
+      "id": "a",
+      "key": "14",
+      "number": 14
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracAddSub",
+    "prompt": "1 − 4/7 = ?\nGive your answer as a fraction.",
+    "keyLine": "3/7",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3/7"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "How many right angles does a square have?",
+    "keyLine": "4",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4",
+      "number": 4
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "perimeter",
+    "prompt": "A rectangle has a perimeter of 54 cm. Its length is 18 cm. What is its width?",
+    "keyLine": "9 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "9 cm",
+      "number": 9,
+      "accept": [
+       "9cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "There are 20 children in a club. 2/4 of them play padel. How many children do NOT play padel?",
+    "keyLine": "10",
+    "parts": [
+     {
+      "id": "a",
+      "key": "10",
+      "number": 10
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "Aarav starts homework at 3:55 pm. Each of 5 questions takes 3 minutes. What time does the homework finish?\nWrite it like 4:37.",
+    "keyLine": "4:10",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4:10",
+      "accept": [
+       "4.10"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "date": "2026-12-05",
+  "label": "Sat 5 Dec",
+  "topic": "Fractions of shapes + Comparing measures",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colAdd",
+    "prompt": "Use column addition: 277 + 413 = ?",
+    "keyLine": "690",
+    "parts": [
+     {
+      "id": "a",
+      "key": "690",
+      "number": 690
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "8 × 4 = ?",
+    "keyLine": "32",
+    "parts": [
+     {
+      "id": "a",
+      "key": "32",
+      "number": 32
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "puzzle",
+    "prompt": "I am a number.\nI am between 39 and 69.\nThe digit in my ones place is 4.\nYou say my number when you count in 4s.\nMy digits add up to 8.\nWhat number am I?",
+    "keyLine": "44",
+    "parts": [
+     {
+      "id": "a",
+      "key": "44",
+      "number": 44
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracShape",
+    "prompt": "How many more parts must be shaded so that exactly half of the shape is shaded?",
+    "keyLine": "5",
+    "parts": [
+     {
+      "id": "a",
+      "key": "5",
+      "number": 5
+     }
+    ],
+    "visual": {
+     "kind": "grid",
+     "cols": 4,
+     "rows": 3,
+     "shaded": 1,
+     "alt": "Shape made of 12 equal squares with 1 shaded"
+    }
+   },
+   {
+    "n": 5,
+    "kind": "clockRead",
+    "prompt": "What time does the clock show?\nWrite it like 4:37.",
+    "keyLine": "11:40",
+    "parts": [
+     {
+      "id": "a",
+      "key": "11:40",
+      "accept": [
+       "11.40"
+      ]
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 11,
+     "m": 40,
+     "roman": false,
+     "alt": "Clock showing 11:40"
+    }
+   },
+   {
+    "n": 6,
+    "kind": "scaleRead",
+    "prompt": "The pointer on a scale is exactly halfway between 100 g and 200 g. How many grams does it show?",
+    "keyLine": "150 g",
+    "parts": [
+     {
+      "id": "a",
+      "key": "150 g",
+      "number": 150,
+      "accept": [
+       "150g"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "Yusuf saves AED 2.25, AED 11.75 and AED 5.50. How much does Yusuf save altogether?",
+    "keyLine": "AED 19.50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "AED 19.50",
+      "number": 19.5,
+      "accept": [
+       "19.50 AED",
+       "AED19.50"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "inverse",
+    "prompt": "I think of a number. I multiply it by 8 and then add 12. My answer is 108. What is my number?",
+    "keyLine": "12",
+    "parts": [
+     {
+      "id": "a",
+      "key": "12",
+      "number": 12
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "barChart",
+    "prompt": "Look at the bar chart.\nHow many children own a Bird and Cat altogether?",
+    "keyLine": "20",
+    "parts": [
+     {
+      "id": "a",
+      "key": "20",
+      "number": 20
+     }
+    ],
+    "visual": {
+     "kind": "bars",
+     "title": "Pets owned",
+     "labels": [
+      "Hamster",
+      "Bird",
+      "Fish",
+      "Cat"
+     ],
+     "values": [
+      2,
+      12,
+      10,
+      8
+     ],
+     "max": 12,
+     "step": 2,
+     "alt": "Bar chart, Pets owned: Hamster 2, Bird 12, Fish 10, Cat 8"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "time24",
+    "prompt": "Write 1:30 pm in 24-hour time.\nWrite it like 17:25.",
+    "keyLine": "13:30",
+    "parts": [
+     {
+      "id": "a",
+      "key": "13:30",
+      "accept": [
+       "13:30",
+       "1330"
+      ],
+      "exact": true
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracCompare",
+    "prompt": "Which is bigger: 4/5 or 2/5?",
+    "keyLine": "4/5",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4/5"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "The top of a flat table is ___.\nWrite horizontal or vertical.",
+    "keyLine": "horizontal",
+    "parts": [
+     {
+      "id": "a",
+      "key": "horizontal"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "unitConv",
+    "prompt": "9 kg = ___ g",
+    "keyLine": "9000 g",
+    "parts": [
+     {
+      "id": "a",
+      "key": "9000 g",
+      "number": 9000,
+      "accept": [
+       "9000g"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "Zara buys a game for AED 37 and a bag for AED 11. Zara pays with AED 100. How much do the two things cost altogether? How much change does Zara get?",
+    "keyLine": "Total (AED) 48; Change (AED) 52",
+    "parts": [
+     {
+      "id": "total",
+      "label": "Total (AED)",
+      "key": "48",
+      "number": 48
+     },
+     {
+      "id": "change",
+      "label": "Change (AED)",
+      "key": "52",
+      "number": 52
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "A rectangular garden is 17 m long and 9 m wide. Fencing costs AED 4 for each metre. How much does it cost to put a fence all the way around the garden?",
+    "keyLine": "208 AED",
+    "parts": [
+     {
+      "id": "a",
+      "key": "208 AED",
+      "number": 208,
+      "accept": [
+       "208AED"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "date": "2026-12-06",
+  "label": "Sun 6 Dec",
+  "topic": "Pictograms + 2D and 3D shapes",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colSub",
+    "prompt": "Use column subtraction: 586 − 488 = ?",
+    "keyLine": "98",
+    "parts": [
+     {
+      "id": "a",
+      "key": "98",
+      "number": 98
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "___ ÷ 4 = 11\nWhat number goes in the blank?",
+    "keyLine": "44",
+    "parts": [
+     {
+      "id": "a",
+      "key": "44",
+      "number": 44
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "pattern",
+    "prompt": "What is the missing number in this pattern?\n112, ___, 104, 100, 96, 92",
+    "keyLine": "108",
+    "parts": [
+     {
+      "id": "a",
+      "key": "108",
+      "number": 108
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracAddSub",
+    "prompt": "8/10 + 1/10 = ?",
+    "keyLine": "9/10",
+    "parts": [
+     {
+      "id": "a",
+      "key": "9/10"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "romanClock",
+    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
+    "keyLine": "9:55",
+    "parts": [
+     {
+      "id": "a",
+      "key": "9:55",
+      "accept": [
+       "9.55"
+      ]
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 9,
+     "m": 55,
+     "roman": true,
+     "alt": "Roman numeral clock showing 9:55"
+    }
+   },
+   {
+    "n": 6,
+    "kind": "perimeter",
+    "prompt": "A square has a perimeter of 60 cm. How long is one side?",
+    "keyLine": "15 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "15 cm",
+      "number": 15,
+      "accept": [
+       "15cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "450 fils = AED ___",
+    "keyLine": "AED 4.50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "AED 4.50",
+      "number": 4.5,
+      "accept": [
+       "4.50 AED",
+       "AED4.50"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "multiples",
+    "prompt": "Which of these numbers is NOT in the 3 times table?\n17, 24, 9, 36",
+    "keyLine": "17",
+    "parts": [
+     {
+      "id": "a",
+      "key": "17",
+      "number": 17
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "pictogram",
+    "prompt": "Look at the pictogram.\nHow many books for Thu?",
+    "keyLine": "50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "50",
+      "number": 50
+     }
+    ],
+    "visual": {
+     "kind": "pictogram",
+     "title": "Books read in a week",
+     "symbol": "★",
+     "each": 10,
+     "unit": "books",
+     "rows": [
+      {
+       "label": "Mon",
+       "full": 1,
+       "half": false
+      },
+      {
+       "label": "Tue",
+       "full": 5,
+       "half": false
+      },
+      {
+       "label": "Wed",
+       "full": 2,
+       "half": false
+      },
+      {
+       "label": "Thu",
+       "full": 5,
+       "half": false
+      },
+      {
+       "label": "Fri",
+       "full": 3,
+       "half": false
+      }
+     ],
+     "alt": "Pictogram, Books read in a week, each star is 10 books: Mon 10, Tue 50, Wed 20, Thu 50, Fri 30"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "duration",
+    "prompt": "Swimming starts at 3:25 and lasts 2 hours 20 minutes. What time does it finish?\nWrite it like 4:37.",
+    "keyLine": "5:45",
+    "parts": [
+     {
+      "id": "a",
+      "key": "5:45",
+      "accept": [
+       "5.45"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracEquiv",
+    "prompt": "1/4 = ___/16\nWhat number goes in the blank?",
+    "keyLine": "4",
+    "parts": [
+     {
+      "id": "a",
+      "key": "4",
+      "number": 4
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "shapes",
+    "prompt": "How many sides does a hexagon have?",
+    "keyLine": "6",
+    "parts": [
+     {
+      "id": "a",
+      "key": "6",
+      "number": 6
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "measureCalc",
+    "prompt": "A ribbon is 4 m long. Zara cuts off 45 cm. How many cm of ribbon are left?",
+    "keyLine": "355 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "355 cm",
+      "number": 355,
+      "accept": [
+       "355cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "Ved buys 6 notebooks at AED 6 each and pays with AED 50. How much change does Ved get?",
+    "keyLine": "14 AED",
+    "parts": [
+     {
+      "id": "a",
+      "key": "14 AED",
+      "number": 14,
+      "accept": [
+       "14AED"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "Aarav has 9 stickers. Ruveer has 3 times as many stickers as Aarav. How many stickers do they have altogether?",
+    "keyLine": "36",
+    "parts": [
+     {
+      "id": "a",
+      "key": "36",
+      "number": 36
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "date": "2026-12-07",
+  "label": "Mon 7 Dec",
+  "topic": "mm, cm, m, g and ml + Roman numerals",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colAdd",
+    "prompt": "Use column addition: 244 + 467 = ?",
+    "keyLine": "711",
+    "parts": [
+     {
+      "id": "a",
+      "key": "711",
+      "number": 711
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "4 × ___ = 36\nWhat number goes in the blank?",
+    "keyLine": "9",
+    "parts": [
+     {
+      "id": "a",
+      "key": "9",
+      "number": 9
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "missing",
+    "prompt": "What number goes in the blank?\n___ − 191 = 182",
+    "keyLine": "373",
+    "parts": [
+     {
+      "id": "a",
+      "key": "373",
+      "number": 373
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracCompare",
+    "prompt": "Which is bigger: 1/12 or 5/12?",
+    "keyLine": "5/12",
+    "parts": [
+     {
+      "id": "a",
+      "key": "5/12"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "romanNum",
+    "prompt": "Write 7 in Roman numerals.",
+    "keyLine": "VII",
+    "parts": [
+     {
+      "id": "a",
+      "key": "VII"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "kind": "unitConv",
+    "prompt": "895 mm = ___ cm ___ mm",
+    "keyLine": "cm 89; mm 5",
+    "parts": [
+     {
+      "id": "a",
+      "label": "cm",
+      "key": "89",
+      "number": 89
+     },
+     {
+      "id": "b",
+      "label": "mm",
+      "key": "5",
+      "number": 5
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "Aarav saves AED 10.50, AED 6.50 and AED 9.50. How much does Aarav save altogether?",
+    "keyLine": "AED 26.50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "AED 26.50",
+      "number": 26.5,
+      "accept": [
+       "26.50 AED",
+       "AED26.50"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "mult2d",
+    "prompt": "Ruveer buys 4 packs of stickers. Each pack has 37 stickers. How many stickers is that altogether?",
+    "keyLine": "148",
+    "parts": [
+     {
+      "id": "a",
+      "key": "148",
+      "number": 148
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "tableQ",
+    "prompt": "Look at the table.\nHow many girls are there in all four classes?",
+    "keyLine": "37",
+    "parts": [
+     {
+      "id": "a",
+      "key": "37",
+      "number": 37
+     }
+    ],
+    "visual": {
+     "kind": "table",
+     "title": "Children in each class",
+     "head": [
+      "Class",
+      "Boys",
+      "Girls"
+     ],
+     "rows": [
+      [
+       "3A",
+       "8",
+       "9"
+      ],
+      [
+       "3B",
+       "13",
+       "8"
+      ],
+      [
+       "3C",
+       "11",
+       "8"
+      ],
+      [
+       "3D",
+       "13",
+       "12"
+      ]
+     ],
+     "alt": "Table of boys and girls: 3A 8 boys 9 girls; 3B 13 boys 8 girls; 3C 11 boys 8 girls; 3D 13 boys 12 girls"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "calendar",
+    "prompt": "How many days are there in May?",
+    "keyLine": "31",
+    "parts": [
+     {
+      "id": "a",
+      "key": "31",
+      "number": 31
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "kind": "fracAmount",
+    "prompt": "Sam has 40 stickers and gives away 1/10 of them. How many stickers does Sam keep?",
+    "keyLine": "36",
+    "parts": [
+     {
+      "id": "a",
+      "key": "36",
+      "number": 36
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "You are facing south. You turn 1 right angle anticlockwise. Which way are you facing now?",
+    "keyLine": "east",
+    "parts": [
+     {
+      "id": "a",
+      "key": "east"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "scaleRead",
+    "prompt": "Which holds more: 1 l or 900 ml?",
+    "keyLine": "1 l",
+    "parts": [
+     {
+      "id": "a",
+      "key": "1 l",
+      "number": 1,
+      "accept": [
+       "1l"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "Each school bus carries 36 children. 5 buses are full and 9 more children travel in a minibus. How many children travel altogether?",
+    "keyLine": "189",
+    "parts": [
+     {
+      "id": "a",
+      "key": "189",
+      "number": 189
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "A shop has 7 boxes with 8 pencils in each box. The shop sells 11 pencils. How many pencils are left?",
+    "keyLine": "45",
+    "parts": [
+     {
+      "id": "a",
+      "key": "45",
+      "number": 45
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "date": "2026-12-08",
+  "label": "Tue 8 Dec",
+  "topic": "Right angles and lines + Equivalent fractions",
+  "questions": [
+   {
+    "n": 1,
+    "kind": "colSub",
+    "prompt": "Use column subtraction: 301 − 243 = ?",
+    "keyLine": "58",
+    "parts": [
+     {
+      "id": "a",
+      "key": "58",
+      "number": 58
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "kind": "tables",
+    "prompt": "Quick fire! Write the answer to each one.\n8 × 3\n4 × 7\n3 × 6",
+    "keyLine": "8 × 3 = 24; 4 × 7 = 28; 3 × 6 = 18",
+    "parts": [
+     {
+      "id": "a",
+      "label": "8 × 3 =",
+      "key": "24",
+      "number": 24
+     },
+     {
+      "id": "b",
+      "label": "4 × 7 =",
+      "key": "28",
+      "number": 28
+     },
+     {
+      "id": "c",
+      "label": "3 × 6 =",
+      "key": "18",
+      "number": 18
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "kind": "place",
+    "prompt": "What is the value of the digit 9 in the number 597?",
+    "keyLine": "90",
+    "parts": [
+     {
+      "id": "a",
+      "key": "90",
+      "number": 90
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "kind": "fracEquiv",
+    "prompt": "1/4 = ___/8\nWhat number goes in the blank?",
+    "keyLine": "2",
+    "parts": [
+     {
+      "id": "a",
+      "key": "2",
+      "number": 2
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "kind": "time24",
+    "prompt": "What time is 25 minutes after 20:55?\nUse the 24-hour clock. Write it like 17:25.",
+    "keyLine": "21:20",
+    "parts": [
+     {
+      "id": "a",
+      "key": "21:20",
+      "accept": [
+       "21:20"
+      ],
+      "exact": true
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "kind": "measureCalc",
+    "prompt": "A parcel weighs 3 kg 150 g. Another parcel weighs 500 g. What is the total weight in g?",
+    "keyLine": "3650 g",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3650 g",
+      "number": 3650,
+      "accept": [
+       "3650g"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "kind": "money",
+    "prompt": "AED 8.25 = ___ fils",
+    "keyLine": "825 fils",
+    "parts": [
+     {
+      "id": "a",
+      "key": "825 fils",
+      "number": 825,
+      "accept": [
+       "825fils"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "kind": "divide",
+    "prompt": "48 children sit in rows of 8. How many rows are there?",
+    "keyLine": "6",
+    "parts": [
+     {
+      "id": "a",
+      "key": "6",
+      "number": 6
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "kind": "barChart",
+    "prompt": "Look at the bar chart.\nHow many more children chose Strawberry than Mango?",
+    "keyLine": "10",
+    "parts": [
+     {
+      "id": "a",
+      "key": "10",
+      "number": 10
+     }
+    ],
+    "visual": {
+     "kind": "bars",
+     "title": "Favourite ice cream",
+     "labels": [
+      "Chocolate",
+      "Mango",
+      "Mint",
+      "Strawberry",
+      "Vanilla"
+     ],
+     "values": [
+      25,
+      10,
+      15,
+      20,
+      5
+     ],
+     "max": 25,
+     "step": 5,
+     "alt": "Bar chart, Favourite ice cream: Chocolate 25, Mango 10, Mint 15, Strawberry 20, Vanilla 5"
+    }
+   },
+   {
+    "n": 10,
+    "kind": "clockRead",
+    "prompt": "How many minutes is it until the next hour?",
+    "keyLine": "50",
+    "parts": [
+     {
+      "id": "a",
+      "key": "50",
+      "number": 50
+     }
+    ],
+    "visual": {
+     "kind": "clock",
+     "h": 2,
+     "m": 10,
+     "roman": false,
+     "alt": "Clock showing 2:10"
+    }
+   },
+   {
+    "n": 11,
+    "kind": "fracShape",
+    "prompt": "How many more parts must be shaded so that exactly half of the shape is shaded?",
+    "keyLine": "3",
+    "parts": [
+     {
+      "id": "a",
+      "key": "3",
+      "number": 3
+     }
+    ],
+    "visual": {
+     "kind": "grid",
+     "cols": 4,
+     "rows": 2,
+     "shaded": 1,
+     "alt": "Shape made of 8 equal squares with 1 shaded"
+    }
+   },
+   {
+    "n": 12,
+    "kind": "lines",
+    "prompt": "How many pairs of parallel sides does a square have?",
+    "keyLine": "2",
+    "parts": [
+     {
+      "id": "a",
+      "key": "2",
+      "number": 2
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "kind": "perimeter",
+    "prompt": "A pentagon has sides of 5 cm, 4 cm, 4 cm, 8 cm and 5 cm. What is its perimeter?",
+    "keyLine": "26 cm",
+    "parts": [
+     {
+      "id": "a",
+      "key": "26 cm",
+      "number": 26,
+      "accept": [
+       "26cm"
+      ]
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "kind": "word",
+    "prompt": "A book has 153 pages. Yusuf reads 54 pages on Monday and 42 pages on Tuesday. How many pages are left to read?",
+    "keyLine": "57",
+    "parts": [
+     {
+      "id": "a",
+      "key": "57",
+      "number": 57
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "kind": "word",
+    "prompt": "30 sweets are shared equally between 3 children. Each child then eats 8 sweets. How many sweets does each child have left?",
+    "keyLine": "2",
+    "parts": [
+     {
+      "id": "a",
+      "key": "2",
+      "number": 2
+     }
+    ]
+   }
+  ]
+ }
+]

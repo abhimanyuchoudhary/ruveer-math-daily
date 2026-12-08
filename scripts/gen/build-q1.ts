@@ -10,12 +10,14 @@ import { days as oldDays } from "../../src/data/days.ts";
 import { decDays } from "../../src/data/dec-days.generated.ts";
 import { R, type Spec } from "./core.ts";
 import * as Q from "./q1.ts";
+import { multHard, pOfQ1 } from "./newq.ts";
+const REV = 2;
 
 const DAYS = 90;
 const SHORT_WD = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const SHORT_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const HEADLINES: [string, string][] = [
-  ["numberSense", "Place value and rounding"], ["fractions", "Fractions"], ["timeQ", "Time"], ["measures", "Measures"],
+  ["numberSense", "Number and percentages"], ["fractions", "Fractions"], ["timeQ", "Time"], ["measures", "Measures"],
   ["moneyQ", "Money"], ["perimeter", "Perimeter"], ["dataQ", "Data"], ["reasoning", "True or false"],
 ];
 
@@ -31,7 +33,7 @@ const word = (list: Q.WordGen[], off: number): SlotFn => (r, t, _f, d) => {
 };
 const SLOTS: SlotFn[] = [
   (r, t, f, d) => (d % 2 === 0 ? Q.colAdd(r, t, f) : Q.colSub(r, t, f)),
-  (r, t, f) => Q.tables(r, t, f),
+  (r, t, f, d) => multHard(r, pOfQ1(t), f, d >= 15),
   (r, t, f) => Q.numberSense(r, t, f),
   (r, t, f) => Q.fractions(r, t, f),
   (r, t, f) => Q.multDiv(r, t, f),
@@ -98,7 +100,7 @@ function build(): DecDay[] {
     const a = HEADLINES[d % 8]!;
     let b = HEADLINES[(d * 3 + 2) % 8]!;
     if (b === a) b = HEADLINES[(d + 1) % 8]!;
-    out.push({ index: d + 1, date: iso, label, topic: `${a[1]} + ${b[1]}`, questions });
+    out.push({ index: d + 1, date: iso, label, topic: `${a[1]} + ${b[1]}`, rev: REV, questions });
   }
   return out;
 }

@@ -8,11 +8,41 @@ export type DecSubmission = {
   date: string;
   answers: Record<string, string>;
   submittedAt: string;
+  /** Question revision these answers were given against. Missing means 1. */
+  rev?: number;
 };
 
 export type DecStore = {
+  /** Answers that match the questions now on screen. */
   submissions: Record<string, DecSubmission>;
+  /**
+   * Answers saved against an older revision of that date's questions. They are kept (never deleted)
+   * but are not shown, scored or exported as current, so an old answer can never sit under a new question.
+   */
+  superseded?: Record<string, DecSubmission[]>;
 };
+
+/** Revision of the questions now generated for a date (1 unless the day was regenerated). */
+export const dayRev = (date: string): number => decDays.find((day) => day.date === date)?.rev ?? 1;
+const subRev = (sub: DecSubmission): number => (Number.isInteger(sub.rev) && (sub.rev as number) >= 1 ? (sub.rev as number) : 1);
+
+const stash = (sup: Record<string, DecSubmission[]>, sub: DecSubmission) => {
+  const list = sup[sub.date] ?? [];
+  if (!list.some((x) => x.submittedAt === sub.submittedAt && subRev(x) === subRev(sub))) sup[sub.date] = [...list, sub];
+};
+
+/** Moves any submission whose rev differs from the date's current rev into `superseded`. */
+export function reconcileDecStore(store: DecStore): DecStore {
+  const submissions: Record<string, DecSubmission> = {};
+  const superseded: Record<string, DecSubmission[]> = { ...(store.superseded ?? {}) };
+  for (const [date, sub] of Object.entries(store.submissions)) {
+    if (subRev(sub) === dayRev(date)) submissions[date] = sub;
+    else stash(superseded, sub);
+  }
+  return { submissions, superseded };
+}
+
+export const hiddenDecCount = (store: DecStore): number => Object.values(store.superseded ?? {}).reduce((n, list) => n + list.length, 0);
 
 const VALID_DATES = new Set(decDays.map((day) => day.date));
 
@@ -26,7 +56,8 @@ export function loadDecStore(): DecStore {
     if (!parsed || typeof parsed.submissions !== "object" || parsed.submissions == null) {
       return emptyDecStore();
     }
-    return { submissions: parsed.submissions };
+    const sup = parsed.superseded && typeof parsed.superseded === "object" ? parsed.superseded : {};
+    return reconcileDecStore({ submissions: parsed.submissions, superseded: sup });
   } catch {
     return emptyDecStore();
   }
@@ -77,20 +108,27 @@ export function parseDecImport(raw: string): DecSubmission[] | null {
       if (typeof value !== "string" || value.length > 500 || key.length > 20) return null;
       clean[key] = value;
     }
-    out.push({ date, submittedAt, answers: clean });
+    const rawRev = (item as DecSubmission).rev;
+    if (rawRev != null && !(Number.isInteger(rawRev) && rawRev >= 1 && rawRev < 1000)) return null;
+    out.push({ date, submittedAt, answers: clean, ...(rawRev != null ? { rev: rawRev } : {}) });
   }
   return out;
 }
 
 export function mergeDecSubmissions(store: DecStore, incoming: DecSubmission[]): DecStore {
   const submissions = { ...store.submissions };
+  const superseded = { ...(store.superseded ?? {}) };
   for (const item of incoming) {
+    if (subRev(item) !== dayRev(item.date)) {
+      stash(superseded, item);
+      continue;
+    }
     const current = submissions[item.date];
     if (!current || Date.parse(item.submittedAt) >= Date.parse(current.submittedAt)) {
       submissions[item.date] = item;
     }
   }
-  return { submissions };
+  return { submissions, superseded };
 }
 
 export function decExportPayload(store: DecStore): DecImportPayload {

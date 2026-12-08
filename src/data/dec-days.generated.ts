@@ -2552,7 +2552,8 @@ export const decDays: DecDay[] = [
   "index": 11,
   "date": "2026-12-09",
   "label": "Wed 9 Dec",
-  "topic": "How long? + Pictograms",
+  "topic": "The calendar + Pictograms",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -2569,27 +2570,30 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "44 ÷ 4 = ?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "52 × 5 = ?",
+    "keyLine": "260",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "260",
+      "number": 260
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 372 to the nearest 100.",
-    "keyLine": "400",
+    "kind": "percent",
+    "prompt": "Write 3/4 as a percentage.",
+    "keyLine": "75 %",
     "parts": [
      {
       "id": "a",
-      "key": "400",
-      "number": 400
+      "key": "75 %",
+      "number": 75,
+      "accept": [
+       "75%"
+      ]
      }
     ]
    },
@@ -2608,16 +2612,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "duration",
-    "prompt": "How many minutes are there in 2 hours 15 minutes?",
-    "keyLine": "135 minutes",
+    "kind": "calendar",
+    "prompt": "Imagine today is Sunday 29 November. What will the date be in 40 days' time?\nWrite it like 5 Dec.",
+    "keyLine": "8 Jan",
     "parts": [
      {
       "id": "a",
-      "key": "135 minutes",
-      "number": 135,
+      "key": "8 Jan",
       "accept": [
-       "135minutes"
+       "8 January",
+       "8th Jan",
+       "8th January",
+       "Jan 8",
+       "January 8"
       ]
      }
     ]
@@ -2709,25 +2716,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "1:05",
+    "kind": "word",
+    "prompt": "A Dubai Metro ticket costs AED 6 for an adult and AED 3 for a child. 2 adults and 3 children take the metro there and back. How much do they spend on tickets altogether?",
+    "keyLine": "AED 42",
     "parts": [
      {
       "id": "a",
-      "key": "1:05",
+      "key": "AED 42",
+      "number": 42,
       "accept": [
-       "1.05"
+       "42 AED",
+       "AED42"
       ]
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 1,
-     "m": 5,
-     "roman": true,
-     "alt": "Roman numeral clock showing 1:05"
-    }
+    ]
    },
    {
     "n": 11,
@@ -2812,6 +2814,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-10",
   "label": "Thu 10 Dec",
   "topic": "Fractions of shapes + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -2828,14 +2831,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 3 = 7\nWhat number goes in the blank?",
-    "keyLine": "21",
+    "kind": "mult",
+    "prompt": "31 × 40 = ?",
+    "keyLine": "1240",
     "parts": [
      {
       "id": "a",
-      "key": "21",
-      "number": 21
+      "key": "1240",
+      "number": 1240
      }
     ]
    },
@@ -2872,14 +2875,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "calendar",
-    "prompt": "Mia's trip starts on 12 December and ends on 16 December. How many nights is the trip?",
-    "keyLine": "4",
+    "kind": "word",
+    "prompt": "At sports day, Reem runs 7 laps of a track that is 300 m long and Zara runs 2 laps of the same track. How many metres further does Reem run than Zara?",
+    "keyLine": "1500 m",
     "parts": [
      {
       "id": "a",
-      "key": "4",
-      "number": 4
+      "key": "1500 m",
+      "number": 1500,
+      "accept": [
+       "1500m"
+      ]
      }
     ]
    },
@@ -2914,14 +2920,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 8,
-    "kind": "multiples",
-    "prompt": "Which of these numbers is NOT in the 4 times table?\n8, 4, 34, 44",
-    "keyLine": "34",
+    "kind": "word",
+    "prompt": "Sports day starts at 8:15 am. The warm-up lasts 25 minutes, then there are 5 races that each take 8 minutes. What time does the last race finish?\nWrite it like 8:40 am.",
+    "keyLine": "9:20 am",
     "parts": [
      {
       "id": "a",
-      "key": "34",
-      "number": 34
+      "key": "9:20 am",
+      "accept": [
+       "9:20am",
+       "9.20am",
+       "9.20 am",
+       "9:20 a.m."
+      ]
      }
     ]
    },
@@ -2972,14 +2983,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanNum",
-    "prompt": "Write the Roman numeral XIV as an ordinary number.",
-    "keyLine": "14",
+    "kind": "time24",
+    "prompt": "Write 07:10 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
+    "keyLine": "7:10 am",
     "parts": [
      {
       "id": "a",
-      "key": "14",
-      "number": 14
+      "key": "7:10 am",
+      "accept": [
+       "7:10am",
+       "7.10am",
+       "7.10 am",
+       "7:10 a.m."
+      ],
+      "exact": true
      }
     ]
    },
@@ -3059,6 +3076,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-11",
   "label": "Fri 11 Dec",
   "topic": "Bar charts + Right angles and lines",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3075,27 +3093,27 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "3 × 8 = ?",
-    "keyLine": "24",
+    "kind": "mult",
+    "prompt": "26 × 7 = ?",
+    "keyLine": "182",
     "parts": [
      {
       "id": "a",
-      "key": "24",
-      "number": 24
+      "key": "182",
+      "number": 182
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 245 and 265?",
-    "keyLine": "255",
+    "kind": "round",
+    "prompt": "Round 1196 to the nearest 100.",
+    "keyLine": "1200",
     "parts": [
      {
       "id": "a",
-      "key": "255",
-      "number": 255
+      "key": "1200",
+      "number": 1200
      }
     ]
    },
@@ -3170,13 +3188,13 @@ export const decDays: DecDay[] = [
    {
     "n": 8,
     "kind": "mult2d",
-    "prompt": "Each box holds 54 eggs. How many eggs are in 3 boxes?",
-    "keyLine": "162",
+    "prompt": "53 × 4 = ?",
+    "keyLine": "212",
     "parts": [
      {
       "id": "a",
-      "key": "162",
-      "number": 162
+      "key": "212",
+      "number": 212
      }
     ]
    },
@@ -3216,17 +3234,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "time24",
-    "prompt": "What time is 35 minutes after 15:25?\nUse the 24-hour clock. Write it like 17:25.",
-    "keyLine": "16:00",
+    "kind": "duration",
+    "prompt": "How many seconds are there in 5 minutes?",
+    "keyLine": "300 seconds",
     "parts": [
      {
       "id": "a",
-      "key": "16:00",
+      "key": "300 seconds",
+      "number": 300,
       "accept": [
-       "16:00"
-      ],
-      "exact": true
+       "300seconds"
+      ]
      }
     ]
    },
@@ -3305,7 +3323,8 @@ export const decDays: DecDay[] = [
   "index": 14,
   "date": "2026-12-12",
   "label": "Sat 12 Dec",
-  "topic": "Measure sums + Roman clocks",
+  "topic": "Measure sums + Word problems",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3322,27 +3341,27 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "12 × 3 = ?",
-    "keyLine": "36",
+    "kind": "mult",
+    "prompt": "57 × 5 = ?",
+    "keyLine": "285",
     "parts": [
      {
       "id": "a",
-      "key": "36",
-      "number": 36
+      "key": "285",
+      "number": 285
      }
     ]
    },
    {
     "n": 3,
-    "kind": "estimate",
-    "prompt": "Estimate 855 + 302 by rounding each number to the nearest 100.",
-    "keyLine": "1200",
+    "kind": "percent",
+    "prompt": "10% means 10 out of every 100. What is 10% of 400?",
+    "keyLine": "40",
     "parts": [
      {
       "id": "a",
-      "key": "1200",
-      "number": 1200
+      "key": "40",
+      "number": 40
      }
     ]
    },
@@ -3360,25 +3379,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "4:45",
+    "kind": "word",
+    "prompt": "Sam buys 5 packs of 6 bottles of water for the school picnic. Each bottle holds 500 ml. How many litres of water is that altogether?",
+    "keyLine": "15 litres",
     "parts": [
      {
       "id": "a",
-      "key": "4:45",
+      "key": "15 litres",
+      "number": 15,
       "accept": [
-       "4.45"
+       "15litres"
       ]
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 4,
-     "m": 45,
-     "roman": true,
-     "alt": "Roman numeral clock showing 4:45"
-    }
+    ]
    },
    {
     "n": 6,
@@ -3476,16 +3489,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "duration",
-    "prompt": "How many minutes are there in 1 hour 5 minutes?",
-    "keyLine": "65 minutes",
+    "kind": "calendar",
+    "prompt": "Imagine today is Sunday 29 November. What will the date be in 17 days' time?\nWrite it like 5 Dec.",
+    "keyLine": "16 Dec",
     "parts": [
      {
       "id": "a",
-      "key": "65 minutes",
-      "number": 65,
+      "key": "16 Dec",
       "accept": [
-       "65minutes"
+       "16 December",
+       "16th Dec",
+       "16th December",
+       "Dec 16",
+       "December 16"
       ]
      }
     ]
@@ -3575,6 +3591,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-13",
   "label": "Sun 13 Dec",
   "topic": "Right angles and lines + Equivalent fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3591,14 +3608,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × ___ = 16\nWhat number goes in the blank?",
-    "keyLine": "4",
+    "kind": "mult",
+    "prompt": "What number goes in the blank?\n___ × 8 = 152",
+    "keyLine": "19",
     "parts": [
      {
       "id": "a",
-      "key": "4",
-      "number": 4
+      "key": "19",
+      "number": 19
      }
     ]
    },
@@ -3630,14 +3647,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanNum",
-    "prompt": "What is VI + VII? Write your answer as an ordinary number.",
-    "keyLine": "13",
+    "kind": "time24",
+    "prompt": "Write 14:50 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
+    "keyLine": "2:50 pm",
     "parts": [
      {
       "id": "a",
-      "key": "13",
-      "number": 13
+      "key": "2:50 pm",
+      "accept": [
+       "2:50pm",
+       "2.50pm",
+       "2.50 pm",
+       "2:50 p.m."
+      ],
+      "exact": true
      }
     ]
    },
@@ -3735,14 +3758,21 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "calendar",
-    "prompt": "How many days are there in June?",
-    "keyLine": "30",
+    "kind": "word",
+    "prompt": "A pack of 5 pencils costs AED 17.50. How much does 1 pencil cost? How much would 26 pencils cost?",
+    "keyLine": "1 pencil AED 3.50; 26 pencils AED 91",
     "parts": [
      {
       "id": "a",
-      "key": "30",
-      "number": 30
+      "label": "1 pencil",
+      "key": "AED 3.50",
+      "number": 3.5
+     },
+     {
+      "id": "b",
+      "label": "26 pencils",
+      "key": "AED 91",
+      "number": 91
      }
     ]
    },
@@ -3829,7 +3859,8 @@ export const decDays: DecDay[] = [
   "index": 16,
   "date": "2026-12-14",
   "label": "Mon 14 Dec",
-  "topic": "24-hour time + Bar charts",
+  "topic": "How long? + Bar charts",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -3846,27 +3877,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n8 × 12\n3 × 10\n4 × 8",
-    "keyLine": "8 × 12 = 96; 3 × 10 = 30; 4 × 8 = 32",
+    "kind": "mult",
+    "prompt": "Multiply 52 by 10, then take away 18. What is your answer?",
+    "keyLine": "502",
     "parts": [
      {
       "id": "a",
-      "label": "8 × 12 =",
-      "key": "96",
-      "number": 96
-     },
-     {
-      "id": "b",
-      "label": "3 × 10 =",
-      "key": "30",
-      "number": 30
-     },
-     {
-      "id": "c",
-      "label": "4 × 8 =",
-      "key": "32",
-      "number": 32
+      "key": "502",
+      "number": 502
      }
     ]
    },
@@ -3898,20 +3916,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "time24",
-    "prompt": "Write 15:45 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
-    "keyLine": "3:45 pm",
+    "kind": "duration",
+    "prompt": "How many minutes are there in 4 hours 5 minutes?",
+    "keyLine": "245 minutes",
     "parts": [
      {
       "id": "a",
-      "key": "3:45 pm",
+      "key": "245 minutes",
+      "number": 245,
       "accept": [
-       "3:45pm",
-       "3.45pm",
-       "3.45 pm",
-       "3:45 p.m."
-      ],
-      "exact": true
+       "245minutes"
+      ]
      }
     ]
    },
@@ -3950,14 +3965,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 8,
-    "kind": "multiples",
-    "prompt": "Which of these numbers is in the 8 times table?\n77, 40, 58, 47",
-    "keyLine": "40",
+    "kind": "word",
+    "prompt": "Ved reads 21 pages every day for 16 days. The book has 368 pages. How many pages are left to read?",
+    "keyLine": "32",
     "parts": [
      {
       "id": "a",
-      "key": "40",
-      "number": 40
+      "key": "32",
+      "number": 32
      }
     ]
    },
@@ -4089,6 +4104,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-15",
   "label": "Tue 15 Dec",
   "topic": "Fractions of shapes + mm, cm, m, g and ml",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4105,27 +4121,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n3 × 6\n3 × 3\n3 × 11",
-    "keyLine": "3 × 6 = 18; 3 × 3 = 9; 3 × 11 = 33",
+    "kind": "mult",
+    "prompt": "28 × 6 = ?",
+    "keyLine": "168",
     "parts": [
      {
       "id": "a",
-      "label": "3 × 6 =",
-      "key": "18",
-      "number": 18
-     },
-     {
-      "id": "b",
-      "label": "3 × 3 =",
-      "key": "9",
-      "number": 9
-     },
-     {
-      "id": "c",
-      "label": "3 × 11 =",
-      "key": "33",
-      "number": 33
+      "key": "168",
+      "number": 168
      }
     ]
    },
@@ -4163,16 +4166,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "duration",
-    "prompt": "Swimming starts at 6:20 and lasts 1 hour 45 minutes. What time does it finish?\nWrite it like 4:37.",
-    "keyLine": "8:05",
+    "kind": "calendar",
+    "prompt": "Ruveer's trip starts on 10 December and ends on 19 December. How many nights is the trip?",
+    "keyLine": "9",
     "parts": [
      {
       "id": "a",
-      "key": "8:05",
-      "accept": [
-       "8.05"
-      ]
+      "key": "9",
+      "number": 9
      }
     ]
    },
@@ -4212,13 +4213,13 @@ export const decDays: DecDay[] = [
    {
     "n": 8,
     "kind": "mult2d",
-    "prompt": "65 × 8 = ?",
-    "keyLine": "520",
+    "prompt": "A school hall has 7 rows of 57 chairs. How many chairs are there altogether?",
+    "keyLine": "399",
     "parts": [
      {
       "id": "a",
-      "key": "520",
-      "number": 520
+      "key": "399",
+      "number": 399
      }
     ]
    },
@@ -4267,25 +4268,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "1:19",
+    "kind": "word",
+    "prompt": "Year 3 has 41 children on a trip to the Dubai Aquarium. Each ticket costs AED 45. The school has already paid AED 300. How much more does the school need to pay?",
+    "keyLine": "AED 1545",
     "parts": [
      {
       "id": "a",
-      "key": "1:19",
+      "key": "AED 1545",
+      "number": 1545,
       "accept": [
-       "1.19"
+       "1545 AED",
+       "AED1545"
       ]
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 1,
-     "m": 19,
-     "roman": true,
-     "alt": "Roman numeral clock showing 1:19"
-    }
+    ]
    },
    {
     "n": 11,
@@ -4361,6 +4357,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-16",
   "label": "Wed 16 Dec",
   "topic": "Reading tables + Right angles and lines",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4377,14 +4374,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 4 = 3\nWhat number goes in the blank?",
-    "keyLine": "12",
+    "kind": "mult",
+    "prompt": "42 × 50 = ?",
+    "keyLine": "2100",
     "parts": [
      {
       "id": "a",
-      "key": "12",
-      "number": 12
+      "key": "2100",
+      "number": 2100
      }
     ]
    },
@@ -4415,16 +4412,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "calendar",
-    "prompt": "1 December 2026 is a Tuesday. What day of the week is 14 December 2026?",
-    "keyLine": "Monday",
+    "kind": "word",
+    "prompt": "Layla reads 13 pages every day for 14 days. The book has 225 pages. How many pages are left to read?",
+    "keyLine": "43",
     "parts": [
      {
       "id": "a",
-      "key": "Monday",
-      "accept": [
-       "Mon"
-      ]
+      "key": "43",
+      "number": 43
      }
     ]
    },
@@ -4521,14 +4516,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanNum",
-    "prompt": "What is VI + IV? Write your answer as an ordinary number.",
-    "keyLine": "10",
+    "kind": "time24",
+    "prompt": "Write 13:18 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
+    "keyLine": "1:18 pm",
     "parts": [
      {
       "id": "a",
-      "key": "10",
-      "number": 10
+      "key": "1:18 pm",
+      "accept": [
+       "1:18pm",
+       "1.18pm",
+       "1.18 pm",
+       "1:18 p.m."
+      ],
+      "exact": true
      }
     ]
    },
@@ -4613,6 +4614,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-17",
   "label": "Thu 17 Dec",
   "topic": "Comparing measures + Reading clocks",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4629,27 +4631,27 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × ___ = 20\nWhat number goes in the blank?",
-    "keyLine": "5",
+    "kind": "mult",
+    "prompt": "32 × 6 = ?",
+    "keyLine": "192",
     "parts": [
      {
       "id": "a",
-      "key": "5",
-      "number": 5
+      "key": "192",
+      "number": 192
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 606 to the nearest 10.",
-    "keyLine": "610",
+    "kind": "percent",
+    "prompt": "What is 50% of 160?",
+    "keyLine": "80",
     "parts": [
      {
       "id": "a",
-      "key": "610",
-      "number": 610
+      "key": "80",
+      "number": 80
      }
     ]
    },
@@ -4771,17 +4773,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "time24",
-    "prompt": "What time is 35 minutes after 21:30?\nUse the 24-hour clock. Write it like 17:25.",
-    "keyLine": "22:05",
+    "kind": "duration",
+    "prompt": "How many minutes are there in 3 hours 55 minutes?",
+    "keyLine": "235 minutes",
     "parts": [
      {
       "id": "a",
-      "key": "22:05",
+      "key": "235 minutes",
+      "number": 235,
       "accept": [
-       "22:05"
-      ],
-      "exact": true
+       "235minutes"
+      ]
      }
     ]
    },
@@ -4868,6 +4870,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-18",
   "label": "Fri 18 Dec",
   "topic": "2D and 3D shapes + Equivalent fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -4884,14 +4887,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "6 × ___ = 24\nWhat number goes in the blank?",
-    "keyLine": "4",
+    "kind": "mult",
+    "prompt": "152 × 5 = ?",
+    "keyLine": "760",
     "parts": [
      {
       "id": "a",
-      "key": "4",
-      "number": 4
+      "key": "760",
+      "number": 760
      }
     ]
    },
@@ -4923,25 +4926,21 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "5:24",
+    "kind": "word",
+    "prompt": "Sports day starts at 7:15 am. The warm-up lasts 20 minutes, then there are 6 races that each take 12 minutes. What time does the last race finish?\nWrite it like 8:40 am.",
+    "keyLine": "8:47 am",
     "parts": [
      {
       "id": "a",
-      "key": "5:24",
+      "key": "8:47 am",
       "accept": [
-       "5.24"
+       "8:47am",
+       "8.47am",
+       "8.47 am",
+       "8:47 a.m."
       ]
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 5,
-     "m": 24,
-     "roman": true,
-     "alt": "Roman numeral clock showing 5:24"
-    }
+    ]
    },
    {
     "n": 6,
@@ -4978,14 +4977,18 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 8,
-    "kind": "multiples",
-    "prompt": "Which of these numbers is in the 8 times table?\n9, 39, 96, 87",
-    "keyLine": "96",
+    "kind": "word",
+    "prompt": "Entry to the Global Village costs AED 35 per person. A family of 4 pays for entry and AED 20 for parking, and pays with AED 200. How much change does the family get?",
+    "keyLine": "AED 40",
     "parts": [
      {
       "id": "a",
-      "key": "96",
-      "number": 96
+      "key": "AED 40",
+      "number": 40,
+      "accept": [
+       "40 AED",
+       "AED40"
+      ]
      }
     ]
    },
@@ -5039,16 +5042,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "duration",
-    "prompt": "How many minutes are there in 4 hours 15 minutes?",
-    "keyLine": "255 minutes",
+    "kind": "calendar",
+    "prompt": "Imagine today is Sunday 29 November. What will the date be in 37 days' time?\nWrite it like 5 Dec.",
+    "keyLine": "5 Jan",
     "parts": [
      {
       "id": "a",
-      "key": "255 minutes",
-      "number": 255,
+      "key": "5 Jan",
       "accept": [
-       "255minutes"
+       "5 January",
+       "5th Jan",
+       "5th January",
+       "Jan 5",
+       "January 5"
       ]
      }
     ]
@@ -5134,7 +5140,8 @@ export const decDays: DecDay[] = [
   "index": 21,
   "date": "2026-12-19",
   "label": "Sat 19 Dec",
-  "topic": "Roman numerals + Reading tables",
+  "topic": "24-hour time + Reading tables",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5151,27 +5158,27 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "66 ÷ 6 = ?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "9 × ___ = 558\nWhat number goes in the blank?",
+    "keyLine": "62",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "62",
+      "number": 62
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 285 and 385?",
-    "keyLine": "335",
+    "kind": "round",
+    "prompt": "Round 6146 to the nearest 100.",
+    "keyLine": "6100",
     "parts": [
      {
       "id": "a",
-      "key": "335",
-      "number": 335
+      "key": "6100",
+      "number": 6100
      }
     ]
    },
@@ -5190,14 +5197,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanNum",
-    "prompt": "Write the Roman numeral XI as an ordinary number.",
-    "keyLine": "11",
+    "kind": "time24",
+    "prompt": "Write 04:15 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
+    "keyLine": "4:15 am",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "4:15 am",
+      "accept": [
+       "4:15am",
+       "4.15am",
+       "4.15 am",
+       "4:15 a.m."
+      ],
+      "exact": true
      }
     ]
    },
@@ -5233,13 +5246,13 @@ export const decDays: DecDay[] = [
    {
     "n": 8,
     "kind": "mult2d",
-    "prompt": "73 × 7 = ?",
-    "keyLine": "511",
+    "prompt": "Each box holds 28 pencils. How many pencils are in 6 boxes?",
+    "keyLine": "168",
     "parts": [
      {
       "id": "a",
-      "key": "511",
-      "number": 511
+      "key": "168",
+      "number": 168
      }
     ]
    },
@@ -5290,21 +5303,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "calendar",
-    "prompt": "How many weeks and days are there in 26 days?",
-    "keyLine": "Weeks 3; Days left over 5",
+    "kind": "word",
+    "prompt": "The school film night starts at 6:15 pm. The film lasts 2 hours 40 minutes and then there is a 20 minute talk. What time does the evening end?\nWrite it like 8:40 pm.",
+    "keyLine": "9:15 pm",
     "parts": [
      {
       "id": "a",
-      "label": "Weeks",
-      "key": "3",
-      "number": 3
-     },
-     {
-      "id": "b",
-      "label": "Days left over",
-      "key": "5",
-      "number": 5
+      "key": "9:15 pm",
+      "accept": [
+       "9:15pm",
+       "9.15pm",
+       "9.15 pm",
+       "9:15 p.m."
+      ]
      }
     ]
    },
@@ -5391,6 +5402,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-20",
   "label": "Sun 20 Dec",
   "topic": "Fractions of shapes + Measure sums",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5407,27 +5419,31 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "88 ÷ 8 = ?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "Multiply 49 by 10, then add 87. What is your answer?",
+    "keyLine": "577",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "577",
+      "number": 577
      }
     ]
    },
    {
     "n": 3,
-    "kind": "estimate",
-    "prompt": "Estimate 879 − 367 by rounding each number to the nearest 10.",
-    "keyLine": "510",
+    "kind": "percent",
+    "prompt": "What is 25% of AED 40?",
+    "keyLine": "AED 10",
     "parts": [
      {
       "id": "a",
-      "key": "510",
-      "number": 510
+      "key": "AED 10",
+      "number": 10,
+      "accept": [
+       "10 AED",
+       "AED10"
+      ]
      }
     ]
    },
@@ -5445,20 +5461,16 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "time24",
-    "prompt": "Write 06:55 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
-    "keyLine": "6:55 am",
+    "kind": "duration",
+    "prompt": "Swimming starts at 10:40 and lasts 1 hour 35 minutes. What time does it finish?\nWrite it like 4:37.",
+    "keyLine": "12:15",
     "parts": [
      {
       "id": "a",
-      "key": "6:55 am",
+      "key": "12:15",
       "accept": [
-       "6:55am",
-       "6.55am",
-       "6.55 am",
-       "6:55 a.m."
-      ],
-      "exact": true
+       "12.15"
+      ]
      }
     ]
    },
@@ -5642,6 +5654,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-21",
   "label": "Mon 21 Dec",
   "topic": "Pictograms + 2D and 3D shapes",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5658,14 +5671,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "6 × 9 = ?",
-    "keyLine": "54",
+    "kind": "mult",
+    "prompt": "142 × 5 = ?",
+    "keyLine": "710",
     "parts": [
      {
       "id": "a",
-      "key": "54",
-      "number": 54
+      "key": "710",
+      "number": 710
      }
     ]
    },
@@ -5696,17 +5709,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "duration",
-    "prompt": "A bus leaves at 12:25 and arrives at 14:10. How many minutes is the journey?",
-    "keyLine": "105 minutes",
+    "kind": "calendar",
+    "prompt": "Kabir's trip starts on 8 December and ends on 14 December. How many nights is the trip?",
+    "keyLine": "6",
     "parts": [
      {
       "id": "a",
-      "key": "105 minutes",
-      "number": 105,
-      "accept": [
-       "105minutes"
-      ]
+      "key": "6",
+      "number": 6
      }
     ]
    },
@@ -5801,25 +5811,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "10:37",
+    "kind": "word",
+    "prompt": "At sports day, Yara runs 6 laps of a track that is 400 m long and Khalid runs 2 laps of the same track. How many metres further does Yara run than Khalid?",
+    "keyLine": "1600 m",
     "parts": [
      {
       "id": "a",
-      "key": "10:37",
+      "key": "1600 m",
+      "number": 1600,
       "accept": [
-       "10.37"
+       "1600m"
       ]
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 10,
-     "m": 37,
-     "roman": true,
-     "alt": "Roman numeral clock showing 10:37"
-    }
+    ]
    },
    {
     "n": 11,
@@ -5895,7 +5899,8 @@ export const decDays: DecDay[] = [
   "index": 24,
   "date": "2026-12-22",
   "label": "Tue 22 Dec",
-  "topic": "Perimeter + The calendar",
+  "topic": "Perimeter + Word problems",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -5912,14 +5917,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "6 × ___ = 30\nWhat number goes in the blank?",
-    "keyLine": "5",
+    "kind": "mult",
+    "prompt": "46 × 30 = ?",
+    "keyLine": "1380",
     "parts": [
      {
       "id": "a",
-      "key": "5",
-      "number": 5
+      "key": "1380",
+      "number": 1380
      }
     ]
    },
@@ -5957,20 +5962,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "calendar",
-    "prompt": "Imagine today is Sunday 29 November. What will the date be in 12 days' time?\nWrite it like 5 Dec.",
-    "keyLine": "11 Dec",
+    "kind": "word",
+    "prompt": "A school canteen delivery has 7 boxes of 24 oranges. 112 oranges are used for juice and the rest are shared equally between 4 classes. How many oranges does each class get?",
+    "keyLine": "14",
     "parts": [
      {
       "id": "a",
-      "key": "11 Dec",
-      "accept": [
-       "11 December",
-       "11th Dec",
-       "11th December",
-       "Dec 11",
-       "December 11"
-      ]
+      "key": "14",
+      "number": 14
      }
     ]
    },
@@ -6009,14 +6008,19 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 8,
-    "kind": "multiples",
-    "prompt": "Which of these numbers is in the 3 times table?\n27, 34, 25, 7",
-    "keyLine": "27",
+    "kind": "word",
+    "prompt": "Sports day starts at 7:00 am. The warm-up lasts 30 minutes, then there are 5 races that each take 6 minutes. What time does the last race finish?\nWrite it like 8:40 am.",
+    "keyLine": "8:00 am",
     "parts": [
      {
       "id": "a",
-      "key": "27",
-      "number": 27
+      "key": "8:00 am",
+      "accept": [
+       "8:00am",
+       "8.00am",
+       "8.00 am",
+       "8:00 a.m."
+      ]
      }
     ]
    },
@@ -6067,14 +6071,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanNum",
-    "prompt": "Write the Roman numeral XXX as an ordinary number.",
-    "keyLine": "30",
+    "kind": "time24",
+    "prompt": "What time is 20 minutes after 09:05?\nUse the 24-hour clock. Write it like 17:25.",
+    "keyLine": "09:25",
     "parts": [
      {
       "id": "a",
-      "key": "30",
-      "number": 30
+      "key": "09:25",
+      "accept": [
+       "9:25"
+      ],
+      "exact": true
      }
     ]
    },
@@ -6156,6 +6163,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-23",
   "label": "Wed 23 Dec",
   "topic": "Right angles and lines + Equivalent fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6172,14 +6180,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 8 = 10\nWhat number goes in the blank?",
-    "keyLine": "80",
+    "kind": "mult",
+    "prompt": "48 × 6 = ?",
+    "keyLine": "288",
     "parts": [
      {
       "id": "a",
-      "key": "80",
-      "number": 80
+      "key": "288",
+      "number": 288
      }
     ]
    },
@@ -6268,13 +6276,13 @@ export const decDays: DecDay[] = [
    {
     "n": 8,
     "kind": "mult2d",
-    "prompt": "58 × 3 = ?",
-    "keyLine": "174",
+    "prompt": "49 × 4 = ?",
+    "keyLine": "196",
     "parts": [
      {
       "id": "a",
-      "key": "174",
-      "number": 174
+      "key": "196",
+      "number": 196
      }
     ]
    },
@@ -6314,18 +6322,16 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "time24",
-    "prompt": "Write 9:50 pm in 24-hour time.\nWrite it like 17:25.",
-    "keyLine": "21:50",
+    "kind": "duration",
+    "prompt": "Swimming starts at 8:35 and lasts 1 hour 35 minutes. What time does it finish?\nWrite it like 4:37.",
+    "keyLine": "10:10",
     "parts": [
      {
       "id": "a",
-      "key": "21:50",
+      "key": "10:10",
       "accept": [
-       "21:50",
-       "2150"
-      ],
-      "exact": true
+       "10.10"
+      ]
      }
     ]
    },
@@ -6413,7 +6419,8 @@ export const decDays: DecDay[] = [
   "index": 26,
   "date": "2026-12-24",
   "label": "Thu 24 Dec",
-  "topic": "Roman clocks + Pictograms",
+  "topic": "Word problems + Pictograms",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6430,14 +6437,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "4 × 9 = ?",
-    "keyLine": "36",
+    "kind": "mult",
+    "prompt": "124 × 3 = ?",
+    "keyLine": "372",
     "parts": [
      {
       "id": "a",
-      "key": "36",
-      "number": 36
+      "key": "372",
+      "number": 372
      }
     ]
    },
@@ -6469,25 +6476,16 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "11:06",
+    "kind": "word",
+    "prompt": "A school bus has 11 rows of 4 seats. 3 buses take Year 3 to sports day and 3 seats are empty altogether. How many children travel?",
+    "keyLine": "129",
     "parts": [
      {
       "id": "a",
-      "key": "11:06",
-      "accept": [
-       "11.06"
-      ]
+      "key": "129",
+      "number": 129
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 11,
-     "m": 6,
-     "roman": true,
-     "alt": "Roman numeral clock showing 11:06"
-    }
+    ]
    },
    {
     "n": 6,
@@ -6583,17 +6581,21 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "duration",
-    "prompt": "How many minutes are there in 4 hours 55 minutes?",
-    "keyLine": "295 minutes",
+    "kind": "calendar",
+    "prompt": "How many weeks and days are there in 18 days?",
+    "keyLine": "Weeks 2; Days left over 4",
     "parts": [
      {
       "id": "a",
-      "key": "295 minutes",
-      "number": 295,
-      "accept": [
-       "295minutes"
-      ]
+      "label": "Weeks",
+      "key": "2",
+      "number": 2
+     },
+     {
+      "id": "b",
+      "label": "Days left over",
+      "key": "4",
+      "number": 4
      }
     ]
    },
@@ -6674,6 +6676,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-25",
   "label": "Fri 25 Dec",
   "topic": "Fractions of shapes + Comparing measures",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6690,40 +6693,30 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n8 × 3\n8 × 7\n4 × 10",
-    "keyLine": "8 × 3 = 24; 8 × 7 = 56; 4 × 10 = 40",
+    "kind": "mult",
+    "prompt": "8 × ___ = 464\nWhat number goes in the blank?",
+    "keyLine": "58",
     "parts": [
      {
       "id": "a",
-      "label": "8 × 3 =",
-      "key": "24",
-      "number": 24
-     },
-     {
-      "id": "b",
-      "label": "8 × 7 =",
-      "key": "56",
-      "number": 56
-     },
-     {
-      "id": "c",
-      "label": "4 × 10 =",
-      "key": "40",
-      "number": 40
+      "key": "58",
+      "number": 58
      }
     ]
    },
    {
     "n": 3,
-    "kind": "round",
-    "prompt": "Round 812 to the nearest 100.",
-    "keyLine": "800",
+    "kind": "percent",
+    "prompt": "A pack has 100 stickers. 50 of them are green. What percentage of the stickers are green?",
+    "keyLine": "50 %",
     "parts": [
      {
       "id": "a",
-      "key": "800",
-      "number": 800
+      "key": "50 %",
+      "number": 50,
+      "accept": [
+       "50%"
+      ]
      }
     ]
    },
@@ -6741,14 +6734,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanNum",
-    "prompt": "What is VI + III? Write your answer as an ordinary number.",
-    "keyLine": "9",
+    "kind": "time24",
+    "prompt": "What time is 20 minutes after 16:12?\nUse the 24-hour clock. Write it like 17:25.",
+    "keyLine": "16:32",
     "parts": [
      {
       "id": "a",
-      "key": "9",
-      "number": 9
+      "key": "16:32",
+      "accept": [
+       "16:32"
+      ],
+      "exact": true
      }
     ]
    },
@@ -6844,15 +6840,16 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "calendar",
-    "prompt": "1 December 2026 is a Tuesday. What day of the week is 26 December 2026?",
-    "keyLine": "Saturday",
+    "kind": "word",
+    "prompt": "Priya lives 3 km from school. Priya travels to school and back each day. How many km does Priya travel in 6 school weeks of 5 days?",
+    "keyLine": "180 km",
     "parts": [
      {
       "id": "a",
-      "key": "Saturday",
+      "key": "180 km",
+      "number": 180,
       "accept": [
-       "Sat"
+       "180km"
       ]
      }
     ]
@@ -6933,6 +6930,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-26",
   "label": "Sat 26 Dec",
   "topic": "Bar charts + Right angles and lines",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -6949,14 +6947,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "8 × 8 = ?",
-    "keyLine": "64",
+    "kind": "mult",
+    "prompt": "Multiply 40 by 100, then take away 77. What is your answer?",
+    "keyLine": "3923",
     "parts": [
      {
       "id": "a",
-      "key": "64",
-      "number": 64
+      "key": "3923",
+      "number": 3923
      }
     ]
    },
@@ -6987,18 +6985,15 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "time24",
-    "prompt": "Write 00:12 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
-    "keyLine": "12:12 am",
+    "kind": "duration",
+    "prompt": "A train leaves at 16:45. The journey takes 1 hour 25 minutes. What time does it arrive?\nUse the 24-hour clock. Write it like 17:25.",
+    "keyLine": "18:10",
     "parts": [
      {
       "id": "a",
-      "key": "12:12 am",
+      "key": "18:10",
       "accept": [
-       "12:12am",
-       "12.12am",
-       "12.12 am",
-       "12:12 a.m."
+       "18:10"
       ],
       "exact": true
      }
@@ -7039,14 +7034,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 8,
-    "kind": "multiples",
-    "prompt": "Which of these numbers is NOT in the 4 times table?\n10, 20, 4, 24",
-    "keyLine": "10",
+    "kind": "word",
+    "prompt": "Hana reads 19 pages every day for 20 days. The book has 422 pages. How many pages are left to read?",
+    "keyLine": "42",
     "parts": [
      {
       "id": "a",
-      "key": "10",
-      "number": 10
+      "key": "42",
+      "number": 42
      }
     ]
    },
@@ -7198,7 +7193,8 @@ export const decDays: DecDay[] = [
   "index": 29,
   "date": "2026-12-27",
   "label": "Sun 27 Dec",
-  "topic": "mm, cm, m, g and ml + How long?",
+  "topic": "mm, cm, m, g and ml + The calendar",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7215,27 +7211,27 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "12 × 6 = ?",
-    "keyLine": "72",
+    "kind": "mult",
+    "prompt": "309 × 5 = ?",
+    "keyLine": "1545",
     "parts": [
      {
       "id": "a",
-      "key": "72",
-      "number": 72
+      "key": "1545",
+      "number": 1545
      }
     ]
    },
    {
     "n": 3,
-    "kind": "halfway",
-    "prompt": "What number is exactly halfway between 195 and 225?",
-    "keyLine": "210",
+    "kind": "round",
+    "prompt": "Round 3819 to the nearest 100.",
+    "keyLine": "3800",
     "parts": [
      {
       "id": "a",
-      "key": "210",
-      "number": 210
+      "key": "3800",
+      "number": 3800
      }
     ]
    },
@@ -7253,16 +7249,15 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "duration",
-    "prompt": "Sam's film starts at 1:05 pm and ends at 3:35 pm. How many minutes long is the film?",
-    "keyLine": "150 minutes",
+    "kind": "calendar",
+    "prompt": "1 December 2026 is a Tuesday. What day of the week is 4 December 2026?",
+    "keyLine": "Friday",
     "parts": [
      {
       "id": "a",
-      "key": "150 minutes",
-      "number": 150,
+      "key": "Friday",
       "accept": [
-       "150minutes"
+       "Fri"
       ]
      }
     ]
@@ -7303,13 +7298,13 @@ export const decDays: DecDay[] = [
    {
     "n": 8,
     "kind": "mult2d",
-    "prompt": "22 × 8 = ?",
-    "keyLine": "176",
+    "prompt": "A school hall has 7 rows of 29 chairs. How many chairs are there altogether?",
+    "keyLine": "203",
     "parts": [
      {
       "id": "a",
-      "key": "176",
-      "number": 176
+      "key": "203",
+      "number": 203
      }
     ]
    },
@@ -7358,25 +7353,16 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "2:59",
+    "kind": "word",
+    "prompt": "Sam reads 14 pages every day for 20 days. The book has 312 pages. How many pages are left to read?",
+    "keyLine": "32",
     "parts": [
      {
       "id": "a",
-      "key": "2:59",
-      "accept": [
-       "2.59"
-      ]
+      "key": "32",
+      "number": 32
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 2,
-     "m": 59,
-     "roman": true,
-     "alt": "Roman numeral clock showing 2:59"
-    }
+    ]
    },
    {
     "n": 11,
@@ -7456,6 +7442,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-28",
   "label": "Mon 28 Dec",
   "topic": "Right angles and lines + Equivalent fractions",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7472,27 +7459,27 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "6 × ___ = 42\nWhat number goes in the blank?",
-    "keyLine": "7",
+    "kind": "mult",
+    "prompt": "47 × 40 = ?",
+    "keyLine": "1880",
     "parts": [
      {
       "id": "a",
-      "key": "7",
-      "number": 7
+      "key": "1880",
+      "number": 1880
      }
     ]
    },
    {
     "n": 3,
-    "kind": "estimate",
-    "prompt": "Estimate 656 − 436 by rounding each number to the nearest 10.",
-    "keyLine": "220",
+    "kind": "percent",
+    "prompt": "What is 50% of 140?",
+    "keyLine": "70",
     "parts": [
      {
       "id": "a",
-      "key": "220",
-      "number": 220
+      "key": "70",
+      "number": 70
      }
     ]
    },
@@ -7511,14 +7498,18 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "calendar",
-    "prompt": "How many days are there in March?",
-    "keyLine": "31",
+    "kind": "word",
+    "prompt": "A dhow cruise costs AED 80 for an adult. Children pay half price. A family has 2 adults and 2 children. How much does the family pay altogether?",
+    "keyLine": "AED 240",
     "parts": [
      {
       "id": "a",
-      "key": "31",
-      "number": 31
+      "key": "AED 240",
+      "number": 240,
+      "accept": [
+       "240 AED",
+       "AED240"
+      ]
      }
     ]
    },
@@ -7617,13 +7608,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "romanNum",
-    "prompt": "Write 30 in Roman numerals.",
-    "keyLine": "XXX",
+    "kind": "time24",
+    "prompt": "What time is 25 minutes after 13:30?\nUse the 24-hour clock. Write it like 17:25.",
+    "keyLine": "13:55",
     "parts": [
      {
       "id": "a",
-      "key": "XXX"
+      "key": "13:55",
+      "accept": [
+       "13:55"
+      ],
+      "exact": true
      }
     ]
    },
@@ -7707,6 +7702,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-29",
   "label": "Tue 29 Dec",
   "topic": "Reading clocks + Bar charts",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7723,14 +7719,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "7 × ___ = 77\nWhat number goes in the blank?",
-    "keyLine": "11",
+    "kind": "mult",
+    "prompt": "48 × 5 = ?",
+    "keyLine": "240",
     "parts": [
      {
       "id": "a",
-      "key": "11",
-      "number": 11
+      "key": "240",
+      "number": 240
      }
     ]
    },
@@ -7866,20 +7862,17 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "time24",
-    "prompt": "Write 14:18 in 12-hour time.\nWrite am or pm. Write it like 5:25 pm.",
-    "keyLine": "2:18 pm",
+    "kind": "duration",
+    "prompt": "A bus leaves at 11:50 and arrives at 13:30. How many minutes is the journey?",
+    "keyLine": "100 minutes",
     "parts": [
      {
       "id": "a",
-      "key": "2:18 pm",
+      "key": "100 minutes",
+      "number": 100,
       "accept": [
-       "2:18pm",
-       "2.18pm",
-       "2.18 pm",
-       "2:18 p.m."
-      ],
-      "exact": true
+       "100minutes"
+      ]
      }
     ]
    },
@@ -7960,6 +7953,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-30",
   "label": "Wed 30 Dec",
   "topic": "Fractions of shapes + Perimeter",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -7976,14 +7970,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "___ ÷ 7 = 4\nWhat number goes in the blank?",
-    "keyLine": "28",
+    "kind": "mult",
+    "prompt": "154 × 5 = ?",
+    "keyLine": "770",
     "parts": [
      {
       "id": "a",
-      "key": "28",
-      "number": 28
+      "key": "770",
+      "number": 770
      }
     ]
    },
@@ -8021,25 +8015,20 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanClock",
-    "prompt": "This clock uses Roman numerals. What time does it show?\nWrite it like 4:37.",
-    "keyLine": "5:21",
+    "kind": "word",
+    "prompt": "At the school bake sale, Fatima sells 18 cupcakes for AED 5 each and 23 cookies for AED 4 each. Fatima gives AED 67 to the charity box. How much money does Fatima have left?",
+    "keyLine": "AED 115",
     "parts": [
      {
       "id": "a",
-      "key": "5:21",
+      "key": "AED 115",
+      "number": 115,
       "accept": [
-       "5.21"
+       "115 AED",
+       "AED115"
       ]
      }
-    ],
-    "visual": {
-     "kind": "clock",
-     "h": 5,
-     "m": 21,
-     "roman": true,
-     "alt": "Roman numeral clock showing 5:21"
-    }
+    ]
    },
    {
     "n": 6,
@@ -8075,14 +8064,18 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 8,
-    "kind": "multiples",
-    "prompt": "Which of these numbers is NOT in the 8 times table?\n24, 56, 72, 37",
-    "keyLine": "37",
+    "kind": "word",
+    "prompt": "Entry to the Global Village costs AED 40 per person. A family of 5 pays for entry and AED 40 for parking, and pays with AED 300. How much change does the family get?",
+    "keyLine": "AED 60",
     "parts": [
      {
       "id": "a",
-      "key": "37",
-      "number": 37
+      "key": "AED 60",
+      "number": 60,
+      "accept": [
+       "60 AED",
+       "AED60"
+      ]
      }
     ]
    },
@@ -8136,16 +8129,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "duration",
-    "prompt": "Swimming starts at 1:30 and lasts 1 hour 20 minutes. What time does it finish?\nWrite it like 4:37.",
-    "keyLine": "2:50",
+    "kind": "calendar",
+    "prompt": "How many days are there in July?",
+    "keyLine": "31",
     "parts": [
      {
       "id": "a",
-      "key": "2:50",
-      "accept": [
-       "2.50"
-      ]
+      "key": "31",
+      "number": 31
      }
     ]
    },
@@ -8229,6 +8220,7 @@ export const decDays: DecDay[] = [
   "date": "2026-12-31",
   "label": "Thu 31 Dec",
   "topic": "Reading tables + Right angles and lines",
+  "rev": 2,
   "questions": [
    {
     "n": 1,
@@ -8245,27 +8237,14 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 2,
-    "kind": "tables",
-    "prompt": "Quick fire! Write the answer to each one.\n4 × 2\n3 × 5\n4 × 7",
-    "keyLine": "4 × 2 = 8; 3 × 5 = 15; 4 × 7 = 28",
+    "kind": "mult",
+    "prompt": "8 × ___ = 472\nWhat number goes in the blank?",
+    "keyLine": "59",
     "parts": [
      {
       "id": "a",
-      "label": "4 × 2 =",
-      "key": "8",
-      "number": 8
-     },
-     {
-      "id": "b",
-      "label": "3 × 5 =",
-      "key": "15",
-      "number": 15
-     },
-     {
-      "id": "c",
-      "label": "4 × 7 =",
-      "key": "28",
-      "number": 28
+      "key": "59",
+      "number": 59
      }
     ]
    },
@@ -8296,13 +8275,18 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 5,
-    "kind": "romanNum",
-    "prompt": "Write 8 in Roman numerals.",
-    "keyLine": "VIII",
+    "kind": "time24",
+    "prompt": "Write 6:30 am in 24-hour time.\nWrite it like 17:25.",
+    "keyLine": "06:30",
     "parts": [
      {
       "id": "a",
-      "key": "VIII"
+      "key": "06:30",
+      "accept": [
+       "6:30",
+       "0630"
+      ],
+      "exact": true
      }
     ]
    },
@@ -8342,13 +8326,13 @@ export const decDays: DecDay[] = [
    {
     "n": 8,
     "kind": "mult2d",
-    "prompt": "Ved buys 8 packs of stickers. Each pack has 15 stickers. How many stickers is that altogether?",
-    "keyLine": "120",
+    "prompt": "Each box holds 26 pencils. How many pencils are in 7 boxes?",
+    "keyLine": "182",
     "parts": [
      {
       "id": "a",
-      "key": "120",
-      "number": 120
+      "key": "182",
+      "number": 182
      }
     ]
    },
@@ -8398,14 +8382,18 @@ export const decDays: DecDay[] = [
    },
    {
     "n": 10,
-    "kind": "calendar",
-    "prompt": "Kabir's trip starts on 4 December and ends on 16 December. How many nights is the trip?",
-    "keyLine": "12",
+    "kind": "word",
+    "prompt": "Entry to the Global Village costs AED 35 per person. A family of 3 pays for entry and AED 40 for parking, and pays with AED 200. How much change does the family get?",
+    "keyLine": "AED 55",
     "parts": [
      {
       "id": "a",
-      "key": "12",
-      "number": 12
+      "key": "AED 55",
+      "number": 55,
+      "accept": [
+       "55 AED",
+       "AED55"
+      ]
      }
     ]
    },

@@ -9,19 +9,11 @@ import {
   L, NAMES, R, aedNum, aedPart, frac, gcd, money, multi, num, otherName, pad, t12ap, t12apAccept, t24, text, time24Part,
   type Spec,
 } from "./core.ts";
+import { nword, percent, percentForm, pOfQ1, round2, threeByOne, twoByOne } from "./newq.ts";
 
 export type Q1Gen = (r: R, t: number, f: number) => Spec;
 const nm = (r: R) => r.pick(NAMES);
 const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
-
-// ---------- Roman numerals up to 100 ----------
-const ROM: [number, string][] = [[100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
-export function romanTo100(n: number): string {
-  let out = "";
-  let rest = n;
-  for (const [v, s] of ROM) while (rest >= v) { out += s; rest -= v; }
-  return out;
-}
 
 // ---------- 1. Column methods ----------
 export const colAdd: Q1Gen = (r, t) => {
@@ -91,11 +83,7 @@ export const numberSense: Q1Gen = (r, t, f) => {
       return num("place", `What is ${x} ${more ? "more" : "less"} than ${n}?`, more ? n + x : n - x);
     }
     case 2: {
-      const u = r.pick(t < 0.4 ? [10, 100] : [10, 100, 1000]);
-      let n = 0;
-      do n = r.int(1100, 9890);
-      while (n % u === u / 2 || n % u === 0);
-      return num("round", `Round ${n} to the nearest ${u}.`, Math.round(n / u) * u);
+      return round2(r, pOfQ1(t), f);
     }
     case 3: {
       const digs = r.shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 4);
@@ -118,18 +106,12 @@ export const numberSense: Q1Gen = (r, t, f) => {
       const hole = r.int(1, 4);
       return num("pattern", `What is the missing number in this pattern?\n${seq.slice(0, 6).map((v, i) => (i === hole ? "___" : String(v))).join(", ")}`, seq[hole]!);
     }
-    case 5: {
-      const g = r.pick([50, 100, 250, 10]);
-      const a = r.int(2, L(30, 70, t)) * g;
-      const b = a + g * 2 * r.int(1, 6);
-      return num("halfway", `What number is exactly halfway between ${a} and ${b}?`, (a + b) / 2);
-    }
-    case 6: {
-      const n = r.int(11, 99);
-      return text("romanNum", `Write ${n} in Roman numerals.`, romanTo100(n));
-    }
+    case 5:
+      return percent(r, pOfQ1(t), r.int(0, 99));
+    case 6:
+      return nword(r, pOfQ1(t), f);
     default:
-      return numberSense(r, t, 2);
+      return percent(r, pOfQ1(t), r.int(0, 99));
   }
 };
 
@@ -213,13 +195,11 @@ export const multDiv: Q1Gen = (r, t, f) => {
   const ks = t < 0.4 ? [3, 4, 5, 6, 8] : [3, 4, 5, 6, 7, 8, 9];
   switch (f % 7) {
     case 0: {
-      const k = r.pick(ks);
-      const n = r.int(L(23, 47, t), L(69, 99, t));
+      const { n, k } = twoByOne(r, pOfQ1(t));
       return num("mult2d", `${n} × ${k} = ?`, n * k);
     }
     case 1: {
-      const k = r.pick(ks);
-      const n = r.int(L(23, 47, t), L(69, 99, t));
+      const { n, k } = twoByOne(r, pOfQ1(t));
       if (r.chance(0.5)) return num("mult2d", `${nm(r)} buys ${k} packs of cards. Each pack has ${n} cards. How many cards is that altogether?`, n * k);
       return num("mult2d", `Each box holds ${n} eggs. How many eggs are in ${k} boxes?`, n * k);
     }
@@ -249,12 +229,13 @@ export const multDiv: Q1Gen = (r, t, f) => {
     case 5: {
       const x = r.int(11, L(60, 99, t));
       const m = r.pick([10, 100]);
-      if (r.chance(0.5)) return num("mult2d", `What is ${x} × ${m}?`, x * m);
-      return num("divide", `What is ${x * m} ÷ ${m}?`, x);
+      if (r.chance(0.3)) return num("divide", `What is ${x * m} ÷ ${m}?`, x);
+      const tens = r.pick([20, 30, 40, 50, 60, 70, 80]);
+      const y = r.int(12, L(49, 99, t));
+      return num("mult2d", `What is ${y} × ${tens}?`, y * tens);
     }
     default: {
-      const k = r.pick([2, 3, 4, 5]);
-      const n = r.int(L(101, 150, t), L(200, 290, t));
+      const { n, k } = threeByOne(r, Math.max(0.1, pOfQ1(t)));
       return num("mult2d", `${n} × ${k} = ?`, n * k);
     }
   }
@@ -559,6 +540,7 @@ export const moneyQ: Q1Gen = (r, t, f) => {
       return aedNum("money", `A pack of ${n} pens costs AED ${money(pack)}. One pen costs AED ${money(single)} in the shop. How much does ${who} save by buying the pack of ${n} instead of ${n} single pens?`, n * single - pack);
     }
     case 5: {
+      if (t > 0.25 && f % 2 === 1) return percentForm(r, pOfQ1(t), r.pick([6, 6, 9, 7]));
       const d = r.pick([2, 4, 5, 10]);
       const a = r.int(1, d - 1);
       const price = d * r.int(L(8, 12, t), L(20, 40, t));
@@ -756,11 +738,10 @@ const STATEMENTS: [string, boolean][] = [
 export const reasoning: Q1Gen = (r, t, f) => {
   switch (f % 9) {
     case 0: {
-      const x = r.pick(t < 0.5 ? [3, 4, 8, 6, 7] : [3, 4, 6, 7, 8, 9]);
-      const y = r.int(6, 12);
+      const { n: y, k: x } = twoByOne(r, pOfQ1(t));
       const isT = r.chance(0.5);
       const claim = isT ? x * y : slip(r, x * y);
-      return multi("reason", `${nm(r)} says: ${x} × ${y} = ${claim}\nTrue or false? Then write the correct answer to ${x} × ${y}.`, claimParts(isT, String(x * y), x * y));
+      return multi("reason", `${nm(r)} says: ${y} × ${x} = ${claim}\nTrue or false? Then write the correct answer to ${y} × ${x}.`, claimParts(isT, String(x * y), x * y));
     }
     case 1: {
       const a = r.int(L(1500, 3000, t), L(4000, 7000, t));
@@ -808,7 +789,7 @@ export const reasoning: Q1Gen = (r, t, f) => {
       return multi("reason", `${nm(r)} says that a rectangle ${l} cm long and ${w} cm wide has a perimeter of ${claim} cm.\nTrue or false? Then write the correct perimeter in cm.`, claimParts(truth, String(real), real));
     }
     case 6: {
-      const u = r.pick([10, 100, 1000]);
+      const u = r.pick([100, 1000]);
       let n = 0;
       do n = r.int(1100, 9890);
       while (n % u === u / 2 || n % u === 0);
@@ -819,8 +800,8 @@ export const reasoning: Q1Gen = (r, t, f) => {
       return multi("reason", `${nm(r)} rounds ${n} to the nearest ${u} and gets ${claim}.\nTrue or false? Then write ${n} rounded to the nearest ${u}.`, claimParts(isT, String(real), real));
     }
     case 7: {
-      const k = r.pick([4, 6, 7, 8, 9]);
-      const m = r.int(5, 12);
+      const k = r.pick([6, 7, 8, 9, 12]);
+      const m = r.int(12, 30);
       const off = r.pick([-3, -2, -1, 1, 2, 3, 0, 0]);
       const n = k * m + off;
       if (n % k === 0 && off !== 0) return reasoning(r, t, 7);
@@ -998,7 +979,7 @@ export const WORDS3: WordGen[] = [
 ];
 
 export const CATEGORY_TITLE: Record<string, string> = {
-  numberSense: "Place value and rounding",
+  numberSense: "Number and percentages",
   fractions: "Fractions",
   timeQ: "Time",
   measures: "Measures",

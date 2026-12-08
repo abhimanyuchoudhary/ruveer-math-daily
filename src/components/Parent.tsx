@@ -18,6 +18,8 @@ type ParentProps = {
   onImport: (incoming: Submission[]) => void;
   /** Opens the review for the Nov–Dec 2026 set. */
   onOpenDec?: () => void;
+  /** Opens the review for the Jan–Mar 2027 set. */
+  onOpenQ1?: () => void;
 };
 
 function readUnlocked(): boolean {
@@ -28,7 +30,7 @@ function readUnlocked(): boolean {
   }
 }
 
-export function Parent({ submissions, onBack, onClearDay, onClearAll, onImport, onOpenDec }: ParentProps) {
+export function Parent({ submissions, onBack, onClearDay, onClearAll, onImport, onOpenDec, onOpenQ1 }: ParentProps) {
   const [unlocked, setUnlocked] = useState(readUnlocked);
   const [pin, setPin] = useState("");
   const [pinError, setPinError] = useState("");
@@ -241,6 +243,20 @@ export function Parent({ submissions, onBack, onClearDay, onClearAll, onImport, 
           <span>
             <span className="block text-lg font-extrabold text-teal-dark">Nov–Dec 2026 set</span>
             <span className="block text-sm font-bold text-ink-soft">29 Nov to 31 Dec, 15 questions a day</span>
+          </span>
+          <span className="text-base font-extrabold text-teal-dark">Review →</span>
+        </button>
+      ) : null}
+
+      {onOpenQ1 ? (
+        <button
+          type="button"
+          onClick={onOpenQ1}
+          className="mt-3 flex min-h-16 w-full items-center justify-between rounded-2xl bg-accent px-4 py-3 text-left ring-1 ring-teal/30"
+        >
+          <span>
+            <span className="block text-lg font-extrabold text-teal-dark">Jan–Mar 2027 set</span>
+            <span className="block text-sm font-bold text-ink-soft">1 Jan to 31 Mar, 15 questions a day</span>
           </span>
           <span className="text-base font-extrabold text-teal-dark">Review →</span>
         </button>

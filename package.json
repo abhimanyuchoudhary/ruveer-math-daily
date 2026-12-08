@@ -6,10 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "check": "tsx scripts/check.ts && tsx scripts/check-dec.ts",
+    "check": "tsx scripts/check.ts && tsx scripts/check-dec.ts && tsx scripts/check-q1.ts",
     "lint": "oxlint",
     "preview": "vite preview",
-    "gen:dec": "tsx scripts/gen/build.ts"
+    "gen:dec": "tsx scripts/gen/build.ts",
+    "gen:q1": "tsx scripts/gen/build-q1.ts"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.0",

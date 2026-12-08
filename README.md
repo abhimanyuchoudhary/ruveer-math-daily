@@ -70,6 +70,21 @@ npm run check       # Day 1 text, plus the Nov–Dec checks below
 
 `scripts/check-dec.ts` checks 33 days × 15 questions, the date labels, no duplicates (also against Days 1–30), no stray text, that the grader accepts every key, and re-computes every answer from the prompt text. Generator code is in `scripts/gen/`.
 
+## Jan–Mar 2027 set (draft, harder)
+
+A third tab, **Jan–Mar 2027**: 90 dated days (1 Jan to 31 Mar 2027), 15 questions a day, one tab with three month sections.
+
+- Saves under its own key, `ruveer-math-practice-q1-27-v1`, keyed by ISO date. The other two sets are not touched.
+- Parent review: **Jan–Mar 2027 set** card on the original review, with its own list, summary, JSON export (`set: "q127"`), import and clear. Same PIN and unlock.
+- Harder than Nov–Dec: 4-digit numbers, 2–3 step word problems, missing-number and inverse problems, remainders, non-unit fractions of amounts, mixed-unit measures, time durations, perimeter puzzles and a true/false reasoning question every day. It ramps gently from January to March.
+
+```bash
+npm run gen:q1      # rewrites src/data/q1-days.generated.ts (answers computed in code)
+npm run check       # also runs scripts/check-q1.ts
+```
+
+`scripts/check-q1.ts` re-solves all 1350 questions from the prompt text (separate code from the generator), and checks dates, labels, no duplicates (also against Days 1–30 and Nov–Dec), grader acceptance of every key, and that answers grow from January to March.
+
 Deploying: push `main`, then push the contents of `dist/` to the `gh-pages` branch. There is no Actions workflow.
 
 ## Check and build

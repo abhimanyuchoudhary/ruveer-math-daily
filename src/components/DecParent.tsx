@@ -13,6 +13,7 @@ type DecParentProps = {
   submissions: DecSubmission[];
   onBack: () => void;
   onOpenOriginal: () => void;
+  onOpenQ1?: () => void;
   onClearDay: (date: string) => void;
   onClearAll: () => void;
   onImport: (incoming: DecSubmission[]) => void;
@@ -27,7 +28,7 @@ function readUnlocked(): boolean {
 }
 
 /** Parent review for the Nov–Dec 2026 set. Same PIN and same lock as the original review. */
-export function DecParent({ submissions, onBack, onOpenOriginal, onClearDay, onClearAll, onImport }: DecParentProps) {
+export function DecParent({ submissions, onBack, onOpenOriginal, onOpenQ1, onClearDay, onClearAll, onImport }: DecParentProps) {
   const [unlocked, setUnlocked] = useState(readUnlocked);
   const [pin, setPin] = useState("");
   const [pinError, setPinError] = useState("");
@@ -247,6 +248,15 @@ export function DecParent({ submissions, onBack, onOpenOriginal, onClearDay, onC
       >
         Review the original Days 1–30 instead
       </button>
+      {onOpenQ1 ? (
+        <button
+          type="button"
+          onClick={onOpenQ1}
+          className="mt-1 ml-4 min-h-11 text-base font-extrabold text-teal underline underline-offset-4"
+        >
+          Review Jan–Mar 2027 instead
+        </button>
+      ) : null}
 
       <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
         <Button size="touch" onClick={() => void copySummary()}>

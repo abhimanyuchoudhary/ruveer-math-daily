@@ -3,6 +3,8 @@ import { Button } from "./ui/button";
 import { SetTabs } from "./SetTabs";
 import { currentStreak, formatWhen, nextDay } from "../lib/progress";
 import type { Submission } from "../lib/storage";
+import { dayScore } from "../lib/day-score";
+import { SCORE_TILE_CLASS, ScoreBadge, ScoreLegend, scoreLabel } from "./ScoreTile";
 
 type HomeProps = {
   submissions: Submission[];
@@ -13,6 +15,7 @@ type HomeProps = {
 
 export function Home({ submissions, saveBlocked, onOpenDay, onOpenParent }: HomeProps) {
   const done = new Set(submissions.map((item) => item.day));
+  const byDay = new Map(submissions.map((item) => [item.day, item]));
   const upcoming = nextDay(done);
   const upcomingDay = upcoming == null ? undefined : getDay(upcoming);
   const streak = currentStreak(submissions);
@@ -80,28 +83,31 @@ export function Home({ submissions, saveBlocked, onOpenDay, onOpenParent }: Home
 
       <section className="mt-6">
         <h2 className="text-lg font-extrabold">All days</h2>
-        <p className="text-base text-stone">A tick means that day is saved.</p>
+        <ScoreLegend total={days[0]?.questions.length ?? 12} />
         <div className="mt-3 grid grid-cols-3 gap-2.5 sm:grid-cols-5">
           {days.map((day) => {
-            const saved = done.has(day.day);
             const isNext = day.day === upcoming;
+            const score = dayScore(day.questions, byDay.get(day.day));
             return (
               <button
                 key={day.day}
                 type="button"
                 onClick={() => onOpenDay(day.day)}
-                aria-label={`Day ${day.day}${saved ? ", saved" : ", not saved yet"}`}
+                aria-label={`Day ${day.day}, ${scoreLabel(score)}`}
                 className={`flex min-h-16 flex-col items-center justify-center rounded-2xl border text-ink transition active:scale-[0.98] ${
-                  saved
-                    ? "border-teal bg-teal text-white"
+                  score.tone
+                    ? SCORE_TILE_CLASS[score.tone]
                     : isNext
                       ? "border-amber bg-card ring-2 ring-amber"
                       : "border-line bg-card"
                 }`}
               >
-                <span className="text-xl leading-none font-extrabold">{day.day}</span>                <span className={`mt-1 text-xs font-bold ${saved ? "text-white/90" : "text-stone"}`}>
-                  {saved ? "Saved" : "Open"}
-                </span>
+                <span className="text-xl leading-none font-extrabold">{day.day}</span>
+                {score.saved ? (
+                  <ScoreBadge score={score} />
+                ) : (
+                  <span className="mt-1 text-xs font-bold text-stone">Open</span>
+                )}
               </button>
             );
           })}

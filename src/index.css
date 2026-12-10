@@ -23,6 +23,14 @@
   --color-good-soft: #e5f4ec;
   --color-miss: #9a4036;
   --color-miss-soft: #f8e8e5;
+
+  /* Day-list score colours (ink text on each is >= 4.5:1). */
+  --color-score-perfect: #3fae62;
+  --color-score-perfect-line: #217a3f;
+  --color-score-good: #c9f0d3;
+  --color-score-good-line: #7fcf97;
+  --color-score-low: #fbe58a;
+  --color-score-low-line: #dcb93f;
 }
 
 html {

@@ -1,5 +1,7 @@
 import { q1Days } from "../data/q1-days";
 import { Button } from "./ui/button";
+import { dayScore } from "../lib/day-score";
+import { SCORE_TILE_CLASS, ScoreBadge, ScoreLegend, scoreLabel } from "./ScoreTile";
 import { SetTabs } from "./SetTabs";
 import { currentStreak, formatWhen } from "../lib/progress";
 import { todayIso, type Q1Submission } from "../lib/q1-storage";
@@ -15,6 +17,7 @@ const MONTH_NAMES: Record<string, string> = { "01": "January", "02": "February",
 
 export function Q1Home({ submissions, saveBlocked, onOpenDay, onOpenParent }: Q1HomeProps) {
   const done = new Set(submissions.map((item) => item.date));
+  const byDate = new Map(submissions.map((item) => [item.date, item]));
   const today = todayIso();
   const todayDay = q1Days.find((day) => day.date === today);
   const first = q1Days[0]!;
@@ -94,10 +97,10 @@ export function Q1Home({ submissions, saveBlocked, onOpenDay, onOpenParent }: Q1
       {months.map(({ month, days }) => (
         <section key={month} className="mt-6">
           <h2 className="text-lg font-extrabold">{MONTH_NAMES[month]}</h2>
-          {month === "01" ? <p className="text-base text-stone">A tick means that day is saved.</p> : null}
+          {month === "01" ? <ScoreLegend total={days[0]?.questions.length ?? 15} /> : null}
           <div className="mt-3 grid grid-cols-3 gap-2.5 sm:grid-cols-4">
             {days.map((day) => {
-              const saved = done.has(day.date);
+              const score = dayScore(day.questions, byDate.get(day.date));
               const isToday = day.date === today;
               const [weekday, dom] = day.label.split(" ");
               return (
@@ -105,22 +108,26 @@ export function Q1Home({ submissions, saveBlocked, onOpenDay, onOpenParent }: Q1
                   key={day.date}
                   type="button"
                   onClick={() => onOpenDay(day.date)}
-                  aria-label={`${day.label}${saved ? ", saved" : ", not saved yet"}${isToday ? ", today" : ""}`}
-                  className={`flex min-h-[4.5rem] flex-col items-center justify-center rounded-2xl border transition active:scale-[0.98] ${
-                    saved
-                      ? "border-teal bg-teal text-white"
+                  aria-label={`${day.label}, ${scoreLabel(score)}${isToday ? ", today" : ""}`}
+                  className={`flex min-h-[4.5rem] flex-col items-center justify-center rounded-2xl border text-ink transition active:scale-[0.98] ${
+                    score.tone
+                      ? `${SCORE_TILE_CLASS[score.tone]}${isToday ? " ring-2 ring-amber" : ""}`
                       : isToday
                         ? "border-amber bg-card ring-2 ring-amber"
-                        : "border-line bg-card text-ink"
+                        : "border-line bg-card"
                   }`}
                 >
-                  <span className={`text-xs font-extrabold tracking-wide uppercase ${saved ? "text-white/90" : "text-stone"}`}>
+                  <span className="text-xs font-extrabold tracking-wide uppercase text-stone">
                     {weekday}
                   </span>
                   <span className="text-2xl leading-none font-extrabold">{dom}</span>
-                  <span className={`mt-0.5 text-xs font-bold ${saved ? "text-white/90" : isToday ? "text-amber" : "text-stone"}`}>
-                    {saved ? "Saved" : isToday ? "Today" : "Open"}
-                  </span>
+                  {score.saved ? (
+                    <ScoreBadge score={score} />
+                  ) : (
+                    <span className={`mt-0.5 text-xs font-bold ${isToday ? "text-amber" : "text-stone"}`}>
+                      {isToday ? "Today" : "Open"}
+                    </span>
+                  )}
                 </button>
               );
             })}
